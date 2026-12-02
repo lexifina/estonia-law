@@ -10,7 +10,7 @@
   "entry_into_force": "2008-01-01",
   "notification_date": "2007-12-05",
   "commission_reference": "MNE(2007)58604",
-  "nim_celex": "72004L0052EST_151401",
+  "nim_celex": "72004L0054EST_151401",
   "nim_id": "151401",
   "transposes_celex": [
     "32004L0052",
@@ -18,6 +18,6 @@
   ],
   "cellar": "http://publications.europa.eu/resource/cellar/3d7b3ad0-b7c5-43d8-91dd-38679577f128",
   "source": "https://publications.europa.eu/webapi/rdf/sparql",
-  "retrieved": "2026-11-16",
+  "retrieved": "2026-12-02",
   "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
 }
