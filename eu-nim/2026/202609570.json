@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "EE",
+  "title": "Finantskriisi ennetamise ja lahendamise seadus",
+  "type_of_act": "Seadus",
+  "official_journal": "Elektrooniline Riigi Teataja",
+  "official_journal_reference": "RT I, 04.12.2026, 9",
+  "official_journal_page": null,
+  "official_journal_date": "2026-12-04",
+  "entry_into_force": "2027-01-30",
+  "notification_date": "2026-12-10",
+  "commission_reference": "MNE(2026)09570",
+  "nim_celex": "72025L0001EST_202609570",
+  "nim_id": "202609570",
+  "transposes_celex": [
+    "32025L0001"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/d5f4b3c8-37be-416e-9c7f-6a0ff5871793",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-12",
+  "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
+}
