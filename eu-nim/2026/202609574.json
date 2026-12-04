@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "EE",
+  "title": "Liikluskindlustuse seadus",
+  "type_of_act": "Seadus",
+  "official_journal": "Elektrooniline Riigi Teataja",
+  "official_journal_reference": "RT I, 04.12.2026, 10",
+  "official_journal_page": null,
+  "official_journal_date": "2026-12-04",
+  "entry_into_force": "2027-01-30",
+  "notification_date": "2026-12-10",
+  "commission_reference": "MNE(2026)09574",
+  "nim_celex": "72025L0001EST_202609574",
+  "nim_id": "202609574",
+  "transposes_celex": [
+    "32025L0001"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/8a8e1693-abdb-46d3-8383-c73a3f998c45",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-12",
+  "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
+}
