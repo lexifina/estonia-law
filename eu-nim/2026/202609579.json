@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "EE",
+  "title": "Võlaõigusseadus",
+  "type_of_act": "Seadus",
+  "official_journal": "Elektrooniline Riigi Teataja",
+  "official_journal_reference": "RT I, 04.12.2026, 19",
+  "official_journal_page": null,
+  "official_journal_date": "2026-12-04",
+  "entry_into_force": "2026-12-14",
+  "notification_date": "2026-12-10",
+  "commission_reference": "MNE(2026)09579",
+  "nim_celex": "72025L0001EST_202609579",
+  "nim_id": "202609579",
+  "transposes_celex": [
+    "32025L0001"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/64061b68-e530-406d-b7d6-0f9d17fe524b",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-12",
+  "text_status": "metadata only (the EU record of the measure); the official text is in Riigi Teataja"
+}
