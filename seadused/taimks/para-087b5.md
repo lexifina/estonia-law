@@ -24,4 +24,4 @@
 
 - 7) esitama Põllumajandus- ja Toiduametile viimase nõudmisel dokumendid, mis on vajalikud tema volitusega seotud tegevuse üle järelevalve teostamiseks;
 
-- 8) läbima üks kord aastas taimekaitseseadme tehnilise kontrolli tegemiseks vajaliku täienduskoolituse, et täiendada oma kutseteadmisi, oskusi ja vilumusi.
+- 8) osalema igal aastal vähemalt ühel korral taimekaitseseadme või selle tehnilise kontrolli alases õppetegevuses, nagu infopäev, konverents ja täienduskoolitus.

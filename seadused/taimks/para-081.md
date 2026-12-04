@@ -1,6 +1,6 @@
-# § 81. Taimekaitsevahendite registrisse kantavad andmed ja nende registrisse kandmine ning registrisse kantud isiku kohustused
+# § 81. Taimekaitsevahendite registrisse andmete kandmine ja registrisse kantud isiku kohustused
 
-(1) Taimekaitsevahendite registri põhimääruses sätestatud andmed turule lastud taimekaitsevahendite kohta kantakse taimekaitsevahendite registrisse isiku taotluseta käesoleva seaduse §-s 68, § 68¹ lõikes 2, § 68² lõikes 2 ja §-s 73 nimetatud otsuste alusel.
+(1) Taimekaitsevahendite registri põhimääruses sätestatud andmed turule lastud taimekaitsevahendite kohta kantakse taimekaitsevahendite registrisse isiku taotluseta käesoleva seaduse §-s 68, § 68¹ lõikes 2, § 68² lõikes 2, §-s 73 ning § 78² lõigetes 5–6¹ nimetatud otsuste alusel.
 
 (2) Taimekaitsevahendite turustajate, väga mürgiste taimekaitsevahendite kasutajate ning neile kuuluvate hoiu- ja turustamiskohtade kohta taimekaitsevahendite registri põhimääruses sätestatud andmete registrisse kandmiseks esitab isik vormikohase avalduse Põllumajandus- ja Toiduametile ja tasub riigilõivu.
 

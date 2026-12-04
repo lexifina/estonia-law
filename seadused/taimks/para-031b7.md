@@ -8,7 +8,7 @@
 
 - 2) andmed puidust pakkematerjali kohta, mida soovitakse parandada ja märgistada;
 
-- 3) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 98 lõikes 2 sätestatud juhul andmed ja dokumendid puidu nõuetekohase töötlemise kohta;
+- 3) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 98 lõikes 2 sätestatud juhul andmed puidu nõuetekohase töötlemise kohta;
 
 - 4) andmed puidust pakkematerjali ning puidu ja muu objekti töötlemisviisi kohta;
 

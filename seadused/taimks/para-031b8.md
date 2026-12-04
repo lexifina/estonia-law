@@ -4,6 +4,6 @@ Vastavusmärgiga märgistamise tegevusluba antakse ettevõtjale, kes vastab kõi
 
 - 1) ettevõtja vastab Euroopa Parlamendi ja nõukogu määruse (EÜ) 2016/2031 artiklis 98 sätestatud asjakohastele nõuetele;
 
-- 2) ettevõtja on määranud vastutava isiku;
+- 2) ettevõtja on määranud käesoleva seaduse § 31⁷ lõike 2 punktis 7 nimetatud vastutava isiku;
 
 - 3) ettevõtjal on nõuetekohane enesekontrolliplaan.

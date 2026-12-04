@@ -17,3 +17,5 @@
 (8) Kui eluruumi kasutatakse ka äriruumina, võib korrakaitseorgan selle töö- või lahtioleku ajal läbi vaadata ilma korrakaitseseaduse § 51 lõikes 2 sätestatud halduskohtu loata.
 
 (9) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artikli 98 lõike 3 alusel puidust pakkematerjali ning puidu ja muu objekti töötlemisega ja vastavusmärgiga märgistamisega ning puidust pakkematerjali parandamisega tegelev ettevõtja tasub oma tegevuse nõuetekohasuse üle järelevalve teostamise eest sellele järgneva kuu kümnendaks päevaks riigilõivu riigilõivuseaduses sätestatud määras.
+
+(10) Põllumajandus- ja Toiduametil on õigus teha kontrolltehing käesoleva seaduse §-s 88³ sätestatud korras.
