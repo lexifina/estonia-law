@@ -10,4 +10,4 @@
 
 - 4) Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 3 punkti 30 tähenduses.
 
-(2) Põllumajandus- ja Toiduamet täidab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklis 26, artikli 32 lõikes 4 ja artikli 35 lõikes 1 sätestatud ülesanded.
+(2) Põllumajandus- ja Toiduamet täidab Euroopa Parlamendi ja nõukogu määruse (EL) 2016/2031 artiklis 26, artikli 32 lõikes 4 ja artikli 35 lõikes 1 ning Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artikli 57 lõikes 1 sätestatud ülesanded.

@@ -8,4 +8,4 @@
 
 (4) Põllumajandus- ja Toiduamet hindab toimeaine vastavust Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 4 sätestatud toimeaine heakskiitmise kriteeriumitele ning edastab esialgse hindamisaruande viivitamata Euroopa Komisjonile ja Euroopa Toiduohutusametile.
 
-(5) Kui taotleja soovib toimeaine, taimekaitseaine või sünergisti heakskiidu kehtivuse pikendamist, esitab ta Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 14 nimetatud taotluse sama määruse artiklis 15 sätestatud korras Põllumajandus- ja Toiduametile.
+(5) Kui taotleja soovib toimeaine, taimekaitseaine või sünergisti heakskiidu kehtivuse pikendamist, esitab ta Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1107/2009 artiklis 14 nimetatud taotluse sama määruse artiklis 15 sätestatud korras Põllumajandus- ja Toiduametile. Nimetatud taotluse menetlusele kohaldatakse käesoleva paragrahvi lõikes 2 sätestatut.

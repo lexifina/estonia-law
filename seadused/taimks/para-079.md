@@ -8,6 +8,6 @@
 
 (4) Taimekaitsekoolitus lõpeb eksamiga. Koolitusasutus edastab Põllumajandus- ja Toiduametile koolituse läbinud isikute andmed kolme tööpäeva jooksul eksami sooritamisest arvates.
 
-(5) Isikul, kes ei sooritanud eksamit, võimaldatakse teha korduseksam kolme kuu jooksul. Isik, kes ei sooritanud korduseksamit, läbib taimekaitsekoolituse uuesti.
+(5) Isikul, kes ei sooritanud eksamit, võimaldatakse teha korduseksam kolme kuu jooksul. Isik, kes ei sooritanud korduseksamit, läbib taimekaitsekoolituse.
 
 (6) Täpsemad nõuded taimekaitsekoolituse programmi, taimekaitsekoolitusel käsitletavate teemade ja koolituse kestuse kohta kehtestab valdkonna eest vastutav minister määrusega.
