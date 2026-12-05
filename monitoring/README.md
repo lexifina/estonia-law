@@ -6,21 +6,24 @@
 
 Kuidas global-law seirab kõiki riike: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). See leht teeb sama ainult ühe riigi (Eesti) kohta: iga kord, kui ametlikku allikat loetakse, millal see juhtus ja mis sellest tuli (lisatud, muudetud ja kehtetuks tunnistatud aktid). Masinloetav kuju on [data/checks/](../data/checks/) (JSON Lines, skeem `lexifina-check/1`), `git log`-is `Kind: check` commit'idena ja kuude kaupa kaustas [checks/](checks/).
 
-**Viimane kontroll:** 2026-12-04 05:45 UTC, Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks): loetud 11 aadressi; lisatud 0, muudetud 0, eemaldatud 0; muutusi ei ole; avaldamata 14, neist põhjuseta 0.
+**Viimane kontroll:** 2026-12-05 05:24 UTC, Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks): loetud 15 aadressi; lisatud 1, muudetud 0, eemaldatud 0; leiti muutusi; avaldamata 14, neist põhjuseta 0.
 
 ## Allikad
 
 | Allikas | Kaustad | Kui tihti | Viimane õnnestunud kontroll | Viimane tulemus | Seis |
 | --- | --- | --- | --- | --- | --- |
-| [Riigi Teataja (terviktekstid)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | iga päev | 2026-12-04 05:42 UTC | leiti muutusi | jälgitakse: üks päring iga 6 sekundi järel (selle API piirab vastatavate päringute arvu); siinsed tekstid, mis pärinevad Riigi Teataja andmete koopiatest (legalize-ee, lahend.ee: vt PLAN.md), viiakse parandusega vastavusse Riigi Teataja enda XML-iga, nagu tools/build.py selle kirjutab |
-| [Riigikogu avaandmed (eelnõud ja vastuvõetud seadused)](https://api.riigikogu.ee) | `riigikogu/` | iga päev | 2026-12-04 05:44 UTC | leiti muutusi | jälgitakse: eelnõud ja vastuvõetud seadused, üks päring iga 3 sekundi järel (API piirab päringute hulka); riigikogu/ hääletusi, stenogramme ja dokumente veel ei võrrelda; uute seaduste vastuvõetud tekste siia veel ei kirjutata (neid lugenud tööriist on kadunud) |
+| [Riigi Teataja (terviktekstid)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | iga päev | 2026-12-05 05:14 UTC | muutusi ei ole | jälgitakse: üks päring iga 6 sekundi järel (selle API piirab vastatavate päringute arvu); siinsed tekstid, mis pärinevad Riigi Teataja andmete koopiatest (legalize-ee, lahend.ee: vt PLAN.md), viiakse parandusega vastavusse Riigi Teataja enda XML-iga, nagu tools/build.py selle kirjutab |
+| [Riigikogu avaandmed (eelnõud ja vastuvõetud seadused)](https://api.riigikogu.ee) | `riigikogu/` | iga päev | 2026-12-05 05:15 UTC | muutusi ei ole | jälgitakse: eelnõud ja vastuvõetud seadused, üks päring iga 3 sekundi järel (API piirab päringute hulka); riigikogu/ hääletusi, stenogramme ja dokumente veel ei võrrelda; uute seaduste vastuvõetud tekste siia veel ei kirjutata (neid lugenud tööriist on kadunud) |
 | [Tartu Linnavolikogu dokumendiregister](https://info.raad.tartu.ee/dhs.nsf/volmaarused) | `kov/tartu/` | — | — | — | veel ei jälgita: selle robots.txt keelab igasuguse automaatse lugemise (Disallow: /), seega seda ei loeta; Riigi Teataja avaldab volikogu määrused, kuid mitte otsuseid |
-| [Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | iga päev | 2026-12-04 05:45 UTC | muutusi ei ole | jälgitakse: ainult meetmete kirjed; nende tekstid on Riigi Teatajas |
+| [Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | iga päev | 2026-12-05 05:24 UTC | leiti muutusi | jälgitakse: ainult meetmete kirjed; nende tekstid on Riigi Teatajas |
 
 ## Viimased 30 päeva
 
 | Algus (UTC) | Allikas | Loetud | Lisatud | Muudetud | Eemaldatud | Avaldamata (põhjuseta) | Tulemus | Commit'id |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 05:15](checks/2026-12.md#ee-eu-nim-20261205t051516z) | eu-nim | 15 | 1 | 0 | 0 | 14 (0) | leiti muutusi | [1](https://github.com/lexifina/estonia-law/compare/b3a5d776af36...50c9161ea9ef) |
+| [2026-12-05 05:14](checks/2026-12.md#ee-riigikogu-20261205t051411z) | riigikogu | 21 | 0 | 0 | 0 | 398 (0) | muutusi ei ole `audit-disagrees` | — |
+| [2026-12-05 05:00](checks/2026-12.md#ee-riigi-teataja-20261205t050009z) | riigi-teataja | 46 | 0 | 0 | 0 | 18 (0) | muutusi ei ole `audit-disagrees` | — |
 | [2026-12-04 05:44](checks/2026-12.md#ee-eu-nim-20261204t054418z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | muutusi ei ole | — |
 | [2026-12-04 05:42](checks/2026-12.md#ee-riigikogu-20261204t054244z) | riigikogu | 21 | 0 | 6 | 0 | 398 (0) | leiti muutusi | [6](https://github.com/lexifina/estonia-law/compare/a6b26c39e983...017aa588a232) |
 | [2026-12-04 05:00](checks/2026-12.md#ee-riigi-teataja-20261204t050007z) | riigi-teataja | 36 | 0 | 1 | 0 | 36 (0) | leiti muutusi | — |
