@@ -11,7 +11,7 @@ The law of Estonia as a git history: one file per section (§), one commit per a
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Estonia's national law, which global-law reads at `estonia/national/acts/`.
 
-**What is in it now:** Estonian law: consolidated texts of 36 laws, the Constitution in [`ps/`](ps/) and the other 35 (among them the Law of Obligations Act, the Penal Code and the procedure codes, some **not yet validated**) in [`seadused/`](seadused/); 3,402 acts as the Riigikogu adopted them since 1997, with its drafts, votes and transcripts, in [`riigikogu/`](riigikogu/); Tartu city council acts in [`kov/tartu/`](kov/tartu/); and EU transposition records in [`eu-nim/`](eu-nim/). [`PLAN.md`](PLAN.md) lists every part with its count and what is missing.
+**What is in it now:** Estonian law: consolidated texts of 37 laws, the Constitution in [`ps/`](ps/) and the other 36 (among them the Law of Obligations Act, the Penal Code and the procedure codes, some **not yet validated**) in [`seadused/`](seadused/); 3,402 acts as the Riigikogu adopted them since 1997, with its drafts, votes and transcripts, in [`riigikogu/`](riigikogu/); Tartu city council acts in [`kov/tartu/`](kov/tartu/); and EU transposition records in [`eu-nim/`](eu-nim/). [`PLAN.md`](PLAN.md) lists every part with its count and what is missing.
 
 Each act is a folder named by its abbreviation (`ps`, `seadused/rkvs`, `seadused/iks`), with one file per section after Riigi Teataja's element id (`ps/para-156.md` is § 156 of the Constitution, `seadused/rkvs/para-048b4.md` is § 48⁴ of the Election Act); `preambul.md` is the preamble and `sisukord.md` the chapter headings. Until 17 November 2026 the act folders were at the top of the repository (`rkvs/`); `git log --follow` follows the move and [`data/paths.json`](data/paths.json) maps each old folder to its new one.
 
@@ -64,7 +64,7 @@ Each change is credited to the amending act Riigi Teataja's marks name, by its r
 
 ## What it does not show
 
-- **Consolidated texts of most laws.** 36 laws are here as consolidated texts, the Constitution in `ps/` and 35 in `seadused/`. Riigi Teataja, which publishes the rest, does not allow automated access, so the other laws in force (392 at the end of 2024) are here only as the Riigikogu adopted them, without later amendments merged in. Acts without a checkable adopted-text file (most of 1992–1999, and some others) are held back. Regulations, local acts other than the Tartu city council's, and case law are not here.
+- **Consolidated texts of most laws.** 37 laws are here as consolidated texts, the Constitution in `ps/` and 36 in `seadused/`. The other laws in force (392 at the end of 2024) are being added from Riigi Teataja's public API; until then they are here only as the Riigikogu adopted them, without later amendments merged in. Acts without a checkable adopted-text file (most of 1992–1999, and some others) are held back. Regulations, local acts other than the Tartu city council's, and case law are not here.
 - **Versions before 2002**, when Riigi Teataja's electronic consolidated texts begin.
 - **Annexes, signatures and the publisher's notes** (the Constitution's closing "Õiend", error-correction notes).
 - **Provisions that came into force later than their act**, unless Riigi Teataja published a separate version for them.

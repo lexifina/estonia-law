@@ -4,4 +4,4 @@ Eesti seaduste terviktekstid, igaüks oma kaustas (`seadused/<lühend>/`, nt `se
 
 Consolidated texts of Estonian laws, one folder each (`seadused/<abbreviation>/`, e.g. `seadused/kars/` is the Penal Code), one file per section; the Constitution is in [`ps/`](../ps/), and the laws as the Riigikogu adopted them are in [`riigikogu/seadused/`](../riigikogu/seadused/). Until 17 November 2026 these folders were at the top of the repository; [`data/paths.json`](../data/paths.json) gives each one's earlier place. Some texts (from lahend.ee) are **not yet validated**: the act's own README says so.
 
-35 laws on 2026-11-17.
+36 laws on 2026-12-07.

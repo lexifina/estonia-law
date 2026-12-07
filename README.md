@@ -11,7 +11,7 @@ Eesti õigus git-ajaloona: üks fail paragrahvi kohta, üks commit iga muutmisak
 
 Osa repositooriumist [lexifina/global-law](https://github.com/lexifina/global-law), mis on kõigi riikide õiguse ühine git-ajalugu: siin on Eesti riigisisene õigus, mida global-law loeb kaustast `estonia/national/acts/`.
 
-**Mis siin praegu on:** Eesti õigus: 36 seaduse terviktekstid, põhiseadus kaustas [`ps/`](ps/) ja ülejäänud 35 (nende hulgas võlaõigusseadus, karistusseadustik ja menetlusseadustikud, osa **veel kontrollimata**) kaustas [`seadused/`](seadused/); 3402 Riigikogus alates 1997. aastast vastuvõetud akti koos eelnõude, hääletuste ja stenogrammidega kaustas [`riigikogu/`](riigikogu/); Tartu Linnavolikogu aktid kaustas [`kov/tartu/`](kov/tartu/) ning ELi õiguse ülevõtmise kirjed kaustas [`eu-nim/`](eu-nim/). [`PLAN.md`](PLAN.md) loetleb iga osa koos arvuga ja selle, mis puudub.
+**Mis siin praegu on:** Eesti õigus: 37 seaduse terviktekstid, põhiseadus kaustas [`ps/`](ps/) ja ülejäänud 36 (nende hulgas võlaõigusseadus, karistusseadustik ja menetlusseadustikud, osa **veel kontrollimata**) kaustas [`seadused/`](seadused/); 3402 Riigikogus alates 1997. aastast vastuvõetud akti koos eelnõude, hääletuste ja stenogrammidega kaustas [`riigikogu/`](riigikogu/); Tartu Linnavolikogu aktid kaustas [`kov/tartu/`](kov/tartu/) ning ELi õiguse ülevõtmise kirjed kaustas [`eu-nim/`](eu-nim/). [`PLAN.md`](PLAN.md) loetleb iga osa koos arvuga ja selle, mis puudub.
 
 Iga akt on lühendi järgi nimetatud kaust (`ps`, `seadused/rkvs`, `seadused/iks`), milles on üks fail paragrahvi kohta Riigi Teataja elemendi id järgi (`ps/para-156.md` on põhiseaduse § 156, `seadused/rkvs/para-048b4.md` on Riigikogu valimise seaduse § 48⁴); `preambul.md` on preambul ja `sisukord.md` peatükkide pealkirjad. Kuni 17. novembrini 2026 olid aktide kaustad repositooriumi juurkaustas (`rkvs/`); `git log --follow` järgib teisaldamist ja [`data/paths.json`](data/paths.json) näitab iga vana kausta uut asukohta.
 
@@ -64,7 +64,7 @@ Iga muudatus omistatakse muutmisaktile, mille Riigi Teataja märked nimetavad, s
 
 ## Mida see ei näita
 
-- **Enamiku seaduste terviktekste.** Terviktekstina on siin 36 seadust, põhiseadus kaustas `ps/` ja 35 kaustas `seadused/`. Riigi Teataja, kes ülejäänuid avaldab, ei luba automaatset juurdepääsu, seega on teised kehtivad seadused (2024. aasta lõpus 392) siin ainult Riigikogus vastuvõetud kujul, hilisemaid muudatusi sisse viimata. Seadused, millel puudub kontrollitav vastuvõetud teksti fail (enamik aastatest 1992–1999 ja mõned teised), on kõrvale jäetud. Määrusi, kohalikke õigusakte peale Tartu Linnavolikogu omade ega kohtupraktikat siin ei ole.
+- **Enamiku seaduste terviktekste.** Terviktekstina on siin 37 seadust, põhiseadus kaustas `ps/` ja 36 kaustas `seadused/`. Ülejäänud kehtivaid seadusi (2024. aasta lõpus 392) lisatakse Riigi Teataja avalikust API-st; seni on need siin ainult Riigikogus vastuvõetud kujul, hilisemaid muudatusi sisse viimata. Seadused, millel puudub kontrollitav vastuvõetud teksti fail (enamik aastatest 1992–1999 ja mõned teised), on kõrvale jäetud. Määrusi, kohalikke õigusakte peale Tartu Linnavolikogu omade ega kohtupraktikat siin ei ole.
 - **Redaktsioone enne 2002. aastat**, mil algavad Riigi Teataja elektroonilised terviktekstid.
 - **Lisasid, allkirju ja väljaandja märkusi** (põhiseaduse lõpus olev „Õiend“, veaparanduse märkused).
 - **Sätteid, mis jõustusid hiljem kui akt ise**, välja arvatud juhul, kui Riigi Teataja avaldas nende jaoks eraldi redaktsiooni.
