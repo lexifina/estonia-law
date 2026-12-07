@@ -1,6 +1,6 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
  "checked_against_official_source": "2026-12-06",
  "totals": {
@@ -18,22 +18,23 @@
    "source": "riigi-teataja",
    "name": "Riigi Teataja (consolidated texts)",
    "state": "available",
-   "last_successful_check": "2026-12-06",
-   "last_successful_contact": "2026-12-06"
+   "last_successful_check": "2026-12-07",
+   "last_successful_contact": "2026-12-07"
   },
   {
    "source": "riigikogu",
    "name": "Riigikogu open data (drafts and adopted laws)",
    "state": "available",
-   "last_successful_check": "2026-12-06",
-   "last_successful_contact": "2026-12-06"
+   "last_successful_check": "2026-12-07",
+   "last_successful_contact": "2026-12-07"
   },
   {
    "source": "eu-nim",
    "name": "EU Publications Office (Estonia's measures transposing EU directives)",
-   "state": "available",
+   "state": "unavailable",
    "last_successful_check": "2026-12-06",
-   "last_successful_contact": "2026-12-06"
+   "last_successful_contact": "2026-12-06",
+   "unavailable_since": "2026-12-07"
   }
  ]
 }
