@@ -1,25 +1,75 @@
 {
- "generated": "2026-12-07T05:51:06Z",
+ "generated": "2026-12-07T08:01:14Z",
  "latest": {
   "eu-nim|estonia/national/acts": {
-   "attempt": 1,
-   "audit": null,
-   "census": {},
-   "check_id": "ee-eu-nim-20261207T054427Z",
+   "attempt": 2,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the Cellar's own notice of the measure (publications.europa.eu/resource/cellar/<id>, XML object notice; check, update and verify read the SPARQL endpoint): its CELEX number, Riigi Teataja reference, entry-into-force and notification days and the directives it transposes are in the notice",
+    "rows": [
+     {
+      "id": "160808",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/7e111df7-a9ff-4254-a28e-afee12ed29b1",
+      "verdict": "match_new"
+     },
+     {
+      "id": "202103932",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/6e48ceca-0bf6-4f6f-8057-17a3071b5460",
+      "verdict": "match_new"
+     },
+     {
+      "id": "209345",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/a9f7f3d4-af54-455c-9c32-3eb94eaf6ba6",
+      "verdict": "match_new"
+     },
+     {
+      "id": "27968",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/9f5bd6aa-86af-466d-a616-154b52b085fe",
+      "verdict": "match_new"
+     },
+     {
+      "id": "168465",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/db532ec0-f676-4907-b7af-782bbf82ce7b",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 4015,
+    "current": 4015,
+    "gone": 0,
+    "held": 4015,
+    "newest_at_source": "202609245",
+    "newest_in_repo": "202609245",
+    "pending": 0,
+    "records_as_of": "2026-12-05",
+    "repo": 4015,
+    "source_in_scope": 4029
+   },
+   "check_id": "ee-eu-nim-20261207T080003Z",
    "commits": null,
    "corpus": "estonia/national/acts",
-   "error": "SourceError: https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+cmr%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%2Fcmr%23%3E%0ASELECT+%3Fw+%3Fid+%3Fnotified+%3Feif+%3Fmodified+WHERE+%7B%0A+%3Fw+cdm",
-   "finished": "2026-12-07T05:51:04Z",
+   "error": null,
+   "finished": "2026-12-07T08:01:12Z",
    "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "gap": 14,
+   "note": "records here as of 2026-12-05 (the EU's record of each measure; its text is in Riigi Teataja)",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 4,
+   "requests": 11,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -27,11 +77,26 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-04",
    "source": "eu-nim",
-   "started": "2026-12-07T05:44:27Z",
+   "started": "2026-12-07T08:00:03Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "held_by_builder": 14,
+    "measures_added": 0,
+    "records_compared_before": 4015,
+    "records_corrected": 0,
+    "records_differing_before": 0
+   },
+   "verify": {
+    "cycle_days": 1,
+    "examples": [],
+    "method": "every measure record at the tip (eu-nim/) against the record the repository's runner (ee-eu-nim-runner build()) writes from the listing read this check (its own SPARQL query), as of the record's own day (retrieved), byte for byte",
+    "ok": true,
+    "records_held": 4015,
+    "versions_checked": 4015,
+    "versions_differ": 0
+   }
   },
   "riigi-teataja|estonia/national/acts": {
    "attempt": 1,
