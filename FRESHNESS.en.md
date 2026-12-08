@@ -8,20 +8,19 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Riigi Teataja (consolidated texts) · `estonia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 05:43 UTC**.
-- Acts held here: 36; current at the source: 36; changed at the source since the version held here: 0; no longer at the source: 0.
-- Compared with the source in this read: 20 of the 36 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 34 (in force later: 6, a step failed: 28); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-08 06:08 UTC**.
+- Acts held here: 37; current at the source: 37; changed at the source since the version held here: 0; no longer at the source: 0.
+- Not published: 18 (in force later: 18); with no reason: 0.
 
 ### Riigikogu open data (drafts and adopted laws) · `estonia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 05:44 UTC**.
-- Acts held here: 9 060; current at the source: 9 060; changed at the source since the version held here: 0; no longer at the source: 0.
-- Not published: 398 (held by a check: 198, the source has not published its text yet: 193, in force later: 1, new at the source, not published here yet: 6); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-08 06:10 UTC**.
+- Acts held here: 9 065; current at the source: 9 065; changed at the source since the version held here: 0; no longer at the source: 0.
+- Not published: 403 (held by a check: 198, the source has not published its text yet: 193, in force later: 1, new at the source, not published here yet: 11); with no reason: 0.
 
 ### EU Publications Office (Estonia's measures transposing EU directives) · `estonia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 08:01 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-08 06:11 UTC**.
 - Acts held here: 4 015; current at the source: 4 015; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 14 (held by a check: 14); with no reason: 0.
 
