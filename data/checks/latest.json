@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07T08:01:14Z",
+ "generated": "2026-12-08T06:11:25Z",
  "latest": {
   "eu-nim|estonia/national/acts": {
-   "attempt": 2,
+   "attempt": 1,
    "audit": {
     "match_neither": 0,
     "match_new": 5,
@@ -10,33 +10,33 @@
     "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the Cellar's own notice of the measure (publications.europa.eu/resource/cellar/<id>, XML object notice; check, update and verify read the SPARQL endpoint): its CELEX number, Riigi Teataja reference, entry-into-force and notification days and the directives it transposes are in the notice",
     "rows": [
      {
-      "id": "160808",
+      "id": "202502606",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/7e111df7-a9ff-4254-a28e-afee12ed29b1",
+      "read": "http://publications.europa.eu/resource/cellar/26b826c3-0ff9-4b86-8b27-a36364c2297b",
       "verdict": "match_new"
      },
      {
-      "id": "202103932",
+      "id": "122505",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/6e48ceca-0bf6-4f6f-8057-17a3071b5460",
+      "read": "http://publications.europa.eu/resource/cellar/009ba53a-72c6-414b-bef9-9d8d0527a5b1",
       "verdict": "match_new"
      },
      {
-      "id": "209345",
+      "id": "126841",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/a9f7f3d4-af54-455c-9c32-3eb94eaf6ba6",
+      "read": "http://publications.europa.eu/resource/cellar/2cb3c0d2-daa0-4c37-a2a8-788c33ce377f",
       "verdict": "match_new"
      },
      {
-      "id": "27968",
+      "id": "285784",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/9f5bd6aa-86af-466d-a616-154b52b085fe",
+      "read": "http://publications.europa.eu/resource/cellar/1ff9fa37-bf70-11ea-901b-01aa75ed71a1",
       "verdict": "match_new"
      },
      {
-      "id": "168465",
+      "id": "207360",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/db532ec0-f676-4907-b7af-782bbf82ce7b",
+      "read": "http://publications.europa.eu/resource/cellar/bcdb362c-39eb-491f-b7c2-47638dcb721a",
       "verdict": "match_new"
      }
     ],
@@ -55,11 +55,11 @@
     "repo": 4015,
     "source_in_scope": 4029
    },
-   "check_id": "ee-eu-nim-20261207T080003Z",
+   "check_id": "ee-eu-nim-20261208T061022Z",
    "commits": null,
    "corpus": "estonia/national/acts",
    "error": null,
-   "finished": "2026-12-07T08:01:12Z",
+   "finished": "2026-12-08T06:11:23Z",
    "flags": [],
    "gap": 14,
    "note": "records here as of 2026-12-05 (the EU's record of each measure; its text is in Riigi Teataja)",
@@ -79,7 +79,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "eu-nim",
-   "started": "2026-12-07T08:00:03Z",
+   "started": "2026-12-08T06:10:22Z",
    "unexplained": 0,
    "update": {
     "held_by_builder": 14,
@@ -107,11 +107,19 @@
     "method": "Riigi Teataja's own plain text of the version in force (public API /akt/<id>/txt, a second rendering of the version by the publisher; check, update and verify read its XML): every line of the law's folder at the tip found in it, whitespace, superscripts and Riigi Teataja's bracketed notes aside (tools/check_repo.py's canonical and official rules; a section printed as HTML is left out: the plain text stops there); the laws published this check first, then a seeded sample of held laws, 5 a day (20 on a mass change)",
     "rows": [
      {
-      "folder": "seadused/ns",
-      "id": "158344",
-      "lines": 227,
+      "folder": "seadused/mtoos",
+      "id": "1024943",
+      "lines": 508,
       "published": false,
-      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/110022026015/txt",
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/128012026006/txt",
+      "verdict": "match_new"
+     },
+     {
+      "folder": "seadused/ths",
+      "id": "1013729",
+      "lines": 999,
+      "published": false,
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026036/txt",
       "verdict": "match_new"
      },
      {
@@ -124,27 +132,19 @@
       "why": "1 of 272 lines not in Riigi Teataja's plain text, e.g. ['sisukord.md: 3. jagu Seaduse jõustumine']"
      },
      {
-      "folder": "seadused/pandiks",
-      "id": "1046217",
-      "lines": 617,
+      "folder": "seadused/veres",
+      "id": "158537",
+      "lines": 145,
       "published": false,
-      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/113022026012/txt",
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/117032026013/txt",
       "verdict": "match_new"
      },
      {
-      "folder": "seadused/kuts",
-      "id": "1043127",
-      "lines": 480,
+      "folder": "seadused/kars",
+      "id": "162500",
+      "lines": 3413,
       "published": false,
-      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/106102026002/txt",
-      "verdict": "match_new"
-     },
-     {
-      "folder": "seadused/kutos",
-      "id": "1014831",
-      "lines": 643,
-      "published": false,
-      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026052/txt",
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026028/txt",
       "verdict": "match_new"
      }
     ],
@@ -152,37 +152,37 @@
     "unread": 0
    },
    "census": {
-    "checked": 20,
-    "current": 36,
+    "checked": 37,
+    "current": 37,
     "gone": 0,
-    "held": 36,
+    "held": 37,
     "newest_at_source": "2026-12-06",
     "newest_in_repo": "2026-12-01",
-    "out_of_scope": 962,
+    "out_of_scope": 961,
     "pending": 0,
-    "repo": 36,
+    "repo": 37,
     "source_in_scope": 998
    },
-   "check_id": "ee-riigi-teataja-20261207T050010Z",
+   "check_id": "ee-riigi-teataja-20261208T050011Z",
    "commits": null,
    "corpus": "estonia/national/acts",
    "error": null,
-   "finished": "2026-12-07T05:43:20Z",
+   "finished": "2026-12-08T06:08:51Z",
    "flags": [
     {
      "detail": "1 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 34,
-   "note": "962 laws in force at Riigi Teataja have no consolidated text here: this repository holds 36 consolidated laws and the rest as the Riigikogu adopted them (riigikogu/; README, 'What it does not show'); not counted as gaps; laws read newest version first down to 2026-12-05 (1 page)",
+   "gap": 18,
+   "note": "961 laws in force at Riigi Teataja have no consolidated text here: this repository holds 37 consolidated laws and the rest as the Riigikogu adopted them (riigikogu/; README, 'What it does not show'); not counted as gaps; laws read newest version first down to 2026-12-06 (1 page)",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 42,
+   "requests": 62,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -192,28 +192,26 @@
    },
    "snapshot": "2026-12-06",
    "source": "riigi-teataja",
-   "started": "2026-12-07T05:00:10Z",
+   "started": "2026-12-08T05:00:11Z",
    "unexplained": 0,
    "update": {
     "commits": 0,
     "corrections": 0,
     "empty": 0,
     "files": 0,
-    "laws_kept": 28,
-    "laws_read": 8
+    "laws_kept": 0,
+    "laws_read": 37
    },
    "verify": {
     "cycle_days": 1,
-    "examples": [
-     "pandiks: not read (SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/1130)"
-    ],
-    "files_checked": 3260,
-    "files_html_not_compared": 10,
-    "laws_held": 36,
+    "examples": [],
+    "files_checked": 7002,
+    "files_html_not_compared": 24,
+    "laws_held": 37,
     "method": "every held law, every check: Riigi Teataja's XML of the version in force today (public API /akt/<id>/xml, read this check) rendered by the repository's own builder (tools/build.py: Reader, states_of, tree_of; sections inside a jaotis or alljaotis walked like a jagu) against the law's folder at the tip, file for file, byte for byte (tools/check_repo.py's rule for git against the XML); a section whose words Riigi Teataja prints as HTML (amending provisions for other acts), which the builder does not write, is not compared (the audit reads it)",
-    "ok": false,
-    "unread": 16,
-    "versions_checked": 20,
+    "ok": true,
+    "unread": 0,
+    "versions_checked": 37,
     "versions_differ": 0
    }
   },
@@ -226,33 +224,33 @@
     "method": "each draft record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the draft's own record in the Riigikogu API (api/volumes/drafts/<uuid>; check and verify read the register listing): title, number, type, term and initiation day must agree, and the stage and status (a different status there counts as match_old: the draft moved on after the record's day)",
     "rows": [
      {
-      "id": "1041-oe",
-      "published": false,
-      "read": "https://api.riigikogu.ee/api/volumes/drafts/3df213c5-1bb8-3c5d-b8ef-ca02c2eb54f5",
+      "id": "656-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/60c1b7d3-a643-4fdb-a63d-766b8fc976d2",
       "verdict": "match_new"
      },
      {
-      "id": "124-oe",
-      "published": false,
-      "read": "https://api.riigikogu.ee/api/volumes/drafts/1d9f2823-e1cb-31bc-ada4-daaf85650398",
+      "id": "853-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/1a1cbc16-5a9a-4c66-bf75-2eef273ede31",
       "verdict": "match_new"
      },
      {
-      "id": "654-se",
-      "published": false,
-      "read": "https://api.riigikogu.ee/api/volumes/drafts/2a60c774-2202-3b4f-811a-e3196ed7e028",
+      "id": "895-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/794fe105-a6b9-4bbb-aaa2-eac8201c112d",
       "verdict": "match_new"
      },
      {
-      "id": "99-se",
-      "published": false,
-      "read": "https://api.riigikogu.ee/api/volumes/drafts/59daeeb1-1e49-3ba4-9b92-a5773a63846e",
+      "id": "918-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/f8400de0-4f02-4758-84f2-c6a9489179d7",
       "verdict": "match_new"
      },
      {
-      "id": "288-se",
-      "published": false,
-      "read": "https://api.riigikogu.ee/api/volumes/drafts/f5f964f1-522d-300a-89ff-0583dce9eec7",
+      "id": "925-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/d2a106fd-0989-472b-98ad-24eb0479add3",
       "verdict": "match_new"
      }
     ],
@@ -260,62 +258,131 @@
     "unread": 0
    },
    "census": {
-    "checked": 9060,
-    "current": 9060,
+    "checked": 9065,
+    "current": 9065,
     "gone": 0,
-    "held": 9060,
+    "held": 9065,
     "law_texts_here": 3401,
     "law_texts_needed_missing": 380,
     "laws_adopted_at_source": 4656,
-    "newest_at_source": "15-1115-se",
+    "newest_at_source": "15-1120-oe",
     "newest_in_repo": "15-1115-se",
-    "out_of_scope": 869,
+    "out_of_scope": 864,
     "pending": 0,
     "records_as_of": "2026-11-28",
     "repo": 9060,
-    "source_in_scope": 9072
+    "source_in_scope": 9077
    },
-   "check_id": "ee-riigikogu-20261207T054320Z",
-   "commits": null,
+   "check_id": "ee-riigikogu-20261208T060851Z",
+   "commits": {
+    "count": 31,
+    "from": "1dc1f1cb6d64fb7d061dcdae2e8dba2508aeda62",
+    "to": "23aa3208c70bc5cf5b215179c8286a4989ebccd6"
+   },
    "corpus": "estonia/national/acts",
    "error": null,
-   "finished": "2026-12-07T05:44:27Z",
+   "finished": "2026-12-08T06:10:22Z",
    "flags": [],
-   "gap": 398,
-   "note": "draft records here as of 2026-11-28; laws adopted at the source 4656, their adopted texts here 3401; 380 texts that laws in force need are missing (data/puuduvad-aktid.csv, listed); 869 other adopted laws are not here and no law in force needs them (PLAN.md counts only those): not counted as gaps; resolutions adopted 1074, texts here 811 (not compared); the API answered 404 for 1 entries, read around: term 8, position 565 of 1184 by number",
-   "outcome": "no-change",
+   "gap": 403,
+   "note": "draft records here as of 2026-11-28; laws adopted at the source 4656, their adopted texts here 3401; 380 texts that laws in force need are missing (data/puuduvad-aktid.csv, listed); 864 other adopted laws are not here and no law in force needs them (PLAN.md counts only those): not counted as gaps; resolutions adopted 1074, texts here 811 (not compared); the API answered 404 for 1 entries, read around: term 8, position 565 of 1184 by number",
+   "outcome": "changed",
    "published": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "15-1116-se",
+     "15-1117-se",
+     "15-1118-se",
+     "15-1119-se",
+     "15-1120-oe"
+    ],
+    "changed": [
+     "15-1002-se",
+     "15-1003-se",
+     "15-1019-se",
+     "15-1039-se",
+     "15-1055-se",
+     "15-1056-se",
+     "15-1058-oe",
+     "15-1059-se",
+     "15-1060-se",
+     "15-1065-ae",
+     "15-1067-oe",
+     "15-1080-se",
+     "15-1106-se",
+     "15-1107-se",
+     "15-1115-se",
+     "15-656-se",
+     "15-853-se",
+     "15-895-se",
+     "15-918-se",
+     "15-925-se",
+     "15-932-se",
+     "15-948-se",
+     "15-958-se",
+     "15-992-se",
+     "15-996-se",
+     "15-997-se"
+    ],
     "removed": []
    },
    "requests": 21,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "15-1116-se",
+     "15-1117-se",
+     "15-1118-se",
+     "15-1119-se",
+     "15-1120-oe"
+    ],
+    "changed": [
+     "15-656-se",
+     "15-853-se",
+     "15-895-se",
+     "15-918-se",
+     "15-925-se",
+     "15-932-se",
+     "15-948-se",
+     "15-958-se",
+     "15-992-se",
+     "15-996-se",
+     "15-997-se",
+     "15-1002-se",
+     "15-1003-se",
+     "15-1019-se",
+     "15-1039-se",
+     "15-1055-se",
+     "15-1058-oe",
+     "15-1059-se",
+     "15-1060-se",
+     "15-1065-ae",
+     "15-1067-oe",
+     "15-1080-se",
+     "15-1106-se",
+     "15-1107-se",
+     "15-1115-se"
+    ],
     "removed": []
    },
-   "snapshot": "2026-12-03",
+   "snapshot": "2026-12-07",
    "source": "riigikogu",
-   "started": "2026-12-07T05:43:20Z",
+   "started": "2026-12-08T06:08:51Z",
    "unexplained": 0,
    "update": {
-    "adopted_texts_not_written": 6,
-    "drafts_added": 0,
-    "drafts_changed": 0,
+    "adopted_texts_not_written": 11,
+    "drafts_added": 5,
+    "drafts_changed": 26,
     "kept": 12,
     "records_compared_before": 9060,
-    "records_differing_before": 0
+    "records_differing_before": 26
    },
    "verify": {
     "cycle_days": 1,
     "examples": [],
     "method": "every draft record at the tip (riigikogu/eelnoud/) against the record the repository's runner (ee-rk-eelnoud-runner build()) writes from the register entry read this check (the same uuid), as of the record's own day (status_as_of), byte for byte: stage, status, status day, committee, title, deadline; the laws' adopted texts (riigikogu/seadused/) are not compared (their builder is not rebuilt)",
     "ok": true,
-    "records_held": 9060,
-    "versions_checked": 9060,
+    "records_held": 9065,
+    "versions_checked": 9065,
     "versions_differ": 0
    }
   }
