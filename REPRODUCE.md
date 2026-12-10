@@ -188,8 +188,7 @@ These were made after looking at the data, and are in the code.
 
 ## What an AI model did
 
-This repository was built on 2026-10-28 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5**
-(model id `claude-opus-5-5`), working from a goal set by the user at Lexifina: private "git for law" repositories for
+This repository was built on 2026-10-28 by an AI model, working from a goal set by the user at Lexifina: private "git for law" repositories for
 some smaller countries, to the standard of Lexifina's existing corpora (Swiss, UK, US, German).
 
 The model:
