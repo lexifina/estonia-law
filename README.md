@@ -77,7 +77,7 @@ Iga muudatus omistatakse muutmisaktile, mille Riigi Teataja märked nimetavad, s
 
 ## Litsents
 
-Vt [`LICENSE`](LICENSE). Õigusakti tekst ei ole autoriõigusega kaitstud (autoriõiguse seadus § 5 p 3); ajalugu, commit'ide sõnumid, tabelid ja tööriistad on CC0 1.0 all.
+Vt [`LICENSE`](LICENSE). Õigusakti tekst ei ole autoriõigusega kaitstud (autoriõiguse seadus § 5 p 3); ajalugu, commit'ide sõnumid, tabelid ja tööriistad on CC0 1.0 all. Riigi Teatajal ei ole avaandmetele eraldi kasutustingimusi (avaandmete portaal avaldab andmestiku litsentsiga CC BY-SA 4.0); iga seadus viitab oma tekstile Riigi Teatajas, nagu nõuab Riigi Teataja seaduse § 12.
 
 Ükski tehisintellekti mudel ei kirjutanud ega muutnud õigusakti teksti ning ajaloo ehitamisel ei kasutata ühtegi mudelit; skriptid kirjutas tehisintellekti mudel (vt [`REPRODUCE.md`](REPRODUCE.md)).
 

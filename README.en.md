@@ -77,7 +77,7 @@ Each change is credited to the amending act Riigi Teataja's marks name, by its r
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The legal text is not protected by copyright (Autoriõiguse seadus § 5 p 3); the history, commit messages, tables and tools are CC0 1.0.
+See [`LICENSE`](LICENSE). The legal text is not protected by copyright (Autoriõiguse seadus § 5 p 3); the history, commit messages, tables and tools are CC0 1.0. Riigi Teataja has no separate terms of use for open data (the Open Data Portal lists its dataset under CC BY-SA 4.0); each law links its text in Riigi Teataja, as Riigi Teataja seadus § 12 requires.
 
 No AI model wrote or changed legal text, and none runs when the history is built; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 

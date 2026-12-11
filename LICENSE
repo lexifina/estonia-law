@@ -16,3 +16,10 @@ dedicated to the public domain under CC0 1.0 Universal:
 https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
 To the extent possible under law, Lexifina has waived all copyright and related or neighbouring rights to this work.
+
+Terms of Riigi Teataja's open data, as the Riigi Teataja Division of the Ministry of Justice and Digital Affairs
+stated them in December 2026: Riigi Teataja has no separate terms of use for open data; the Estonian Open Data
+Portal lists the Riigi Teataja dataset under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Under
+Riigi Teataja seadus § 12 lõige 1, a legal act published elsewhere must refer to its text in Riigi Teataja: every
+law's README here links its Riigi Teataja page. The texts are read through Riigi Teataja's public API
+(https://www.riigiteataja.ee/public-api/api/v1/akt/<id>/xml, the address used since 1 June 2026).
