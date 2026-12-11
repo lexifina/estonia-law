@@ -1,8 +1,8 @@
-# § 74. Õhukvaliteedi parandamise kava sisu
+# § 74. Õhukvaliteedi parandamise kava ja tegevuskava sisu
 
-(1) Õhukvaliteedi parandamise kava sisaldab järgmisi andmeid ja dokumente:
+(1) Õhukvaliteedi parandamise kava ja tegevuskava sisaldavad järgmisi andmeid ja dokumente:
 
-- 1) õhukvaliteedi parandamise kava koostamise ja elluviimise eest vastutavate isikute nimed, ametikohad ja kontaktandmed;
+- 1) koostamise ning elluviimise eest vastutava isiku nimi, ametikoht ja kontaktandmed;
 
 - 2) õhukvaliteedi piirkonna või linnastu kaart ning paikse mõõtejaama geograafilised koordinaadid ja asukoha kaart;
 
@@ -16,7 +16,7 @@
 
 - 7) õhukvaliteedi piirkonnas kaitset vajavate objektide andmed;
 
-- 8) välisõhu seisund, tegevuskava koostamisele eelnenud viie aasta jooksul saadud õhukvaliteedi hindamise tulemused, tegevuskava koostamisel mõõdetud saasteaine sisaldus ja kasutatud määramismeetodite andmed;
+- 8) välisõhu seisund, õhukvaliteedi parandamise kava ja tegevuskava koostamisele eelnenud viie aasta jooksul saadud õhukvaliteedi hindamise tulemused, õhukvaliteedi parandamise kava ja tegevuskava koostamisel mõõdetud saasteainete sisaldus ja kasutatud määramismeetodite andmed;
 
 - 9) andmed saaste päritolu kohta, sealhulgas õhukvaliteedi piirkonna või linnastu peamiste välisõhu saastet põhjustavate heiteallikate nimekiri koos heiteallikate asukohakaardi ja geograafiliste koordinaatidega, õhukvaliteedi piirkonna või linnastu paiksetest heiteallikatest välisõhku paisatavate saasteainete heitkoguste ja hajumisarvutuse koondandmed, teistest õhukvaliteedi piirkondadest või linnastutest pärineva saaste andmed;
 
@@ -34,10 +34,26 @@
 
 - 16) õhukvaliteedi parandamiseks ja eesmärkide täitmiseks vajaliku aja prognoos;
 
-- 17) andmed tegevuskava koostamisel kasutatud abimaterjalide kohta.
+- 17) andmed õhukvaliteedi parandamise kava ja tegevuskava koostamisel kasutatud abimaterjalide kohta;
+
+- 18) lähtestsenaarium, mis näitab, kuidas heitkogused ja saasteainete kontsentratsioonid muutuksid uusi meetmeid rakendamata;
+
+- 19) käsitletavate võimalike õhusaaste vähendamise meetmete loetelu, nende kirjeldus, vastutav asutus, iga meetme hinnanguline mõju heitkoguste vähenemisele tonnides aastas ning võimaluse korral saasteainete kontsentratsioonide vähenemisele;
+
+- 20) valitud meetmete loetelu, nende mõju hinnang, sealhulgas arvutusliku hindamise tulemused, rakendamise ajakava, vastutavad osalejad ning kombineeritud meetmete oodatav mõju heitkogustele ja saasteainete kontsentratsioonile igas proovivõtukohas;
+
+- 21) hinnanguline aastaarv, kui saavutatakse iga käsitletava saasteaine vastavus piir- või sihtväärtustele, ning meetmete valiku põhjendus, samuti põhjendus mõne tõhusa meetme valikust väljajätmise kohta;
+
+- 22) põhjendus selle kohta, kuidas kavandatud meetmed tagavad, et taseme ületamise kestus jääb võimalikult lühikeseks, arvestades ka meetmete rakendamise ajakava;
+
+- 23) lisaandmed ilmastiku, topograafia, kaitset vajavate objektide, võimalike hilisemate lisameetmete, sotsiaal-majanduslike aspektide, kasutatud prognoosimudelite ja andmetöötlusmetoodika kohta, sealhulgas hinnangud määramatuse kohta;
+
+- 24) andmed üldsuse teavitamise ja kaasamise kohta, esitatud ettepanekud ja seisukohad ning otsus nende arvestamise kohta;
+
+- 25) andmed varem valitud meetmete rakendamise ja tõhususe kohta, kui kava ajakohastatakse.
 
 (2) Kui on ületatud saasteaine kohta käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi piir- või sihtväärtus, mille saavutamise tähtaeg on juba möödunud, peab õhukvaliteedi parandamise kava sisaldama asjakohaseid meetmeid, et saavutamata jäämise ajavahemik oleks võimalikult lühike.
 
-(3) Õhukvaliteedi parandamise kava võib sisaldada käesoleva seaduse § 78 lõigetes 1–4 nimetatud meetmeid.
+(3) Õhukvaliteedi parandamise kava ja tegevuskava võivad sisaldada käesoleva seaduse § 78 lõigetes 1–4 nimetatud meetmeid.
 
-(4) Õhukvaliteedi parandamise kava peab võimaluste piires vastama käesoleva seaduse § 108 lõikes 2 nimetatud teatavate õhusaasteainete heitkoguste vähendamise riiklikule programmile ja § 63 lõikes 5 nimetatud välisõhus leviva müra vähendamise tegevuskavale.
+(4) Õhukvaliteedi parandamise kava ja tegevuskava peavad võimaluste piires vastama käesoleva seaduse § 108 lõikes 2 nimetatud õhusaasteainete vähendamise programmile ja § 63 lõikes 5 nimetatud müra vähendamise tegevuskavale.

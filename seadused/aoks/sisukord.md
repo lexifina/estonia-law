@@ -24,7 +24,7 @@
 
 - 4. jagu Ebameeldiva või ärritava lõhnaga aine
 
-3. peatükk Õhukvaliteedi parandamise kava
+3. peatükk Õhukvaliteedi parandamise kava ja tegevuskava
 
 4. peatükk Paiksete heiteallikate saasteainete heitkoguste reguleerimine
 

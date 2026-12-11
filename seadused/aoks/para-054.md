@@ -20,7 +20,7 @@
 
 (4) Elanikkonnarühmade kohta, keda teavitamis- või häiretaseme ületamine võib mõjutada, esitatakse vähemalt järgmised andmed:
 
-- 1) mõjutatavad elanikkonna tundlikud rühmad;
+- 1) mõjutatavad elanikkonna tundlikud ja haavatavad rühmad;
 
 - 2) tõenäoliste sümptomite kirjeldus;
 

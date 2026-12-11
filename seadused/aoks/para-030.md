@@ -14,17 +14,19 @@
 
 - 1) välisõhu kvaliteedi hindamine riiklikul tasandil;
 
-- 2) eri mõõtesüsteemide, sealhulgas meetodite, seadmete, võrkude, laborite ja nende mõõtmistäpsuste asjakohasuse analüüsimine, mõõtmistäpsuse tagamine ja hindamismeetodite analüüs;
+- 2) eri mõõtesüsteemide, sealhulgas meetodite, seadmete, võrkude, arvutusliku hindamise, laborite ja nende mõõtmistäpsuse asjakohasuse analüüsimine, mõõtmistäpsuse ja seirevõrgu toimimise ja hoolduse tagamine, hindamismeetodite analüüs ning mõõtmisandmete edastamine ja jagamine;
 
-- 3) Euroopa Komisjoni korraldatavate õhukvaliteedi hindamise kvaliteedi tagamise programmide koordineerimine Eestis ning koostöö teiste Euroopa Liidu liikmesriikide ja Euroopa Komisjoniga;
+- 3) Euroopa Komisjoni korraldatavate õhukvaliteedi hindamise kvaliteedi tagamise programmide koordineerimine Eestis ning koostöö teiste Euroopa Liidu liikmesriikide ja Euroopa Komisjoniga, sealhulgas piiriülese õhusaaste vallas;
 
 - 4) osalemine Euroopa Komisjoni korraldatavates õhukvaliteedi hindamise kvaliteedi tagamise programmide võrdluskatsetes;
 
 - 5) õhukvaliteedi andmete kogumise ja esitamise kvaliteedi tagamine ning kvaliteedikontrolli süsteemi nõuetekohane rakendamine;
 
-- 6) avalikkuse teavitamine õhukvaliteedi tasemest;
+- 6) avalikkuse teavitamine õhukvaliteedi tasemest ja indeksist;
 
 - 7) keskkonnaseisundi kahjustamise ja ohuolukordade esinemise korral operatiivselt asjaomaste institutsioonide teavitamine.
+
+(5²) Õhukvaliteedi indeks sisaldab kord tunnis uuendatavaid andmeid vääveldioksiidi, lämmastikdioksiidi, peenosakeste (PM10), eriti peenete osakeste (PM2,5) ja osooni kohta. Õhukvaliteedi indeks tugineb Euroopa Keskkonnaameti esitatud Euroopa tasandi õhukvaliteedi indeksitele ja sisaldab teavet õhusaasteainete tervisemõju kohta.
 
 (6) Õhukvaliteedi hindamiseks kasutatakse:
 
