@@ -12,9 +12,9 @@ Käesolevas punktis nimetatud isikul on õigus pensionile viis aastat enne riikl
 
 Käesoleva paragrahvi punkti 2 alusel sooduspensionile õigust andva töötamise hulka arvatakse ka töötamine punktis 1 nimetatud tootmisaladel, töödel, kutsealadel ja ametikohtadel.
 
-3)
+3) [Kehtetu]
 
-4)
+4) [Kehtetu]
 
 Käesolevas paragrahvis ettenähtud tingimustel määratakse pension isikutele, kellel on vähemalt 15-aastane Eestis omandatud pensionistaaž.
 
