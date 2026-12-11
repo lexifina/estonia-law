@@ -1,5 +1,7 @@
-# § 16. Keskmise kokkupuute näitaja ja selle vähendamise eesmärk
+# § 16. Keskmise kokkupuute näitaja, keskmise kokkupuute vähendamise kohustus ja keskmise kokkupuute vähendamise eesmärk
 
-(1) Keskmise kokkupuute näitaja on linnakeskkonna taustapiirkondades tehtud mõõtmiste põhjal määratud ja elanikkonna kokkupuudet eriti peenete osakestega (PM2,5) iseloomustav keskmine tase, mille põhjal arvutatakse riigi jaoks eriti peenete osakestega keskmise kokkupuute näitaja vähendamise eesmärk ja kohustuslikult saavutatav õhukvaliteedi tase.
+(1) Keskmise kokkupuute näitaja on territoriaalüksuse linnakeskkonna taustapiirkondades tehtud mõõtmistega määratud ning elanikkonna kokkupuudet eriti peenete osakeste (PM2,5) ja lämmastikdioksiidiga (NO2) iseloomustav keskmine tase, mille abil kontrollitakse, kas keskmise kokkupuute vähendamise kohustus on täidetud ja keskmise kokkupuutetaseme eesmärk territoriaalüksuses on saavutatud.
 
-(2) Eriti peenete osakestega keskmise kokkupuute näitaja vähendamise eesmärk on inimese tervisele olulise ebasoodsa mõju vähendamiseks käesoleva seaduse § 47 lõike 1 alusel kehtestatud keskmise kokkupuute näitaja protsentuaalne vähendamine baasaasta suhtes, mis tuleb võimaluse korral saavutada sama sätte alusel kehtestatud ajaks ja mille saavutamiseks nähakse ette asjakohased meetmed, mis ei too kaasa ebaproportsionaalselt suuri kulutusi.
+(2) Keskmise kokkupuute vähendamise kohustus on inimese tervisele avalduva olulise ebasoodsa mõju vähendamiseks käesoleva seaduse § 47 lõike 1 alusel kehtestatud määruse kohase keskmise kokkupuute näitaja protsentuaalne vähendamine määratud tähtaja jooksul, misjärel ei tohi saavutatud näitajat ületada.
+
+(3) Keskmise kokkupuute vähendamise eesmärk on saavutada inimese tervisele kahjuliku mõju vähendamiseks keskmise kokkupuute näitaja tase, mida ei tohi pärast saavutamist ületada.

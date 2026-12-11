@@ -18,11 +18,11 @@
 
 (5) Õhukvaliteedi eesmärgid käesoleva seaduse tähenduses on õhukvaliteedi piirväärtused, sihtväärtused ja kohustuslikult saavutatavad õhukvaliteedi taseme määrad, mis on sätestatud käesoleva seaduse § 47 lõike 1 alusel.
 
-(6) Tahm ehk must süsinik käesoleva seaduse tähenduses on süsinikku sisaldavad tahked osakesed, mis absorbeerivad valgust.
+(6) [Kehtetu]
 
 (7) Õhusaasteainete vähendamise programm sisaldab vähemalt:
 
-- 1) Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284, mis käsitleb teatavate õhusaasteainete riiklike heitkoguste vähendamist, millega muudetakse direktiivi 2003/35/EÜ ning tunnistatakse kehtetuks direktiiv 2001/81/EÜ (EMPs kohaldatav tekst) (ELT L 344, 17.12.2016, lk 1–31), III lisa 1. osas sätestatud minimaalsete nõuete kohast sisu;
+- 1) Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284 III lisa 1. osas sätestatud minimaalsete nõuete kohast sisu;
 
 - 2) saasteainete heitkoguste vähendamise kohustuslikke meetmeid, mis on sätestatud Euroopa Parlamendi ja nõukogu direktiivi (EL) 2016/2284 III lisa 2. osas, ning nende rakendamise tähtaegu ja andmeid meetmete maksumuse kohta;
 

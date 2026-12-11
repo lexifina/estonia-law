@@ -28,9 +28,25 @@
 
 - 13) elavhõbe (Hg).
 
+(1¹) Õhukvaliteeti hinnatakse järgmiste saasteainete suhtes:
+
+- 1) summaarne gaasiline elavhõbe;
+
+- 2) must süsinik (BC);
+
+- 3) ülipeened osakesed (PM0,1);
+
+- 4) ammoniaak.
+
+(1²) Summaarne gaasiline elavhõbe käesoleva seaduse tähenduses on elementaarelavhõbeda aur (Hg⁰) ja reaktiivne gaasiline elavhõbe, mis tähendab vesilahustuvaid elavhõbedaühendeid, millel on piisavalt kõrge aururõhk gaasifaasis püsimiseks.
+
+(1³) Must süsinik (BC) ehk tahm käesoleva seaduse tähenduses on süsinikku sisaldav aerosool, mida mõõdetakse valguse neeldumise kaudu.
+
 (2) Peenosakesed (PM10) on käesoleva seaduse tähenduses osakesed, mis standardi EVS-EN 12341 või muu samaväärse rahvusvahelise või Euroopa standardiorganisatsiooni standardi kohasel proovivõtmisel ja mõõtmisel 50 protsendil juhtudest läbivad kümne mikromeetri suuruse aerodünaamilise diameetriga mõõduselektiivse ava.
 
 (3) Eriti peened osakesed (PM2,5) on käesoleva seaduse tähenduses osakesed, mis standardi EVS-EN 12341 või muu samaväärse rahvusvahelise või Euroopa standardiorganisatsiooni standardi kohasel proovivõtmisel ja mõõtmisel 50 protsendil juhtudest läbivad 2,5 mikromeetri suuruse aerodünaamilise diameetriga mõõduselektiivse ava.
+
+(3¹) Ülipeened osakesed (PM0,1) käesoleva seaduse tähenduses on osakesed, mille läbimõõt on 100 nanomeetrit või vähem ja mille puhul mõõdetakse ülipeenete osakeste arvu kuupsentimeetri kohta suurusvahemikus, mille alampiir on 10 nanomeetrit ja ülempiir puudub.
 
 (4) Polütsüklilised aromaatsed süsivesinikud käesoleva paragrahvi lõike 1 punkti 9 tähenduses on orgaanilised ühendid, mis koosnevad vähemalt kahest konjugeeritud, ainult süsinikku ja vesinikku sisaldavast aromaatsest tuumast.
 

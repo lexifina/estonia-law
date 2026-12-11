@@ -14,7 +14,7 @@
 
 - 5) kontrollima heiteallikast väljuvate gaaside koostist ja saasteainete heitkoguste suurust ning nende vastavust õhusaasteloas või keskkonnakompleksloas sätestatule ja käesoleva seaduse § 105 lõike 3 või tööstusheite seaduse § 73, 76 või § 79 lõike 3 alusel kehtestatud piirväärtustele;
 
-- 6) hindama vähemalt üks kord aastas, kui õhusaasteloas või keskkonnakompleksloas ei ole sätestatud teisiti, õhukvaliteedi vastavust saasteaine kohta käesoleva seaduse § 47 lõigete 1 ja 2 alusel kehtestatud õhukvaliteedi piir- või sihtväärtusele väljaspool käitise tootmisterritooriumi, kui heiteallikast väljutatava saasteaine heide võib tõenäoliselt põhjustada õhukvaliteedi piirkonna või linnastu käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi ülemise hindamispiiri ületamist;
+- 6) hindama vähemalt üks kord aastas, kui õhusaasteloas või keskkonnakompleksloas ei ole sätestatud teisiti, õhukvaliteedi vastavust saasteaine kohta käesoleva seaduse § 47 lõigete 1 ja 2 alusel kehtestatud õhukvaliteedi piir- või sihtväärtusele väljaspool käitise tootmisterritooriumi, kui heiteallikast väljutatava saasteaine heide võib tõenäoliselt põhjustada õhukvaliteedi piirkonna või linnastu käesoleva seaduse § 47 lõike 1 alusel kehtestatud õhukvaliteedi hindamispiiri ületamist;
 
 - 7) teavitama õhusaasteloa või keskkonnakompleksloa andjat olulisest keskkonnahäiringust, mis kaasneb käitaja tegevusega, olenemata sellest, kas õhusaasteloas või keskkonnakompleksloas sätestatud nõuded on järgitud;
 

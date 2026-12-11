@@ -4,7 +4,7 @@
 
 - 1) õhukvaliteedi piirväärtused;
 
-- 2) õhukvaliteedi piirväärtuse lubatud ületamise määra;
+- 2) [Kehtetu]
 
 - 3) õhukvaliteedi sihtväärtused;
 
@@ -20,7 +20,7 @@
 
 - 8) õhukvaliteedi hindamispiirid;
 
-- 9) keskmise kokkupuute näitaja vähendamise eesmärgi baasaasta suhtes ja selle saavutamise tähtaja;
+- 9) keskmise kokkupuute vähendamise kohustuse ja eesmärgi;
 
 - 10) kohustuslikult saavutatava õhukvaliteedi taseme.
 

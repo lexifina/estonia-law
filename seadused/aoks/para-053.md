@@ -6,4 +6,4 @@
 
 (3) Teavet arseeni, kaadmiumi, nikli, elavhõbeda, benso(a)püreeni ja muude polütsükliliste aromaatsete süsivesinike välisõhus sisaldumise ning maapinnale sadestumise kohta ajakohastatakse vähemalt üks kord aastas.
 
-(4) Õhukvaliteedi ülemise hindamispiiri ületamise korral ajakohastatakse teavet saasteaine sisalduse kohta vähemalt üks kord päevas.
+(4) Õhukvaliteedi hindamispiiri ületamise korral ajakohastatakse teavet saasteaine sisalduse kohta vähemalt üks kord päevas.

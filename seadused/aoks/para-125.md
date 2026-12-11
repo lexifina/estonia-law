@@ -1,6 +1,6 @@
-# § 125. Riiklikul või kohaliku omavalitsuse tasandil õhukvaliteedi seire käigus tehtavate paiksete või indikaatormõõtmiste tulemuste aastaaruanne
+# § 125. Riiklikul või kohaliku omavalitsuse tasandil õhukvaliteedi seire käigus tehtavate paiksete või pisteliste mõõtmiste tulemuste aastaaruanne
 
-(1) Riiklikul või kohaliku omavalitsuse tasandil õhukvaliteedi seire käigus tehtavate paiksete või indikaatormõõtmiste tulemuste aastaaruanne peab sisaldama vähemalt käesoleva paragrahvi lõigetes 2–7 nimetatud andmeid.
+(1) Riiklikul või kohaliku omavalitsuse tasandil õhukvaliteedi seire käigus tehtavate paiksete või pisteliste mõõtmiste tulemuste aastaaruanne peab sisaldama vähemalt käesoleva paragrahvi lõigetes 2–7 nimetatud andmeid.
 
 (2) Vääveldioksiidi, lämmastikdioksiidi ning lämmastikoksiidide, peenosakeste ja eriti peenete osakeste ning plii sisalduse mõõtmistulemuste aruanne peab sisaldama järgmisi andmeid:
 
@@ -16,7 +16,7 @@
 
 - 6) vääveldioksiidi ja lämmastikdioksiidi kohta kehtestatud õhukvaliteedi häiretaseme ületamiste arvu ja kirjeldust.
 
-(3) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud eriti peenete osakeste kohta kehtestatud õhukvaliteedi keskmise piirväärtuse ületamise ning piirväärtuse ja selle lubatud ületamise määra summaarsete ületamiste andmetes peavad olema märgitud ületamise kuupäev, ületamise tund või ületamistundide arv kokku ning saasteainete sisalduse mõõdetud väärtused.
+(3) Käesoleva paragrahvi lõike 2 punktis 4 nimetatud eriti peenete osakeste kohta kehtestatud õhukvaliteedi keskmise piirväärtuse ületamise ning piirväärtuse summaarsete ületamiste andmetes peavad olema märgitud ületamise kuupäev, ületamise tund või ületamistundide arv kokku ning saasteainete sisalduse mõõdetud väärtused.
 
 (4) Benseeni ja süsinikoksiidi sisalduse mõõtmistulemuste aruanne peab sisaldama järgmisi andmeid:
 
@@ -48,6 +48,6 @@
 
 - 4) arseeni, kaadmiumi, nikli, elavhõbeda, benso(a)püreeni ja muude polütsükliliste aromaatsete süsivesinike sadestuse üldkogust.
 
-(7) Saasteainete sisalduse mõõtmistulemuste aruanne peab sisaldama teavet käesoleva seaduse § 47 lõike 1 alusel kehtestatud iga saasteaine sisalduse piir- või sihtväärtuse protsentides väljendatud hindamispiiri ületamise kohta ning teavet iga saasteaine sisalduse määramiseks kasutatud meetodi kohta.
+(7) Saasteainete sisalduse mõõtmistulemuste aruanne peab sisaldama teavet käesoleva seaduse § 47 lõike 1 alusel kehtestatud iga saasteaine hindamispiiri ületamise kohta ning teavet iga saasteaine sisalduse määramiseks kasutatud meetodi kohta.
 
 (8) Aastaaruandes esitatud teabega saasteainete sisalduse kehtestatud piirnormide ületamiste kohta peab kaasnema nendest ületamistest tuleneva mõju kokkuvõttev hinnang.

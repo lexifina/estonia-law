@@ -1,3 +1,3 @@
-# § 36. Indikaatormõõtmised
+# § 36. Pistelised mõõtmised
 
-Indikaatormõõtmised on ebaregulaarsed ühekordsed mõõtmised, mis vastavad vähem rangetele nõuetele kui paiksed mõõtmised.
+Pistelised mõõtmised on mõõtmised, mis tehakse õhukvaliteedi taseme kindlakstegemiseks ja õhukvaliteedi hindamiseks kalendriaasta jooksul kas korrapäraste ajavahemike tagant või juhuslikult võetud proovide abil ning millele esitatavad nõuded pole nii ranged kui paiksete mõõtmiste puhul.
