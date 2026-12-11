@@ -165,10 +165,11 @@ class Reader:
                 'note': note}
 
     def meta(self) -> dict:
-        md = self.root.find(self.t('metaandmed'))
-        f = lambda p: md.findtext('/'.join(self.t(x) for x in p.split('/')))
-        own = md.find(self.t('avaldamismarge'))
-        enacted = md.find(self.t('vastuvoetud'))
+        mds = self.root.findall(self.t('metaandmed'))
+        f = lambda p: next((s for m in mds for s in [m.findtext('/'.join(self.t(x) for x in p.split('/')))]
+                            if s and s.strip()), None)
+        own = next((e for m in mds for e in [m.find(self.t('avaldamismarge'))] if e is not None), None)
+        enacted = next((e for m in mds for e in [m.find(self.t('vastuvoetud'))] if e is not None), None)
         return {
             'id': (f('globaalID') or '').strip(), 'group': (f('terviktekstiGrupiID') or '').strip(),
             'kind': (f('tekstiliik') or '').strip(), 'issuer': (f('valjaandja') or '').strip(),
@@ -180,6 +181,7 @@ class Reader:
                         'in_force': day_of(enacted.findtext(self.t('joustumine'))),
                         'ref': self.ref(enacted.find(self.t('avaldamismarge')))} if enacted is not None else None,
             'amendments': [self.mark(m) for m in self.root.findall(self.t('muutmismarge'))],
+            **({'from': html_in_force(self)} if not day_of(f('kehtivus/kehtivuseAlgus')) and html_in_force(self) else {}),
             'corrections': [{'day': day_of(v.findtext(self.t('veaparandusKuupaev'))),
                              'text': re.sub(r'\s+', ' ', v.findtext(self.t('veaparandusTekst')) or '').strip()}
                             for v in self.root.iter(self.t('veaparandus'))],
@@ -245,6 +247,8 @@ class Reader:
             return []
         if not texts and self.repealed(e):
             texts = ['[Kehtetu]']
+        elif len(texts) == 1 and not num and re.fullmatch(r'\(?\d+[\d¹²³⁴⁵⁶⁷⁸⁹⁰]*[).]?', texts[0]) and self.repealed(e):
+            texts = [texts[0] + ' [Kehtetu]']
         self.uid += 1
         for i, s in enumerate(texts):
             out.append({'level': level, 'text': f'{num} {s}'.strip() if i == 0 and num else s, 'u': self.uid})
@@ -272,6 +276,9 @@ class Reader:
             nr_e = p.find(self.t('paragrahvNr'))
             nr = (nr_e.text or '').strip() if nr_e is not None else ''
             sup = nr_e.get('ylaIndeks') if nr_e is not None else None
+            _m = re.match(r'\s*§\s*(\d+)\s*(?:<sup>\s*(\d+)\s*</sup>)?', p.findtext(self.t('kuvatavNr')) or '')
+            if _m and _m.group(1) == nr:     # the displayed number decides (ÜRPS § 26 has a stray ylaIndeks)
+                sup = _m.group(2)
             key = f'{int(nr):03d}' + (f'b{sup}' if sup else '') if nr.isdigit() else re.sub(r'\W+', '-', nr)
             label = html_text(p.findtext(self.t('kuvatavNr')) or f'§ {nr}.').rstrip('.')
             lines: list[dict] = []
@@ -290,7 +297,7 @@ class Reader:
         def walk(e, path: list[str]):
             for c in e:
                 n = self.name(c)
-                if n in ('peatykk', 'jagu', 'osa', 'alljagu'):
+                if n in ('peatykk', 'jagu', 'osa', 'alljagu', 'jaotis', 'alljaotis'):
                     h = heading(c, n)
                     heads.append({'path': path + [h], 'marks': self.own_marks(c)})
                     self.order.append(('head', h))
@@ -306,6 +313,11 @@ class Reader:
                                   'lines': [{'level': 0, 'text': l} for l in self.sisu_lines(c)], 'marks': self.marks_in(c)})
                     self.order.append(('unit', 'preambul'))
         walk(sisu, [])
+        if not any(u['key'] != 'preambul' for u in units) and sisu is not None \
+                and sisu.find('.//' + self.t('HTMLKonteiner')) is not None:
+            self.order, self.notes = [], []
+            units, heads = html_sections(self, sisu)
+            self.from_html = True
         return units, heads
 
 
@@ -410,10 +422,12 @@ def read_versions(act: dict, offline: bool) -> list[dict]:
         rd = Reader(xml)
         meta = rd.meta()
         units, heads = rd.sections()
-        if str(meta['group']) != str(act['group']) or str(meta['id']) != str(r['id']):
+        if str(meta['group']) != str(act['group']) and str(meta['id']) != str(r['id']):
             raise SystemExit(f'{act["slug"]}: version {r["id"]} does not identify itself as listed')
+        meta['id'] = str(r['id'])
         out.append({'id': str(r['id']), 'meta': meta, 'units': units, 'heads': heads, 'notes': rd.notes, 'order': rd.order,
                     'sha256': hashlib.sha256(xml).hexdigest(), 'xml': f'{API}/akt/{r["id"]}/xml'})
+    out = [v for v in out if v['meta']['from']] or out
     out.sort(key=lambda v: v['meta']['from'])
     # A few older marks give the Riigi Teataja reference without the act's id; the act-level list of amending acts
     # in the same versions gives the id for that reference.
@@ -427,6 +441,14 @@ def read_versions(act: dict, offline: bool) -> list[dict]:
             for m in h['marks']:
                 if not m['act'] and m['label'] in by_label:
                     m['act'] = by_label[m['label']]
+    def _pub(v):
+        return ((v['meta']['ref'] or {}).get('published') or '', len(v['id']), v['id'])
+    keep = {}
+    for v in out:
+        k = v['meta']['from']
+        if k not in keep or _pub(v) > _pub(keep[k]):
+            keep[k] = v
+    out = [v for v in out if keep[v['meta']['from']] is v]
     for a, b in zip(out, out[1:]):
         if a['meta']['from'] == b['meta']['from']:
             raise SystemExit(f'{act["slug"]}: two versions valid from {a["meta"]["from"]}')
@@ -945,3 +967,77 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# ---------------------------------------------------------------- acts held only as HTML (added by scripts/eefleet)
+
+_ET_MONTHS = {'jaanuar': 1, 'veebruar': 2, 'märts': 3, 'aprill': 4, 'mai': 5, 'juuni': 6, 'juuli': 7, 'august': 8,
+              'september': 9, 'oktoober': 10, 'november': 11, 'detsember': 12}
+
+
+def _html_lines(reader, sisu):
+    """The act's HTML as display lines (one per paragraph or line break), images as a marker line."""
+    import html as _h
+    out = []
+    for e in sisu.iter():
+        n = reader.name(e)
+        if n == 'HTMLKonteiner':
+            # a section begun after a blank line inside one paragraph (RERS §§ 68-69) starts a new line
+            s = re.sub(r'\n[ \t]*\n\s*(?=§\s*\d)', '<br>', e.text or '')
+            s = re.sub(r'\s+', ' ', s)      # other source line breaks are spaces, as a browser shows them
+            s = re.sub(r'(?i)<\s*(?:br|/p|p|/div|div|tr|/tr|/li|li)\b[^>]*>', '\n', s)
+            s = _h.unescape(re.sub(r'<[^>]+>', '', s)).replace('\xa0', ' ')
+            out += [re.sub(r'\s+', ' ', l).strip() for l in s.split('\n')]
+        elif n == 'fail':
+            out.append(f"[Pilt Riigi Teataja tekstis: {e.get('failNimi') or 'fail'}]")
+    return [l for l in out if l]
+
+
+def html_in_force(reader):
+    """'Käesolev seadus jõustub (alates) 1993. aasta 1. aprillist' -> '1993-04-01'."""
+    sisu = reader.root.find(reader.t('sisu'))
+    if sisu is None or sisu.find('.//' + reader.t('HTMLKonteiner')) is None:
+        return None
+    text = ' '.join(_html_lines(reader, sisu))
+    m = re.search(r'[Kk]äesolev seadus jõustub (?:alates )?(\d{4})\. aasta (\d{1,2})\. ([a-zäõöü]+)', text)
+    if not m:
+        return None
+    mon = next((v for k, v in _ET_MONTHS.items() if m.group(3).startswith(k)), None)
+    return f'{m.group(1)}-{mon:02d}-{int(m.group(2)):02d}' if mon else None
+
+
+def html_sections(reader, sisu):
+    """Sections of an act held only as HTML: a section starts at a line '§ N. …', a chapter at a line 'N peatükk'
+    (Roman or Arabic) followed by its title. Lines before the first chapter or section (proclamation note) and from the
+    signature on ('Riigikogu esimees …', 'Õiend …') are kept as notes, not text."""
+    units, heads = [], []
+    path, cur, pending_head = [], None, None
+    for line in _html_lines(reader, sisu):
+        if re.match(r'^(?:Riigikogu|Ülemnõukogu|Eesti Vabariigi Ülemnõukogu) (?:ase)?esimees\b', line) or line == 'Õiend':
+            cur = 'end'
+        if cur == 'end':
+            reader.notes.append({'kind': 'html', 'text': line})
+            continue
+        if pending_head is not None:
+            h = f'{pending_head} {line}'
+            heads.append({'path': [h], 'marks': []})
+            reader.order.append(('head', h))
+            path, pending_head = [h], None
+            continue
+        if re.fullmatch(r'(?:[IVXLC]+|\d+)\.? peatükk', line):
+            pending_head = line
+            continue
+        m = re.match(r'^§\s*(\d+)\s*([¹²³⁴⁵⁶⁷⁸⁹⁰]*)\.\s*(.*)$', line)
+        if m:
+            sup = m.group(2).translate(str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹', '0123456789'))
+            key = f'{int(m.group(1)):03d}' + (f'b{sup}' if sup else '')
+            cur = {'key': key, 'label': f'§ {m.group(1)}{m.group(2)}', 'title': '', 'section': list(path),
+                   'lines': [{'level': 0, 'text': m.group(3)}] if m.group(3) else [], 'marks': []}
+            units.append(cur)
+            reader.order.append(('unit', key))
+            continue
+        if cur is None:
+            reader.notes.append({'kind': 'html', 'text': line})
+            continue
+        cur['lines'].append({'level': 0, 'text': line})
+    return units, heads
