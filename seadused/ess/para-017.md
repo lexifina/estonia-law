@@ -18,6 +18,6 @@
 
 (8) Tarbijakaitse ja Tehnilise Järelevalve Amet võib vajaduse korral kooskõlastada raadiosageduste kasutamise õiguse üleandmise või kasutuslepingu alusel kasutamiseks andmise Konkurentsiametiga. Tarbijakaitse ja Tehnilise Järelevalve Ametil on õigus keelduda raadiosageduste kasutamise õiguse üleandmisest või kasutuslepingu alusel kasutamiseks andmisest, kui see moonutab konkurentsi.
 
-(9) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab käesoleva paragrahvi lõikes 2 sätestatud taotluse, lõikes 5 nimetatud teate vormid ja lõikes 5 sätestatud teates sisalduva informatsiooni oma veebilehel.
+(9) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab käesoleva paragrahvi lõikes 5 sätestatud teates sisalduva informatsiooni oma veebilehel.
 
-(10) Raadiosageduste kasutamise õiguse üleandmise ja kasutuslepingu alusel kasutamiseks andmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(10) [Kehtetu]

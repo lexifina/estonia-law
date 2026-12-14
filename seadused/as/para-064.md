@@ -1,6 +1,6 @@
-# § 64. Alkoholi hoidmine või ladustamine müügisaalita müügikohas
+# § 64. Alkoholi hoidmise või ladustamise piirangute rikkumine
 
-(1) Alkoholi hoidmise või ladustamise eest müügisaalita müügikohas –
+(1) Alkoholi hoidmise või ladustamise piirangute rikkumise eest –
 
 karistatakse rahatrahviga kuni 200 trahviühikut.
 

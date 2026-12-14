@@ -1,6 +1,6 @@
 # § 206. Sagedusloa andmine, muutmine ja kehtivusaja pikendamine
 
-(1) Amatöörraadiojaama tööloa taotluse või tööloa kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 10 eurot.
+(1) Amatöörraadiojaama tööloa taotluse või tööloa kehtivusaja pikendamise taotluse läbivaatamise eest tasutakse riigilõivu 20 eurot.
 
 (2) Sagedusloa andmise või kehtivusaja pikendamise eest ühe simplekssideks kasutatava raadiosageduskanali kohta tasutakse riigilõivu:
 
@@ -44,21 +44,29 @@
 
 (6) Vee- või õhusõiduki raadioloa kuni kolmeks aastaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/3 osa lisas 3 sätestatud määrast iga aasta kohta.
 
+(6¹) Raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale sagedusloa kuni seitsmeks aastaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/7 osa lisas 3 sätestatud määrast iga aasta kohta.
+
 (7) Sagedusloa andmise või kehtivusaja pikendamise eest 12,5 kHz või väiksema kanalisammu puhul tasutakse riigilõivu 50 protsenti käesoleva paragrahvi lõigete 2 ja 4 ning lisa 3 punkti 1 alusel arvutatud riigilõivumäärast.
 
-(7¹) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba, amatöörraadiojaama tööluba ning käesoleva paragrahvi lõigetes 5 ja 5¹ sätestatud võrkude sagedusload, kuni seitsmeks kalendripäevaks andmise eest tasutakse riigilõivu 20 eurot.
+(7¹) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba, amatöörraadiojaama tööluba ning käesoleva paragrahvi lõigetes 5 ja 5¹ sätestatud võrkude sagedusload, kuni seitsmeks kalendripäevaks andmise eest tasutakse riigilõivu 20 eurot iga sagedusloale kantud sageduskanali ja sagedusvahemiku kohta.
 
-(8) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 8–31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/6 osa lisas 3 sätestatud määrast.
+(8) Sagedusloa, välja arvatud raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale antud sagedusluba, vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 8–31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/6 osa lisas 3 sätestatud määrast.
+
+(8¹) Raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale sagedusloa 8–31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/42 osa lisas 3 sätestatud määrast.
 
 (9) Vee- või õhusõiduki raadioloa kuni 31 kalendripäevaks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/12 osa lisas 3 sätestatud määrast.
 
-(10) Sagedusloa, välja arvatud vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 32 kalendripäevast kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/12 osa lisas 3 sätestatud määrast iga kuu kohta.
+(10) Sagedusloa, välja arvatud raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale antud sagedusluba, vee- ja õhusõiduki raadioluba ning amatöörraadiojaama tööluba, 32 kalendripäevast kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/12 osa lisas 3 sätestatud määrast iga kuu kohta.
+
+(10¹) Raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale sagedusloa 32 kalendripäevaks kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/84 osa lisas 3 sätestatud määrast iga kuu kohta.
 
 (11) Vee- või õhusõiduki raadioloa 32 kalendripäevaks kuni 11 kuuks andmise või kehtivusaja pikendamise eest tasutakse riigilõivu 1/24 osa lisas 3 sätestatud määrast iga kuu kohta.
 
 (12) Sagedusloa omaniku soovil sagedusloal märgitud andmete või tingimuste muutmise eest tasutakse riigilõivu 16 eurot.
 
-(13) Sagedusloa omaniku soovil sagedusloal lisas 3 nimetatud tingimuste muutmise eest tasutakse riigilõivu lisaks käesoleva paragrahvi lõikes 12 sätestatud riigilõivumäärale 1/12 osa lisas 3 sätestatud esialgse riigilõivumäära ja muudetud tingimuste esialgsest suurema riigilõivumäära erinevusest iga kuu kohta, mis on jäänud sagedusloa kehtivusaja lõppemiseni.
+(13) Sagedusloa, välja arvatud raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale antud sagedusloa, omaniku soovil sagedusloal lisas 3 nimetatud tingimuste muutmise eest tasutakse riigilõivu lisaks käesoleva paragrahvi lõikes 12 sätestatud riigilõivumäärale 1/12 osa lisas 3 sätestatud esialgse riigilõivumäära ja muudetud tingimuste esialgsest suurema riigilõivumäära erinevusest iga kuu kohta, mis on jäänud sagedusloa kehtivusaja lõppemiseni.
+
+(13¹) Raadioteenuse osutamiseks ringhäälinguvõrgu raadiosaatjale antud sagedusloa omaniku soovil sagedusloal lisas 3 nimetatud tingimuste muutmise eest tasutakse riigilõivu lisaks käesoleva paragrahvi lõikes 12 sätestatud riigilõivumäärale 1/84 osa lisas 3 sätestatud esialgse riigilõivumäära ja muudetud tingimuste esialgsest suurema riigilõivumäära erinevusest iga kuu kohta, mis on jäänud sagedusloa kehtivusaja lõppemiseni.
 
 (14) Sagedusloa omaniku soovil sagedusloal maakondade arvu suurendamise eest tasutakse riigilõivu lisaks käesoleva paragrahvi lõikes 12 sätestatud riigilõivumäärale 1/12 osa käesoleva paragrahvi lõigetes 2 ja 4 nimetatud esialgse ja suurendatud maakondade arvu riigilõivumäärade erinevusest iga kuu kohta, mis on jäänud sagedusloa kehtivusaja lõppemiseni.
 

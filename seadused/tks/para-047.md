@@ -22,6 +22,6 @@
 
 - 3) vaidluse lahendamine ei ole võimalik põhjaliku uurimise ja tunnistajate ärakuulamiseta ning seda oleks otstarbekam lahendada maakohtus;
 
-- 4) vaidlusaluse kauba või teenuse väärtus või tarbija nõude suurus on alla 30 euro ja vaidluse lahendamine ei ole oluline praktika kujundamise või senise praktika olulise muutmise vajaduse seisukohast, vaidlusel ei ole tähendust võimalike teiste tarbijate jaoks või tegemist ei ole lepingu täitmise või lepingu tühisuse tuvastamise nõudega.
+- 4) vaidlusaluse kauba või teenuse väärtus või tarbija nõude suurus on alla 50 euro ja vaidluse lahendamine ei ole oluline praktika kujundamise või senise praktika olulise muutmise vajaduse seisukohast, vaidlusel ei ole tähendust võimalike teiste tarbijate jaoks või tegemist ei ole lepingu täitmise või lepingu tühisuse tuvastamise nõudega.
 
 (4) Käesoleva paragrahvi lõikes 3 nimetatud alusel tarbija avalduse menetlusse võtmata jätmise otsustab komisjoni esimees sekretariaadi ettepanekul. Avalduse menetlusse võtmata jätmisest teavitatakse pooli kirjalikult 21 päeva jooksul tarbija avalduse saamise päevast või avalduses puuduste kõrvaldamise tähtaja möödumisest arvates. Avalduse menetlusse võtmisest keeldumist või menetluse lõpetamist peab kirjalikult põhjendama.

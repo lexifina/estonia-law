@@ -2,7 +2,7 @@
 
 (1) Alkohoolse joogi jaemüük on lubatud:
 
-- 1) müügisaaliga müügikohas, mis on jaekaubandusega tegeleva kaupleja valduses ning kus pakutakse ja müüakse kaupa (edaspidi kauplus);
+- 1) kaupluses;
 
 - 2) toitlustusettevõttes;
 
@@ -26,13 +26,15 @@
 
 - 11) täitemenetluse käigus;
 
-- 12) e-kaubanduse korras majandustegevuse registri andmetes märgitud ettevõtja kaupluse või toitlustusettevõtte kaudu.
+- 12) e-kaubanduse korras ettevõtja majandustegevuse raames.
 
 (1¹) Alkohoolse joogi jaemüük on lubatud käesoleva paragrahvi lõike 1 punktides 1 ja 7 osundatud müügikohtades alates kella 10.00 kuni 22.00. Piirangut ei kohaldata rahvusvaheliseks liikluseks avatud lennujaama ainult reisijatele ette nähtud alal asuvas müügikohas ja rahvusvahelisi reise teostava vee- või õhusõiduki pardal.
 
-(1²) Alkohoolsed joogid tuleb kaupluses paigutada teistest kaupadest eraldi. Alkohoolseid jooke ei tohi paigutada nii, et tarbija puutuks kaupluse külastamisel nendega vältimatult kokku, ning nende väljapanek ei tohi olla märgatavalt nähtav ülejäänud müügisaalist, välja arvatud müügisaali see ala, kus asub kassaaparaat ja mis ei ole tarbijale ligipääsetav.
+(1²) Alkohoolsed joogid tuleb kaupluses paigutada teistest kaupadest eraldi. Alkohoolseid jooke ei tohi paigutada nii, et tarbija puutuks kaupluse külastamisel nendega vältimatult kokku, ning nende väljapanek ei tohi olla märgatavalt nähtav ülejäänud müügisaalist, välja arvatud müügisaali see ala, kus tehing fikseeritakse ja mis ei ole tarbijale ligipääsetav.
 
 (1³) Alkohoolsete jookide väljapanek ei tohi olla märgatavalt nähtav väljastpoolt müügikohta.
+
+(1⁴) Kauplus käesoleva seaduse tähenduses on müügisaaliga müügikoht, kus jaekaubandusega tegelev ettevõtja pakub ja müüb kaupa.
 
 (2) Alkohoolse joogi jaemüük kohapeal tarbimiseks on lubatud ainult käesoleva paragrahvi lõike 1 punktides 2–6 ja 8–10 osundatud müügikohas. Alkohoolse joogi kaasamüük on keelatud ajavahemikul kella 22.00-st kuni 10.00-ni.
 

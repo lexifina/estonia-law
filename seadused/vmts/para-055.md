@@ -11,3 +11,5 @@
 (5) Käesoleva seaduse § 12 lõike 2 alusel asutatud nimemärgiste riikliku registri tegevus lõpetatakse 2025. aasta 1. juulil ning andmed, esemekogu ja arhiiv antakse üle Tarbijakaitse ja Tehnilise Järelevalve Ametile.
 
 (6) Nimemärgiste riiklikku registrisse kantud nimemärgiseid käsitatakse 2025. aasta 1. juulist arvates seadme ohutuse seaduse § 12 lõike 2 alusel asutatud Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteemis registreeritud nimemärgistena.
+
+(7) Enne käesoleva lõike jõustumist registreeritud nimemärgised loetakse kehtivaks tähtajatult, välja arvatud juhul, kui sissevedaja nimemärgise registreerimisel esitatud sisseveetava väärismetalltoote valmistanud ettevõtja kirjalik nõusolek on tähtajaline.
