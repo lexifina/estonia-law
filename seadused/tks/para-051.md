@@ -2,9 +2,9 @@
 
 (1) Vaidlus lahendatakse poolte kirjalikult esitatud ning sekretariaadi kogutud teabe ja tõendite alusel.
 
-(2) Kui tarbija ei ole avaldanud soovi asja suuliselt arutada ja komisjoni esimees ei pea poolte suulist ärakuulamist vajalikuks, lahendatakse vaidlus kirjalikus menetluses.
+(2) Tarbijavaidlus lahendatakse kirjalikus menetluses. Tarbijal on õigus esitada komisjonile kirjalik taotlus asja arutamiseks suulisel istungil. Kui vaidluse läbivaatamise ettevalmistamise käigus kogutud teabe ja tõendite alusel on vaidluse asjaolud selged, võib komisjoni esimees jätta tarbija taotluse rahuldamata.
 
-(3) Vaidluse suuline arutamine poolte osavõtul korraldatakse juhul, kui tarbija on selleks soovi avaldanud või kui komisjoni esimees peab seda vaidluse lahendamiseks vajalikuks.
+(3) Vaidluse suuline arutamine poolte osavõtul korraldatakse juhul, kui komisjoni esimees peab seda vaidluse lahendamiseks vajalikuks.
 
 (4) Kui vaidlev pool ei ilmu komisjoni istungile mõjuval põhjusel ja teatab sellest enne istungi algust ning selgitab, mis tema ilmumist takistab, lükatakse vaidluse lahendamine edasi.
 

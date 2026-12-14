@@ -42,6 +42,6 @@
 
 (8) Sagedusloa omaniku kirjalikul nõudmisel väljastab Tarbijakaitse ja Tehnilise Järelevalve Amet kolme tööpäeva jooksul vastava taotluse saamise päevast arvates taotlejale kirjaliku kinnituse temale sagedusloaga antud õigustest ja kohustustest raadiosageduste kasutamisel.
 
-(9) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab sagedusloa andmise otsuse ja sagedusloa tingimused Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemis 10 tööpäeva jooksul sagedusloa andmisest arvates, välja arvatud seaduses sätestatud juhul.
+(9) Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab sagedusloa andmise otsuse ja sagedusloa tingimused Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteemis 10 tööpäeva jooksul sagedusloa andmisest arvates, välja arvatud seaduses sätestatud juhul.
 
-(10) Tarbijakaitse ja Tehnilise Järelevalve Infosüsteemis ei avalikustata amatöörraadiojaama ning füüsilise isiku vee- või õhusõiduki sagedusloa andmise otsust ja sagedusloa tingimusi.
+(10) Tarbijakaitse ja Tehnilise Järelevalve Ameti järelevalve infosüsteemis ei avalikustata amatöörraadiojaama ning füüsilise isiku vee- või õhusõiduki sagedusloa andmise otsust ja sagedusloa tingimusi.

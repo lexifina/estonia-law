@@ -10,13 +10,15 @@
 
 - 3) puudub vaba raadiosageduskanal,
 
+- 3¹) sagedusluba taotletakse raadioteenuse osutamiseks, kuid taotlejal puudub soovitud sagedusloa kehtivusajal kehtiv meediateenuste seaduse alusel väljastatud raadioteenuse osutamise tegevusluba;
+
 - 4) raadiosageduste kasutamine ei ole kooskõlas Eesti raadiosagedusplaaniga või raadiosageduste kasutamist reguleerivate õigusaktidega,
 
 - 5) raadiosageduste kasutamine ei ole kooskõlas rahvusvahelisest lepingust või Euroopa Liidu õigusest tulenevate tingimustega,
 
 - 6) raadiosageduste kasutamine võib tekitada raadiohäireid,
 
-- 7) raadiosageduste kasutamine võib häirida Tarbijakaitse ja Tehnilise Järelevalve Ameti tehnilise järelevalve statsionaarsete seadmete tööd nende paiknemise piirkonnas,
+- 7) [Kehtetu]
 
 - 8) raadiosageduste kasutamine ei ole efektiivne,
 
@@ -30,4 +32,4 @@
 
 (3) [Kehtetu]
 
-(4) Käesoleva paragrahvi lõike 1 punktis 7 nimetatud piirkonnad määrab valdkonna eest vastutav minister.
+(4) [Kehtetu]

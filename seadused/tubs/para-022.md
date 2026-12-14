@@ -24,6 +24,8 @@
 
 - 7) riigisisesel kaugmüügil.
 
+(2¹) Tubakatoote ja tubakatootega seonduva toote müügisaaliga müügikoht on kaupleja valduses olev selgelt eristatav ja piiritletud ala, kuhu tarbija siseneb tehingu tegemiseks.
+
 (3) Tubakatootega ning alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse tähenduses alternatiivse tubakatootega kauplemine tükikaupa, avatud müügipakendist või lahtiselt kaalu järgi on keelatud, välja arvatud:
 
 - 1) sigari jaemüügil avatud müügipakendist tingimusel, et sigarid on pakendatud ühekaupa ja iga sigar on eraldi maksumärgistatud;

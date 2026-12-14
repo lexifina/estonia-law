@@ -1,15 +1,15 @@
 # § 20¹. Registreeringu kehtivusaeg
 
-(1) Nimemärgise registreering kehtib kuni kümme aastat registreerimise kuupäevast arvates.
+(1) Nimemärgise registreering kehtib registreerimisest arvates tähtajatult.
 
-(2) Registreeringu kehtivusaega võib pikendada kuni kümne aasta kaupa, kui:
+(2) Kui sissevedaja nimemärgise registreerimisel esitatud sisseveetava väärismetalltoote valmistanud ettevõtja kirjalik nõusolek on tähtajaline, kehtib nimemärgise registreering nimetatud tähtpäevani.
 
-- 1) valmistaja või sissevedaja on tasunud riigilõivu;
+(3) Sissevedaja nimemärgise tähtajalise registreeringu kehtivusaega pikendatakse, kui sissevedaja on:
 
-- 2) sissevedajal on kehtiv sisseveetava väärismetalltoote valmistanud ettevõtja kirjalik nõusolek või ta on esitanud kehtiva nõusoleku.
+- 1) tasunud riigilõivu ning
 
-(3) Kui sissevedaja nimemärgise registreerimisel või kehtivusaja pikendamisel esitatud sisseveetava väärismetalltoote valmistanud ettevõtja kirjalik nõusolek on määratud lühemaks ajavahemikuks kui kümme aastat, siis määratakse registreeringu kehtivuseks valmistaja kirjalikus nõusolekus esitatud ajavahemik.
+- 2) Tarbijakaitse ja Tehnilise Järelevalve Ametile esitanud sisseveetava väärismetalltoote valmistanud ettevõtja vastavasisulise kirjaliku nõusoleku.
 
-(4) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab ettevõtjat nimemärgise registreeringu kehtivusaja lõppemisest vähemalt kaks kuud enne kehtivusaja lõppemist.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud juhul teavitab Tarbijakaitse ja Tehnilise Järelevalve Amet ettevõtjat nimemärgise registreeringu kehtivusaja lõppemisest hiljemalt kaks kuud enne kehtivusaja lõppemist.
 
 (5) Nimemärgise registreeringu kehtivusaja pikendamisel tehakse käesoleva seaduse § 12 lõikes 1 nimetatud infosüsteemi sellekohane kanne.

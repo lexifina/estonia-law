@@ -2,7 +2,7 @@
 
 (1) Veoluba on nõutav:
 
-- 1) lõhkematerjali vedamiseks Eestis, välja arvatud vedu tegevuskoha piires;
+- 1) [Kehtetu]
 
 - 2) lõhkematerjali Eestisse sisseveol ja Eestist väljaveol ning transiidil;
 

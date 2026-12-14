@@ -1,6 +1,6 @@
 # § 41. Komisjoni liikmed ja komisjoni koosseis
 
-(1) Komisjoni kuuluvad komisjoni esimees ja liikmetena ettevõtlus- või kutseliitude ja tarbijate huve esindavate organisatsioonide või asutuste esindajad.
+(1) Komisjoni kuuluvad komisjoni esimees ja käesoleva paragrahvi lõikes 11² nimetatud juhul liikmetena ettevõtlus- või kutseliitude ja tarbijate huve esindavate organisatsioonide või asutuste esindajad.
 
 (2) Komisjoni esimeheks peab olema isik, kellel on magistrikraad õiguse õppesuunal või sellele vastav kvalifikatsioon Eesti Vabariigi haridusseaduse § 28 lõike 2² kohaselt, kes tunneb tarbijaõigust ja kellel on vaidluste lahendamise alal vajalikud oskused.
 
@@ -30,8 +30,8 @@
 
 (11) Iga vaidluse lahendamiseks kinnitab Tarbijakaitse ja Tehnilise Järelevalve Amet käesoleva paragrahvi lõigetes 5 ja 7 nimetatud nimekirjadesse kantud isikute hulgast komisjoni koosseisu.
 
-(11¹) Komisjoni koosseisus on vähemalt kolm liiget: esimees ning võrdne arv ettevõtjate ja tarbijate esindajaid. Ettevõtlus- või kutseliidu esindaja määratakse komisjoni koosseisu sõltuvalt vaidlusega seotud kaupleja tegevusvaldkonnast. Tarbijate esindajana ei määrata komisjoni koosseisu vaidluse läbivaatamist ettevalmistanud ametnikku.
+(11¹) Komisjoni koosseis kinnitatakse üheliikmelisena. Üheliikmeline komisjon koosneb komisjoni esimehest.
 
-(11²) Komisjoni koosseisu võib kinnitada üheliikmelisena, kui vaidluse lahendamise ettevalmistamise käigus kogutud teabe ja tõendite alusel on vaidluse asjaolud selged ning vaidlus on võimalik lahendada käesoleva seaduse § 51 lõike 2 kohases kirjalikus menetluses. Üheliikmeline komisjoni koosseis koosneb komisjoni esimehest.
+(11²) Kui tarbijavaidlusasja läbivaatamise ettevalmistamise käigus kogutud teabe ja tõendite alusel on tarbijavaidlusasja asjaolud ebaselged või keerukad, võib komisjoni koosseisu kinnitada kolmeliikmelisena. Kolmeliikmeline komisjon koosneb komisjoni esimehest, ettevõtlus- või kutseliidu esindajast ja tarbijate huve esindava organisatsiooni või asutuse esindajast. Ettevõtlus- või kutseliidu esindaja kinnitatakse komisjoni koosseisu, lähtudes vaidlusega seotud kaupleja tegevusvaldkonnast. Tarbijate huvide esindajana ei kinnitata komisjoni koosseisu vaidluse läbivaatamist ettevalmistanud ametnikku.
 
 (12) Komisjoni esimehed ja liikmed ei või avaldada neile komisjoni menetluses teatavaks saanud andmeid, mille avaldamine on seadusega keelatud.

@@ -20,7 +20,7 @@
 
 (2) Sagedusluba annab õiguse kasutada raadiosagedusi Tarbijakaitse ja Tehnilise Järelevalve Ameti poolt määratud tingimustel. Sagedusloaks käesoleva seaduse tähenduses on ka vee- või õhusõiduki raadioluba ja amatöörraadiojaama tööluba.
 
-(3) Sagedusluba kehtib kuni üks aasta, välja arvatud käesoleva paragrahvi lõigetes 6 ja 7 nimetatud sagedusload.
+(3) Sagedusluba kehtib kuni üks aasta, välja arvatud käesoleva paragrahvi lõigetes 6–7¹ nimetatud sagedusload.
 
 (4) Sagedusloaga kehtestatakse järgmised tingimused ja nõuded:
 
@@ -46,6 +46,8 @@
 
 (6) Raadiosageduste kasutamiseks vee- või õhusõiduki pardal annab Tarbijakaitse ja Tehnilise Järelevalve Amet vee- või õhusõiduki omanikule rahvusvaheliselt tunnustatud vormile vastava vee- või õhusõiduki raadioloa kehtivusega kuni kolm aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
 
-(7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Tarbijakaitse ja Tehnilise Järelevalve Amet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni viis aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
+(7) Raadiosageduste kasutamiseks amatöörraadioside otstarbeks annab Tarbijakaitse ja Tehnilise Järelevalve Amet raadiosageduste kasutajale rahvusvaheliselt tunnustatud vormile vastava amatöörraadiojaama tööloa kehtivusega kuni kümme aastat. Tarbijakaitse ja Tehnilise Järelevalve Amet avaldab nimetatud vormi oma veebilehel.
+
+(7¹) Raadiosageduste kasutamiseks raadioteenuse osutamiseks annab Tarbijakaitse ja Tehnilise Järelevalve Amet raadiosageduste kasutajale sagedusloa kehtivusega kuni raadioteenuse osutamise tegevusloa kehtivuse lõppemiseni, kuid mitte kauemaks kui seitsmeks aastaks.
 
 (8) Sagedusloa võib anda sagedusloa taotlejale ühise sagedusloana mitme raadiosaateseadme kasutamiseks raadiovõrgus.
