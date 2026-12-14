@@ -12,6 +12,6 @@
 
 - 1) kindlustusmaakler ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktides sätestatud nõuetele;
 
-- 2) kindlusmaakleri juhatuse liige ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud nõuetele;
+- 2) kindlustusmaakleri juhatuse liige ei vasta käesolevas seaduses või selle alusel kehtestatud õigusaktis sätestatud nõuetele;
 
 - 3) kindlustusmaakler on korduvalt või olulisel määral rikkunud käesolevat seadust, tema tegevus või tegevusetus ei vasta heale äritavale või klientide huvid ei ole maakleri tegevusest või tegevusetusest tulenevate riskide eest piisavalt kaitstud.
