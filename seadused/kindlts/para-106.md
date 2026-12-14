@@ -2,9 +2,11 @@
 
 (1) Kindlustusandja juhid, vastutavad isikud ja võtmefunktsioonide täitjad peavad vastama sobivuse ja nõuetekohasuse nõuetele vastavalt komisjoni delegeeritud määruse (EL) nr 2015/35 artiklis 273 sätestatule.
 
+(1¹) Kindlustusandja juhatuses on vähemalt kaks liiget.
+
 (2) Kindlustusandja juhiks ja vastutavaks isikuks ei või olla isik:
 
-- 1) kelle tegevus või tegevusetus on kaasa toonud kindlustusandja, kindlustusvahendaja, krediidiasutuse, makseasutuse, e-raha asutuse, fondivalitseja, fondi või väärtpaberituru kutselise osalise pankroti või tegevusloa kehtetuks tunnistamise finantsjärelevalve asutuse algatusel;
+- 1) kelle tegevus või tegevusetus on kaasa toonud kindlustusandja, kindlustusvahendaja, krediidiasutuse, makseasutuse, e-raha asutuse, fondivalitseja, fondi, väärtpaberituru kutselise osalise või muu finantsjärelevalve alla kuuluva ettevõtja pankroti või tegevusloa kehtetuks tunnistamise finantsjärelevalve asutuse algatusel;
 
 - 2) kellele on määratud karistus esimese astme kuriteo eest ja tema karistusandmed ei ole karistusregistri seaduse kohaselt karistusregistrist kustutatud;
 

@@ -14,4 +14,4 @@
 
 (2) Kindlustusandja peab Finantsinspektsiooni nõudmisel käesoleva paragrahvi lõike 1 punktides 1 ja 2 nimetatud andmed viivitamata avalikustama oma veebilehel.
 
-(3) Kindlustusandja on kohustatud Finantsinspektsiooni viivitamata informeerima võtmefunktsioone ning teisi olulise tähtsusega funktsioone ja tegevusi puudutavate sise-eeskirjade muutmisest ja uute kehtestamisest.
+(3) Kindlustusandja on kohustatud Finantsinspektsiooni viivitamata informeerima võtmefunktsioone ning teisi olulise tähtsusega funktsioone ja tegevusi puudutavate sise-eeskirjade olulisest muutmisest ja uute kehtestamisest.

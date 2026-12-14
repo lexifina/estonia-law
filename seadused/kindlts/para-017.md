@@ -16,7 +16,7 @@
 
 - 7) juhatuse ja nõukogu liikmete ning käesoleva seaduse § 96 lõikes 5 nimetatud vastutavate isikute andmed, mis sisaldavad neist igaühe nime, kodakondsust, isikukoodi või selle puudumise korral sünniaega, elukohta, hariduskäigu kirjeldust, töö- ja ametikohtade täielikku loetelu ning juhatuse liikmete puhul nende vastutusvaldkonna kirjeldust, ja nende isikute käesoleva seaduse nõuetele vastavust kinnitavad dokumendid, mida taotleja peab oluliseks esitada;
 
-- 8) audiitorettevõtja nimi ja registrikoodi;
+- 8) audiitorettevõtja nimi ja registrikood;
 
 - 9) aktsionäride nimekiri, milles on toodud neist igaühe nimi, registrikood või isikukood või selle puudumise korral sünniaeg ning andmed iga aktsionäri sissemakse suuruse, omandatavate või talle kuuluvate aktsiate ja häälte arvu kohta;
 
