@@ -27,3 +27,5 @@
 - 2) analüüsi selle kohta, kuidas tegevuse edasiandmine vastab käesoleva paragrahvi lõikes 3 sätestatule.
 
 (8) Kindlustusandjal peab olema õigus lõpetada tegevuse edasiandmine mõistliku etteteatamistähtajaga.
+
+(9) Kindlustusandja teavitab Finantsinspektsiooni tegevuse edasiandmise lõpetamisest.

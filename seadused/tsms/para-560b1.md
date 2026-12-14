@@ -14,7 +14,7 @@
 
 (7) Kohtul on õigus saada Sotsiaalkindlustusametilt igal ajal teavet lepitusmenetluse läbiviimise kohta.
 
-(8) Kui Sotsiaalkindlustusamet edastab kohtule riikliku perelepitusteenuse seaduse § 14 alusel sama seaduse §-s 12 sätestatud kinnitatud vanemluskokkuleppe või teabe vanemluskokkuleppe kinnitamise kohta, lõpetab kohus käesoleva seadustiku § 428 lõike 1 punkti 6 alusel asja menetluse määrusega ja otsustab vajaduse korral käesoleva seadustiku § 480 alusel varasema kohtulahendi tühistamise või muutmise. Kui kohtule esitatakse riikliku perelepitusteenuse seaduse §-s 13 sätestatud lepitusmenetluse edutuse tõend, jätkab kohus asja menetlemist.
+(8) Kui Sotsiaalkindlustusamet edastab kohtule riikliku perelepitusteenuse seaduse § 14 alusel sama seaduse §-s 12 sätestatud kinnitatud vanemluskokkuleppe või teabe vanemluskokkuleppe kinnitamise kohta, lõpetab kohus käesoleva seadustiku § 428 lõike 1 punkti 4¹ alusel asja menetluse määrusega ja otsustab vajaduse korral käesoleva seadustiku § 480 alusel varasema kohtulahendi tühistamise või muutmise. Kui kohtule esitatakse riikliku perelepitusteenuse seaduse §-s 13 sätestatud lepitusmenetluse edutuse tõend, jätkab kohus asja menetlemist.
 
 (9) Kui kohtule on esitatud lapsega suhtlemise korraldamise asjaga seotud perekonnaseaduse §-s 137¹ nimetatud hooldusõiguse nõue või elatisnõue, võib kohus suunata vanemad lepitusmenetluses osalema kõigis nõuetes käesoleva paragrahvi lõigetes 1–8 sätestatud korras.
 

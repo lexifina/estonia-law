@@ -1,5 +1,9 @@
 # § 526. Kindlustusandja kohustused
 
-(1) Õigusabikulude kindlustuse puhul kohustub kindlustusandja kindlustusjuhtumi toimumisel kaitsma kindlustusvõtja õiguslikke huve lepinguga ettenähtud ulatuses ja kandma seetõttu tekkivad õigusabi-, menetlus- ja muud seesugused kulud. Eeldatakse, et kindlustus katab õigusabi nii kohtus kui haldusmenetluses, samuti väljaspool ametiasutusi.
+(1) Õigusabikulude kindlustuse puhul kohustub kindlustusandja kandma kindlustusjuhtumi toimumise korral nii kohtumenetluse kulud kui ka osutama muid otseselt kindlustuskaitsega seotud teenuseid kindlustuslepinguga ettenähtud ulatuses, pidades silmas eelkõige järgmisi asjaolusid:
 
-(2) Käesolevas jaos kindlustusvõtja kohta sätestatut kohaldatakse ka kindlustatud isiku suhtes, kes ei ole kindlustusvõtja.
+- 1) kindlustus katab õigusabikulud tsiviil- või kriminaalmenetluses või väljaspool kohut, kui kindlustusvõtja on kandnud kahju või saanud viga;
+
+- 2) kindlustusandja tagab kindlustusvõtja kaitsmise ja esindamise tsiviil-, kriminaal-, haldus- või muus menetluses või kindlustusvõtja vastu esitatud muu nõude korral.
+
+(2) Käesolevas jaos, välja arvatud käesoleva seaduse § 531¹ lõike 1 punktis 3, kindlustusvõtja kohta sätestatut kohaldatakse ka sellise kindlustatud isiku suhtes, kes ei ole kindlustusvõtja.

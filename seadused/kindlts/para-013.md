@@ -26,6 +26,8 @@
 
 - 12) tööandja pensionifondi valitsemine;
 
+- 12¹) Euroopa Parlamendi ja nõukogu direktiivi 2009/138/EÜ artikli 2 lõike 3 punkti a alapunktis iv nimetatud elukindlustustegevus.
+
 - 13) Euroopa Parlamendi ja nõukogu direktiivi 2009/138/EÜ artikli 2 lõike 3 punkti b alapunktis v nimetatud tegevus.
 
 (2) Annuiteedi all mõistetakse elukindlustust, kus kindlustuslepingu sõlmimisel lepitakse kokku hüvitise perioodiline väljamaksmine. Kindlustustegevust, mis hõlmab kogumispensionide seaduse 2. peatüki 8. jaos kehtestatud kohustusliku kogumispensioni kindlustuslepingute (edaspidi pensionileping) sõlmimist, käsitatakse Euroopa Parlamendi ja nõukogu direktiivi 2009/138/EÜ artiklis 3 nimetatud kindlustustegevusena.

@@ -22,4 +22,4 @@
 
 (5) Inspektsioon ajakohastab käesoleva paragrahvi lõikes 1 nimetatud sise-eeskirju vastavalt järelevalve- ja turupraktika ning tehnoloogia arengule vähemalt üks kord kahe aasta jooksul.
 
-(6) Valdkonna eest vastutav minister kehtestab määrusega nõuded teavituste vastuvõtmiseks ning tagasiside ja selgituste andmiseks kasutatavatele suhtluskanalitele, teavituste vastuvõtmisele ja säilitamisele ning andmete konfidentsiaalsuse tagamisele.
+(6) [Kehtetu]
