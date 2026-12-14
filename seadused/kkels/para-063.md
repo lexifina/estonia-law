@@ -1,0 +1,5 @@
+# § 63. Õiguskaitsemeetmed osalise üleandmise ning allahindamis- ja konverteerimismeetme rakendamise korral
+
+(1) Kui Finantsinspektsiooni kriisilahendusüksus on kriisilahendusmeetme rakendamise korral, välja arvatud käesoleva paragrahvi lõikes 2 sätestatud juhul, andnud vastuvõtjale üle üksnes osa ettevõtjate õigustest, varast ja kohustistest, rahuldatakse kriisilahenduses olevate ettevõtjate omandiõiguse instrumendi omajate, kindlustusvõtjate, kindlustatute, soodustatud isikute, õigustatud isikute ning muude võlausaldajate need nõuded, mis ei ole üle antud, vähemalt ulatuses, milles need oleksid olnud rahuldatud tavalises maksejõuetusmenetluses sel ajal, kui tehti käesoleva seaduse §-s 29 sätestatud otsus.
+
+(2) Kui Finantsinspektsiooni kriisilahendusüksus on rakendanud allahindamis- või konverteerimismeedet, ei kanna omandiõiguse instrumendi omajad, kindlustusvõtjad, kindlustatud, soodustatud isikud, õigustatud isikud ning muud võlausaldajad, kelle nõuded on alla hinnatud või konverteeritud omakapitaliks, suuremat kahju, kui nad oleksid kandnud tavalises maksejõuetusmenetluses sel ajal, kui tehti käesoleva seaduse §-s 29 sätestatud otsus.
