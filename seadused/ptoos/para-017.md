@@ -1,0 +1,3 @@
+# § 17. Ärisaladuse kaitse
+
+Kui isikule avaldatakse käesolevast seadusest tulenevate kohustuste täitmiseks ärisaladust ebaausa konkurentsi takistamise ja ärisaladuse kaitse seaduse tähenduses, võib ta seda kasutada käesolevast seadusest tulenevate õiguste teostamiseks või kohustuste täitmiseks, samuti ebaausa konkurentsi takistamise ja ärisaladuse kaitse seaduse § 5 lõikes 6 nimetatud juhtudel. Teavet saab käsitleda ärisaladusena üksnes juhul, kui isikut on selgelt teavitatud, et tegemist on ärisaladusega. Kui isik ei nõustu teabe ärisaladusena käsitlemisega, tuleb talle selle ärisaladusena käsitlemist põhjendada.
