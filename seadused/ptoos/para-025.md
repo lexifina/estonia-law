@@ -1,0 +1,9 @@
+# § 25. Teabe esitamise kohustuse täitmata jätmine
+
+(1) Käesoleva seaduse §-s 16 sätestatud teabe esitamise kohustuse täitmata jätmise eest –
+
+karistatakse rahatrahviga kuni 300 trahviühikut.
+
+(2) Sama teo eest, kui selle on toime pannud juriidiline isik, –
+
+karistatakse rahatrahviga kuni 400 000 eurot.
