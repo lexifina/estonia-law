@@ -6,21 +6,24 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Estonia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 07:17 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 14 not published, 0 of them with no reason.
+**Last check:** 2026-12-16 06:25 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 14 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Riigi Teataja (consolidated texts)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | daily | 2026-12-15 07:15 UTC | changes found | watched: one request every 6 seconds (its API limits how many it answers); texts here that came from copies of Riigi Teataja's data (legalize-ee, lahend.ee: see PLAN.md) are set to Riigi Teataja's own XML, as tools/build.py writes it, by correction commits |
-| [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2026-12-15 07:16 UTC | changes found | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
+| [Riigi Teataja (consolidated texts)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | daily | 2026-12-16 06:22 UTC | no change | watched: one request every 6 seconds (its API limits how many it answers); texts here that came from copies of Riigi Teataja's data (legalize-ee, lahend.ee: see PLAN.md) are set to Riigi Teataja's own XML, as tools/build.py writes it, by correction commits |
+| [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2026-12-16 06:24 UTC | changes found | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
 | [Tartu city council document register](https://info.raad.tartu.ee/dhs.nsf/volmaarused) | `kov/tartu/` | — | — | — | not watched yet: its robots.txt disallows all automated reading (Disallow: /), so it is not read; Riigi Teataja publishes the council's regulations but not its decisions |
-| [EU Publications Office (Estonia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-15 07:17 UTC | no change | watched: records of the measures only; their texts are in Riigi Teataja |
+| [EU Publications Office (Estonia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-16 06:25 UTC | no change | watched: records of the measures only; their texts are in Riigi Teataja |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 06:24](checks/2026-12.md#ee-eu-nim-20261216t062414z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
+| [2026-12-16 06:22](checks/2026-12.md#ee-riigikogu-20261216t062242z) | riigikogu | 21 | 1 | 7 | 0 | 392 (0) | changes found | [8](https://github.com/lexifina/estonia-law/compare/508346f889e2...35c4f0070c5f) |
+| [2026-12-16 05:00](checks/2026-12.md#ee-riigi-teataja-20261216t050007z) | riigi-teataja | 429 | 0 | 0 | 0 | 359 (0) | no change `verify-differ` `audit-disagrees` | — |
 | [2026-12-15 07:16](checks/2026-12.md#ee-eu-nim-20261215t071636z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
 | [2026-12-15 07:15](checks/2026-12.md#ee-riigikogu-20261215t071501z) | riigikogu | 21 | 4 | 18 | 0 | 394 (0) | changes found | [25](https://github.com/lexifina/estonia-law/compare/e89345adc469...59dd5a120b86) |
 | [2026-12-15 05:00](checks/2026-12.md#ee-riigi-teataja-20261215t050007z) | riigi-teataja | 433 | 1 | 0 | 0 | 133 (0) | changes found `audit-disagrees` | — |
