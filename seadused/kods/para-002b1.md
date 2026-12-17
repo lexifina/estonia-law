@@ -14,7 +14,7 @@
 
 - 4) isiku perekonnaseisuandmed;
 
-- 1) isiku hariduse andmed;
+- 5) isiku hariduse andmed;
 
 - 6) isiku töötamise andmed;
 
