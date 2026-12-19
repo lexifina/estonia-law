@@ -8,21 +8,20 @@ Kuidas global-law mõõdab iga riigi ajakohasust: [global-law FRESHNESS.md](http
 
 ### Riigi Teataja (terviktekstid) · `estonia/national/acts`
 
-- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-18 06:31 UTC**.
+- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-19 07:08 UTC**.
 - Siin olevaid akte: 386; allikaga kooskõlas: 385; allikas pärast siinset versiooni muudetud: 0; allikas enam ei ole: 1.
 - Selle lugemisega võrreldi allikaga 385 siin olevast 386 aktist; ülejäänuid selle lugemisega ei võrreldud (vt kontrolli märkust).
-- Avaldamata: 133 (jõustub hiljem: 132, siin olemas, allikas enam ei ole: 1); põhjuseta: 0.
+- Avaldamata: 194 (jõustub hiljem: 99, siin olemas, allikas enam ei ole: 1, üks samm ebaõnnestus: 94); põhjuseta: 0.
 
 ### Riigikogu avaandmed (eelnõud ja vastuvõetud seadused) · `estonia/national/acts`
 
 - Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-18 06:37 UTC**.
-- Siin olevaid akte: 9 077; allikaga kooskõlas: 9 077; allikas pärast siinset versiooni muudetud: 0; allikas enam ei ole: 0.
-- Avaldamata: 392 (kontroll on selle kinni pidanud: 198, allikas ei ole teksti veel avaldanud: 193, jõustub hiljem: 1); põhjuseta: 0.
+- Avaldamata: 0 (—); põhjuseta: 0.
 
 ### Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks) · `estonia/national/acts`
 
-- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-18 06:39 UTC**.
-- Siin olevaid akte: 4 035; allikaga kooskõlas: 4 035; allikas pärast siinset versiooni muudetud: 0; allikas enam ei ole: 0.
-- Avaldamata: 14 (kontroll on selle kinni pidanud: 14); põhjuseta: 0.
+- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-19 07:09 UTC**.
+- Siin olevaid akte: 4 035; allikaga kooskõlas: 4 015; allikas pärast siinset versiooni muudetud: 20; allikas enam ei ole: 0.
+- Avaldamata: 34 (allikas pärast siinset versiooni muudetud: 20, kontroll on selle kinni pidanud: 14); põhjuseta: 0.
 
 Üksikasjad: [monitoring/](monitoring/README.md). Programmidele: [data/checks/latest.json](data/checks/latest.json).
