@@ -15,8 +15,9 @@ Kuidas global-law mõõdab iga riigi ajakohasust: [global-law FRESHNESS.md](http
 
 ### Riigikogu avaandmed (eelnõud ja vastuvõetud seadused) · `estonia/national/acts`
 
-- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-18 06:37 UTC**.
-- Avaldamata: 0 (—); põhjuseta: 0.
+- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-19 08:01 UTC**.
+- Siin olevaid akte: 9 077; allikaga kooskõlas: 9 077; allikas pärast siinset versiooni muudetud: 0; allikas enam ei ole: 0.
+- Avaldamata: 392 (kontroll on selle kinni pidanud: 198, allikas ei ole teksti veel avaldanud: 193, jõustub hiljem: 1); põhjuseta: 0.
 
 ### Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks) · `estonia/national/acts`
 

@@ -6,14 +6,14 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Estonia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-19 07:09 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 20 changed, 0 removed; changes found; 34 not published, 0 of them with no reason.
+**Last check:** 2026-12-19 08:01 UTC, Riigikogu open data (drafts and adopted laws): 21 addresses read; 0 added, 1 changed, 0 removed; changes found; 392 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
 | [Riigi Teataja (consolidated texts)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | daily | 2026-12-19 07:08 UTC | no change | watched: one request every 6 seconds (its API limits how many it answers); texts here that came from copies of Riigi Teataja's data (legalize-ee, lahend.ee: see PLAN.md) are set to Riigi Teataja's own XML, as tools/build.py writes it, by correction commits |
-| [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2026-12-18 06:37 UTC | the source did not answer | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
+| [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2026-12-19 08:01 UTC | changes found | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
 | [Tartu city council document register](https://info.raad.tartu.ee/dhs.nsf/volmaarused) | `kov/tartu/` | — | — | — | not watched yet: its robots.txt disallows all automated reading (Disallow: /), so it is not read; Riigi Teataja publishes the council's regulations but not its decisions |
 | [EU Publications Office (Estonia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-19 07:09 UTC | changes found | watched: records of the measures only; their texts are in Riigi Teataja |
 
@@ -21,6 +21,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-19 08:00](checks/2026-12.md#ee-riigikogu-20261219t080002z) | riigikogu | 21 | 0 | 1 | 0 | 392 (0) | changes found | [1](https://github.com/lexifina/estonia-law/compare/dc1b3baf3f7c...6e6a6bbd51eb) |
 | [2026-12-19 07:09](checks/2026-12.md#ee-eu-nim-20261219t070914z) | eu-nim | 11 | 0 | 20 | 0 | 34 (0) | changes found | — |
 | [2026-12-19 07:08](checks/2026-12.md#ee-riigikogu-20261219t070830z) | riigikogu | 6 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2026-12-19 05:00](checks/2026-12.md#ee-riigi-teataja-20261219t050008z) | riigi-teataja | 439 | 0 | 0 | 0 | 194 (0) | no change | — |
