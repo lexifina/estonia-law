@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:18:05Z",
+ "generated": "2026-12-21T15:16:26Z",
  "latest": {
   "eu-nim|estonia/national/acts": {
    "attempt": 1,
@@ -99,16 +99,16 @@
    }
   },
   "riigi-teataja|estonia/national/acts": {
-   "attempt": 4,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ee-riigi-teataja-20261221T100001Z",
+   "check_id": "ee-riigi-teataja-20261221T150001Z",
    "commits": null,
    "corpus": "estonia/national/acts",
-   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/156035/redaktsioonid",
-   "finished": "2026-12-21T10:16:18Z",
+   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/1035172/redaktsioonid",
+   "finished": "2026-12-21T15:16:24Z",
    "flags": [],
-   "gap": 13,
+   "gap": 23,
    "note": null,
    "outcome": "source-error",
    "published": {
@@ -116,7 +116,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 14,
+   "requests": 15,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -126,7 +126,7 @@
    },
    "snapshot": "2026-12-21",
    "source": "riigi-teataja",
-   "started": "2026-12-21T10:00:01Z",
+   "started": "2026-12-21T15:00:01Z",
    "unexplained": 0,
    "verify": null
   },

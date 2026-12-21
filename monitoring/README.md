@@ -6,7 +6,7 @@
 
 Kuidas global-law seirab kõiki riike: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). See leht teeb sama ainult ühe riigi (Eesti) kohta: iga kord, kui ametlikku allikat loetakse, millal see juhtus ja mis sellest tuli (lisatud, muudetud ja kehtetuks tunnistatud aktid). Masinloetav kuju on [data/checks/](../data/checks/) (JSON Lines, skeem `lexifina-check/1`), `git log`-is `Kind: check` commit'idena ja kuude kaupa kaustas [checks/](checks/).
 
-**Viimane kontroll:** 2026-12-21 10:18 UTC, Riigikogu avaandmed (eelnõud ja vastuvõetud seadused): loetud 23 aadressi; lisatud 0, muudetud 7, eemaldatud 0; leiti muutusi; avaldamata 398, neist põhjuseta 0.
+**Viimane kontroll:** 2026-12-21 15:16 UTC, Riigi Teataja (terviktekstid): loetud 15 aadressi; lisatud 0, muudetud 0, eemaldatud 0; allikas ei vastanud; avaldamata 23, neist põhjuseta 0.
 
 ## Allikad
 
@@ -21,6 +21,11 @@ Kuidas global-law seirab kõiki riike: [global-law monitoring/](https://github.c
 
 | Algus (UTC) | Allikas | Loetud | Lisatud | Muudetud | Eemaldatud | Avaldamata (põhjuseta) | Tulemus | Commit'id |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:00](checks/2026-12.md#ee-riigi-teataja-20261221t150001z) | riigi-teataja | 15 | 0 | 0 | 0 | 23 (0) | allikas ei vastanud | — |
+| [2026-12-21 14:00](checks/2026-12.md#ee-riigi-teataja-20261221t140002z) | riigi-teataja | 15 | 0 | 0 | 0 | 18 (0) | allikas ei vastanud | — |
+| [2026-12-21 13:00](checks/2026-12.md#ee-riigi-teataja-20261221t130001z) | riigi-teataja | 14 | 0 | 0 | 0 | 16 (0) | allikas ei vastanud | — |
+| [2026-12-21 12:00](checks/2026-12.md#ee-riigi-teataja-20261221t120001z) | riigi-teataja | 15 | 0 | 0 | 0 | 15 (0) | allikas ei vastanud | — |
+| [2026-12-21 11:00](checks/2026-12.md#ee-riigi-teataja-20261221t110002z) | riigi-teataja | 15 | 0 | 0 | 0 | 15 (0) | allikas ei vastanud | — |
 | [2026-12-21 10:16](checks/2026-12.md#ee-riigikogu-20261221t101618z) | riigikogu | 23 | 0 | 7 | 0 | 398 (0) | leiti muutusi | [7](https://github.com/lexifina/estonia-law/compare/bc8b34699f3a...ea2f4148ea5c) |
 | [2026-12-21 10:00](checks/2026-12.md#ee-riigi-teataja-20261221t100001z) | riigi-teataja | 14 | 0 | 0 | 0 | 13 (0) | allikas ei vastanud | — |
 | [2026-12-21 09:16](checks/2026-12.md#ee-riigikogu-20261221t091634z) | riigikogu | 6 | 0 | 0 | 0 | 0 (0) | allikas ei vastanud | — |
