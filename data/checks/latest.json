@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:18:15Z",
+ "generated": "2026-12-21T10:18:05Z",
  "latest": {
   "eu-nim|estonia/national/acts": {
    "attempt": 1,
@@ -99,16 +99,16 @@
    }
   },
   "riigi-teataja|estonia/national/acts": {
-   "attempt": 1,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ee-riigi-teataja-20261221T050005Z",
+   "check_id": "ee-riigi-teataja-20261221T100001Z",
    "commits": null,
    "corpus": "estonia/national/acts",
-   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/1048448/redaktsioonid",
-   "finished": "2026-12-21T05:16:33Z",
+   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/156035/redaktsioonid",
+   "finished": "2026-12-21T10:16:18Z",
    "flags": [],
-   "gap": 9,
+   "gap": 13,
    "note": null,
    "outcome": "source-error",
    "published": {
@@ -116,58 +116,141 @@
     "changed": [],
     "removed": []
    },
-   "requests": 16,
+   "requests": 14,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "1065131"
-    ],
-    "changed": [
-     "161985",
-     "162491",
-     "1027098",
-     "1056097"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-21",
    "source": "riigi-teataja",
-   "started": "2026-12-21T05:00:05Z",
+   "started": "2026-12-21T10:00:01Z",
    "unexplained": 0,
    "verify": null
   },
   "riigikogu|estonia/national/acts": {
-   "attempt": 1,
-   "audit": null,
-   "census": {},
-   "check_id": "ee-riigikogu-20261221T051633Z",
-   "commits": null,
+   "attempt": 4,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "each draft record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the draft's own record in the Riigikogu API (api/volumes/drafts/<uuid>; check and verify read the register listing): title, number, type, term and initiation day must agree, and the stage and status (a different status there counts as match_old: the draft moved on after the record's day)",
+    "rows": [
+     {
+      "id": "926-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/191e7c8a-2ca0-4c98-b9e4-7f6906dea43b",
+      "verdict": "match_new"
+     },
+     {
+      "id": "950-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/81064b97-7a7e-4a00-a998-f8add1e606e6",
+      "verdict": "match_new"
+     },
+     {
+      "id": "990-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+      "verdict": "match_new"
+     },
+     {
+      "id": "1001-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/c5503d50-2470-4d81-bef6-e8f709e7a726",
+      "verdict": "match_new"
+     },
+     {
+      "id": "1008-se",
+      "published": true,
+      "read": "https://api.riigikogu.ee/api/volumes/drafts/bd461960-bd69-460e-8331-b5d438ec8e0e",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 9077,
+    "current": 9077,
+    "gone": 0,
+    "held": 9077,
+    "law_texts_here": 3401,
+    "law_texts_needed_missing": 380,
+    "laws_adopted_at_source": 4675,
+    "newest_at_source": "15-1132-se",
+    "newest_in_repo": "15-1132-se",
+    "out_of_scope": 888,
+    "pending": 0,
+    "records_as_of": "2026-12-18",
+    "repo": 9077,
+    "source_in_scope": 9089
+   },
+   "check_id": "ee-riigikogu-20261221T101618Z",
+   "commits": {
+    "count": 7,
+    "from": "bc8b34699f3a17c5c290a9348406e63f9b8c2011",
+    "to": "ea2f4148ea5cd86eae491a346ab780be26a9ed95"
+   },
    "corpus": "estonia/national/acts",
-   "error": "SourceError: HTTP 500 for https://api.riigikogu.ee/api/volumes/drafts?membership=8&sort=mark,asc&size=1&page=564",
-   "finished": "2026-12-21T05:17:18Z",
+   "error": null,
+   "finished": "2026-12-21T10:18:03Z",
    "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "gap": 398,
+   "note": "draft records here as of 2026-12-18; laws adopted at the source 4675, their adopted texts here 3401; 380 texts that laws in force need are missing (data/puuduvad-aktid.csv, listed); 888 other adopted laws are not here and no law in force needs them (PLAN.md counts only those): not counted as gaps; resolutions adopted 1076, texts here 811 (not compared); the API answered 404 for 1 entries, read around: term 8, position 565 of 1184 by number",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "15-1001-se",
+     "15-1008-se",
+     "15-1022-se",
+     "15-1093-oe",
+     "15-926-se",
+     "15-950-se",
+     "15-990-se"
+    ],
     "removed": []
    },
-   "requests": 6,
+   "requests": 23,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "15-926-se",
+     "15-950-se",
+     "15-990-se",
+     "15-1001-se",
+     "15-1008-se",
+     "15-1022-se",
+     "15-1093-oe"
+    ],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-21",
    "source": "riigikogu",
-   "started": "2026-12-21T05:16:33Z",
+   "started": "2026-12-21T10:16:18Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "adopted_texts_not_written": 6,
+    "drafts_added": 0,
+    "drafts_changed": 7,
+    "kept": 12,
+    "records_compared_before": 9077,
+    "records_differing_before": 7
+   },
+   "verify": {
+    "cycle_days": 1,
+    "examples": [],
+    "method": "every draft record at the tip (riigikogu/eelnoud/) against the record the repository's runner (ee-rk-eelnoud-runner build()) writes from the register entry read this check (the same uuid), as of the record's own day (status_as_of), byte for byte: stage, status, status day, committee, title, deadline; the laws' adopted texts (riigikogu/seadused/) are not compared (their builder is not rebuilt)",
+    "ok": true,
+    "records_held": 9077,
+    "versions_checked": 9077,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
