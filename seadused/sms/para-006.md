@@ -36,7 +36,7 @@
 
 - 10) üks Eestis elav vanem, vanema abikaasa, vanema registreeritud elukaaslane, lapsendaja, eestkostja või hoolduspere vanem, kes kasvatab seitset või enamat alla 19-aastast Eestis elavat või välismaal õppimise tõttu perest eemal viibivat last ja kellele makstakse perehüvitiste seaduse § 21 alusel lasterikka pere toetust, või toetuse mittemaksmisel isik, kes on esitanud Sotsiaalkindlustusametile taotluse, et riik maksaks tema eest sotsiaalmaksu;
 
-- 11) tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammis sätestatud tööpraktikal, tööharjutusel või vähemalt 80 tundi kestval tööturukoolitusel osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
+- 11) tööturumeetmete seaduse alusel kehtestatud tööhõiveprogrammis sätestatud tööpraktikal või vähemalt 80 tundi kestval tööturukoolitusel osalev isik, kui riik ei maksa tema eest sotsiaalmaksu käesoleva lõike punkti 6¹ või 7 alusel või käesoleva seaduse § 2 lõike 1 punkti 8 alusel või kui talle on määratud paindlik vanaduspension riikliku pensionikindlustuse seaduse alusel;
 
 - 12) [Kehtetu]
 

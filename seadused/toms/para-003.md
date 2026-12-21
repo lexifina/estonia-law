@@ -8,7 +8,7 @@
 
 - 3) Eestis viibival Euroopa Liidu, Euroopa Majanduspiirkonna liikmesriigi ja Šveitsi Konföderatsiooni kodanikul;
 
-- 4) Eestis viibival rahvusvahelise kaitse, sealhulgas ajutise kaitse saajal ja Eestis viibival rahvusvahelise kaitse taotlejal välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud tingimustel;
+- 4) Eestis viibival rahvusvahelise kaitse, sealhulgas ajutise kaitse saajal ja Eestis viibival rahvusvahelise kaitse taotlejal, kellel on õigus Eestis töötada, välismaalasele rahvusvahelise kaitse andmise seaduses sätestatud tingimustel;
 
 - 5) ajutiselt ja seaduslikult Eestis viibival välismaalasel, kelle lühiajaline töötamine on välismaalaste seaduse kohaselt registreeritud või kelle õigus Eestis töötada tuleneb välislepingust ja kes töötab;
 

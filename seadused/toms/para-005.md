@@ -20,9 +20,9 @@
 
 (7) Tööturumeetmete pakkumise korraldamiseks ja pakkumiseks võivad töötukassa ja tööturuteenuse osutaja töödelda järgmisi isikuandmeid:
 
-- 1) isiku üldandmed: ees- ja perekonnanimi, isikukood ja välisriigi isikukoodi väljastanud riik või selle puudumise korral sugu ja sünniaeg, teovõime andmed, elukoha aadress, kontaktandmed (postiaadress, telefoninumber ja e-posti aadress);
+- 1) isiku üldandmed, välisriigi isikukoodi väljastanud riik, teovõime andmed;
 
-- 2) kodakondsuse, elamisloa või -õiguse kehtivuse andmed, lühiajaliselt Eestis töötamise andmed, andmed rahvusvahelise kaitse saaja, ajutise kaitse saaja või taotleja seisundi kohta, surmaandmed, pangakonto number;
+- 2) elamisloa või -õiguse kehtivuse andmed, lühiajaliselt Eestis töötamise andmed, andmed rahvusvahelise kaitse saaja, ajutise kaitse saaja või taotleja seisundi kohta, surmaandmed, pangakonto number;
 
 - 3) andmed esindusõiguse kohta ning esindaja üldandmed: ees- ja perekonnanimi, isikukood, kontaktandmed;
 
@@ -32,7 +32,7 @@
 
 - 6) andmed isiku terviseseisundi, töövõime hindamise ning tuvastatud töövõime ulatuse, püsiva töövõimetuse ja puude raskusastme ning sellega seotud tegutsemise ja osalemise piirangute kohta;
 
-- 7) andmed isikule riigi ja kohaliku omavalitsuse üksuse poolt toetuse, pensioni, hüvitise ja elatisabi maksmise ja teenuse pakkumise kohta ning andmed isikule koostatud juhtumiplaani kohta;
+- 7) andmed isikule riigi ja kohaliku omavalitsuse üksuse poolt toetuse, pensioni, hüvitise ja elatisabi maksmise ja teenuse pakkumise kohta ning andmed isiku abivajaduse hindamise, funktsioneerimisvõime piirangute ja isikule koostatud juhtumiplaani kohta;
 
 - 8) andmed isikule tööturumeetme pakkumise kohta;
 

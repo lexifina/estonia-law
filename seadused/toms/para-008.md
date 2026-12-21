@@ -30,6 +30,8 @@
 
 - 11) on ajateenistuses, korralises asendusteenistuses või erakorralises reservasendusteenistuses;
 
+- 11¹) on kinnipeetav või vahistatu vangistusseaduse tähenduses;
+
 - 12) ei vasta ühele või mitmele käesoleva seaduse § 3 lõike 1 punktides 1–4 nimetatud tingimusele;
 
 - 13) on Eesti Vabariigi välisesinduses töötava teenistujaga või pikaajalisse välislähetusse saadetud ametnikuga kaasasolev abikaasa või registreeritud elukaaslane, kellele makstakse abikaasa- ja registreeritud elukaaslase tasu välisteenistuse seaduse § 67 alusel;

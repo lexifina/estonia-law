@@ -14,6 +14,10 @@
 
 - 3) andmed ravimite kohta.
 
-(5) Töövõime hindamiseks vajalike tervise infosüsteemi andmete loetelu ja päringute perioodid käesoleva paragrahvi lõikes 4 sätestatud juhul kehtestab valdkonna eest vastutav minister määrusega.
+(5) Loetelu tervise infosüsteemi andmetest, mida on vaja töövõime hindamiseks ja töövõime hindamisel antud eksperdiarvamuste kvaliteedi ja põhjendatuse hindamiseks, ning päringute perioodid käesoleva paragrahvi lõigetes 4 ja 8 sätestatud juhul kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Kui käesoleva paragrahvi lõikes 4 sätestatud andmed tervise infosüsteemis puuduvad või need on töövõime hindamiseks ebapiisavad, edastab arst töötukassa taotletud andmed tervise infosüsteemi või töötukassale kümne tööpäeva jooksul töötukassalt asjakohase taotluse saamisest arvates.
+
+(7) Töötukassa kontrollib töövõime hindamisel antud eksperdiarvamuste kvaliteeti ja põhjendatust, kaasates selleks vajaduse korral tervishoiuteenuse osutajaid ja teisi eksperte.
+
+(8) Arstiõppe läbinud töötukassa töötajal ja töötukassa kaasatud arstiõppe läbinud isikul on eksperdiarvamuste kvaliteedi ja põhjendatuse hindamiseks juurdepääs tervise infosüsteemis olevatele käesoleva paragrahvi lõikes 4 nimetatud isikuandmetele käesoleva seaduse § 6 lõikes 1 nimetatud nõusoleku ulatuses ning töövõime hindamise taotluse, otsuse ja eksperdiarvamuse andmetele töötukassa andmekogus.

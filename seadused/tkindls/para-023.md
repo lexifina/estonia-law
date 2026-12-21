@@ -16,7 +16,7 @@
 
 - 5) peab arvestust töötute, tööturuteenuse osutamise, tööturutoetuste maksmise, töövõime hindamise ja töövõimetoetuse maksmise ning käesoleva seaduse alusel kindlustatute ja hüvitiste maksmise üle;
 
-- 6) analüüsib tööturu olukorda ning töötukassa tegevuse, sealhulgas töötuskindlustuse ja rakendatavate tööturumeetmete ning töövõime hindamise ja töövõimetoetuse mõju ja tulemuslikkust;
+- 6) teeb analüüse ja uuringuid tööturu olukorra ning töötukassa tegevuse mõju, tulemuslikkuse ja kvaliteedi kohta;
 
 - 7) osaleb töötuskindlustuse, tööturumeetmete, töövõime hindamise ja töövõimetoetuse planeerimisel ning avaldab arvamust töötuskindlustusega, tööturuteenuste ja -toetustega ning töövõime hindamise ja töövõimetoetusega seotud õigusaktide eelnõude kohta;
 
