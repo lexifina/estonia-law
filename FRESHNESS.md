@@ -9,7 +9,7 @@ Kuidas global-law mõõdab iga riigi ajakohasust: [global-law FRESHNESS.md](http
 ### Riigi Teataja (terviktekstid) · `estonia/national/acts`
 
 - Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-20 07:49 UTC**.
-- Avaldamata: 13 (jõustub hiljem: 13); põhjuseta: 0.
+- Avaldamata: 23 (jõustub hiljem: 23); põhjuseta: 0.
 
 ### Riigikogu avaandmed (eelnõud ja vastuvõetud seadused) · `estonia/national/acts`
 
