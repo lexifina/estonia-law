@@ -25,10 +25,9 @@
   {
    "source": "riigikogu",
    "name": "Riigikogu open data (drafts and adopted laws)",
-   "state": "unavailable",
-   "last_successful_check": "2026-12-20",
-   "last_successful_contact": "2026-12-20",
-   "unavailable_since": "2026-12-21"
+   "state": "available",
+   "last_successful_check": "2026-12-21",
+   "last_successful_contact": "2026-12-21"
   },
   {
    "source": "eu-nim",
