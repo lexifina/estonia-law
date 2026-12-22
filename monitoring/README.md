@@ -6,21 +6,24 @@
 
 Kuidas global-law seirab kõiki riike: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). See leht teeb sama ainult ühe riigi (Eesti) kohta: iga kord, kui ametlikku allikat loetakse, millal see juhtus ja mis sellest tuli (lisatud, muudetud ja kehtetuks tunnistatud aktid). Masinloetav kuju on [data/checks/](../data/checks/) (JSON Lines, skeem `lexifina-check/1`), `git log`-is `Kind: check` commit'idena ja kuude kaupa kaustas [checks/](checks/).
 
-**Viimane kontroll:** 2026-12-21 15:16 UTC, Riigi Teataja (terviktekstid): loetud 15 aadressi; lisatud 0, muudetud 0, eemaldatud 0; allikas ei vastanud; avaldamata 23, neist põhjuseta 0.
+**Viimane kontroll:** 2026-12-22 05:18 UTC, Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks): loetud 11 aadressi; lisatud 0, muudetud 0, eemaldatud 0; muutusi ei ole; avaldamata 34, neist põhjuseta 0.
 
 ## Allikad
 
 | Allikas | Kaustad | Kui tihti | Viimane õnnestunud kontroll | Viimane tulemus | Seis |
 | --- | --- | --- | --- | --- | --- |
 | [Riigi Teataja (terviktekstid)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | iga päev | 2026-12-20 07:49 UTC | allikas ei vastanud | jälgitakse: üks päring iga 6 sekundi järel (selle API piirab vastatavate päringute arvu); siinsed tekstid, mis pärinevad Riigi Teataja andmete koopiatest (legalize-ee, lahend.ee: vt PLAN.md), viiakse parandusega vastavusse Riigi Teataja enda XML-iga, nagu tools/build.py selle kirjutab |
-| [Riigikogu avaandmed (eelnõud ja vastuvõetud seadused)](https://api.riigikogu.ee) | `riigikogu/` | iga päev | 2026-12-21 10:18 UTC | leiti muutusi | jälgitakse: eelnõud ja vastuvõetud seadused, üks päring iga 3 sekundi järel (API piirab päringute hulka); riigikogu/ hääletusi, stenogramme ja dokumente veel ei võrrelda; uute seaduste vastuvõetud tekste siia veel ei kirjutata (neid lugenud tööriist on kadunud) |
+| [Riigikogu avaandmed (eelnõud ja vastuvõetud seadused)](https://api.riigikogu.ee) | `riigikogu/` | iga päev | 2026-12-22 05:17 UTC | muutusi ei ole | jälgitakse: eelnõud ja vastuvõetud seadused, üks päring iga 3 sekundi järel (API piirab päringute hulka); riigikogu/ hääletusi, stenogramme ja dokumente veel ei võrrelda; uute seaduste vastuvõetud tekste siia veel ei kirjutata (neid lugenud tööriist on kadunud) |
 | [Tartu Linnavolikogu dokumendiregister](https://info.raad.tartu.ee/dhs.nsf/volmaarused) | `kov/tartu/` | — | — | — | veel ei jälgita: selle robots.txt keelab igasuguse automaatse lugemise (Disallow: /), seega seda ei loeta; Riigi Teataja avaldab volikogu määrused, kuid mitte otsuseid |
-| [Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | iga päev | 2026-12-21 05:18 UTC | muutusi ei ole | jälgitakse: ainult meetmete kirjed; nende tekstid on Riigi Teatajas |
+| [Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | iga päev | 2026-12-22 05:18 UTC | muutusi ei ole | jälgitakse: ainult meetmete kirjed; nende tekstid on Riigi Teatajas |
 
 ## Viimased 30 päeva
 
 | Algus (UTC) | Allikas | Loetud | Lisatud | Muudetud | Eemaldatud | Avaldamata (põhjuseta) | Tulemus | Commit'id |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 05:17](checks/2026-12.md#ee-eu-nim-20261222t051739z) | eu-nim | 11 | 0 | 0 | 0 | 34 (0) | muutusi ei ole | — |
+| [2026-12-22 05:16](checks/2026-12.md#ee-riigikogu-20261222t051634z) | riigikogu | 21 | 0 | 0 | 0 | 398 (0) | muutusi ei ole | — |
+| [2026-12-22 05:00](checks/2026-12.md#ee-riigi-teataja-20261222t050006z) | riigi-teataja | 16 | 0 | 0 | 0 | 23 (0) | allikas ei vastanud | — |
 | [2026-12-21 15:00](checks/2026-12.md#ee-riigi-teataja-20261221t150001z) | riigi-teataja | 15 | 0 | 0 | 0 | 23 (0) | allikas ei vastanud | — |
 | [2026-12-21 14:00](checks/2026-12.md#ee-riigi-teataja-20261221t140002z) | riigi-teataja | 15 | 0 | 0 | 0 | 18 (0) | allikas ei vastanud | — |
 | [2026-12-21 13:00](checks/2026-12.md#ee-riigi-teataja-20261221t130001z) | riigi-teataja | 14 | 0 | 0 | 0 | 16 (0) | allikas ei vastanud | — |
