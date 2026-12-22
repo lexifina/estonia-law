@@ -13,13 +13,13 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Riigikogu open data (drafts and adopted laws) · `estonia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-21 10:18 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-22 05:17 UTC**.
 - Acts held here: 9 077; current at the source: 9 077; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 398 (held by a check: 198, the source has not published its text yet: 193, in force later: 1, new at the source, not published here yet: 6); with no reason: 0.
 
 ### EU Publications Office (Estonia's measures transposing EU directives) · `estonia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-21 05:18 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-22 05:18 UTC**.
 - Acts held here: 4 035; current at the source: 4 015; changed at the source since the version held here: 20; no longer at the source: 0.
 - Not published: 34 (changed at the source since the version held here: 20, held by a check: 14); with no reason: 0.
 
