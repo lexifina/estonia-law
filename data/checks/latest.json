@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T05:18:51Z",
+ "generated": "2026-12-22T15:16:32Z",
  "latest": {
   "eu-nim|estonia/national/acts": {
    "attempt": 1,
@@ -99,16 +99,16 @@
    }
   },
   "riigi-teataja|estonia/national/acts": {
-   "attempt": 1,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ee-riigi-teataja-20261222T050006Z",
+   "check_id": "ee-riigi-teataja-20261222T150002Z",
    "commits": null,
    "corpus": "estonia/national/acts",
-   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/159396/redaktsioonid",
-   "finished": "2026-12-22T05:16:34Z",
+   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/1064953/redaktsioonid",
+   "finished": "2026-12-22T15:16:30Z",
    "flags": [],
-   "gap": 23,
+   "gap": 40,
    "note": null,
    "outcome": "source-error",
    "published": {
@@ -126,7 +126,7 @@
    },
    "snapshot": "2026-12-21",
    "source": "riigi-teataja",
-   "started": "2026-12-22T05:00:06Z",
+   "started": "2026-12-22T15:00:02Z",
    "unexplained": 0,
    "verify": null
   },

@@ -6,7 +6,7 @@
 
 Kuidas global-law seirab kõiki riike: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). See leht teeb sama ainult ühe riigi (Eesti) kohta: iga kord, kui ametlikku allikat loetakse, millal see juhtus ja mis sellest tuli (lisatud, muudetud ja kehtetuks tunnistatud aktid). Masinloetav kuju on [data/checks/](../data/checks/) (JSON Lines, skeem `lexifina-check/1`), `git log`-is `Kind: check` commit'idena ja kuude kaupa kaustas [checks/](checks/).
 
-**Viimane kontroll:** 2026-12-22 05:18 UTC, Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks): loetud 11 aadressi; lisatud 0, muudetud 0, eemaldatud 0; muutusi ei ole; avaldamata 34, neist põhjuseta 0.
+**Viimane kontroll:** 2026-12-22 15:16 UTC, Riigi Teataja (terviktekstid): loetud 16 aadressi; lisatud 0, muudetud 0, eemaldatud 0; allikas ei vastanud; avaldamata 40, neist põhjuseta 0.
 
 ## Allikad
 
@@ -21,6 +21,14 @@ Kuidas global-law seirab kõiki riike: [global-law monitoring/](https://github.c
 
 | Algus (UTC) | Allikas | Loetud | Lisatud | Muudetud | Eemaldatud | Avaldamata (põhjuseta) | Tulemus | Commit'id |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:00](checks/2026-12.md#ee-riigi-teataja-20261222t150002z) | riigi-teataja | 16 | 0 | 0 | 0 | 40 (0) | allikas ei vastanud | — |
+| [2026-12-22 14:00](checks/2026-12.md#ee-riigi-teataja-20261222t140002z) | riigi-teataja | 15 | 0 | 0 | 0 | 37 (0) | allikas ei vastanud | — |
+| [2026-12-22 13:00](checks/2026-12.md#ee-riigi-teataja-20261222t130002z) | riigi-teataja | 15 | 0 | 0 | 0 | 34 (0) | allikas ei vastanud | — |
+| [2026-12-22 12:00](checks/2026-12.md#ee-riigi-teataja-20261222t120002z) | riigi-teataja | 14 | 0 | 0 | 0 | 32 (0) | allikas ei vastanud | — |
+| [2026-12-22 11:00](checks/2026-12.md#ee-riigi-teataja-20261222t110002z) | riigi-teataja | 11 | 0 | 0 | 0 | 31 (0) | allikas ei vastanud | — |
+| [2026-12-22 10:00](checks/2026-12.md#ee-riigi-teataja-20261222t100002z) | riigi-teataja | 14 | 0 | 0 | 0 | 31 (0) | allikas ei vastanud | — |
+| [2026-12-22 09:00](checks/2026-12.md#ee-riigi-teataja-20261222t090002z) | riigi-teataja | 14 | 0 | 0 | 0 | 28 (0) | allikas ei vastanud | — |
+| [2026-12-22 08:00](checks/2026-12.md#ee-riigi-teataja-20261222t080002z) | riigi-teataja | 15 | 0 | 0 | 0 | 26 (0) | allikas ei vastanud | — |
 | [2026-12-22 05:17](checks/2026-12.md#ee-eu-nim-20261222t051739z) | eu-nim | 11 | 0 | 0 | 0 | 34 (0) | muutusi ei ole | — |
 | [2026-12-22 05:16](checks/2026-12.md#ee-riigikogu-20261222t051634z) | riigikogu | 21 | 0 | 0 | 0 | 398 (0) | muutusi ei ole | — |
 | [2026-12-22 05:00](checks/2026-12.md#ee-riigi-teataja-20261222t050006z) | riigi-teataja | 16 | 0 | 0 | 0 | 23 (0) | allikas ei vastanud | — |

@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Estonia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 05:18 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 34 not published, 0 of them with no reason.
+**Last check:** 2026-12-22 15:16 UTC, Riigi Teataja (consolidated texts): 16 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 40 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -21,6 +21,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:00](checks/2026-12.md#ee-riigi-teataja-20261222t150002z) | riigi-teataja | 16 | 0 | 0 | 0 | 40 (0) | the source did not answer | — |
+| [2026-12-22 14:00](checks/2026-12.md#ee-riigi-teataja-20261222t140002z) | riigi-teataja | 15 | 0 | 0 | 0 | 37 (0) | the source did not answer | — |
+| [2026-12-22 13:00](checks/2026-12.md#ee-riigi-teataja-20261222t130002z) | riigi-teataja | 15 | 0 | 0 | 0 | 34 (0) | the source did not answer | — |
+| [2026-12-22 12:00](checks/2026-12.md#ee-riigi-teataja-20261222t120002z) | riigi-teataja | 14 | 0 | 0 | 0 | 32 (0) | the source did not answer | — |
+| [2026-12-22 11:00](checks/2026-12.md#ee-riigi-teataja-20261222t110002z) | riigi-teataja | 11 | 0 | 0 | 0 | 31 (0) | the source did not answer | — |
+| [2026-12-22 10:00](checks/2026-12.md#ee-riigi-teataja-20261222t100002z) | riigi-teataja | 14 | 0 | 0 | 0 | 31 (0) | the source did not answer | — |
+| [2026-12-22 09:00](checks/2026-12.md#ee-riigi-teataja-20261222t090002z) | riigi-teataja | 14 | 0 | 0 | 0 | 28 (0) | the source did not answer | — |
+| [2026-12-22 08:00](checks/2026-12.md#ee-riigi-teataja-20261222t080002z) | riigi-teataja | 15 | 0 | 0 | 0 | 26 (0) | the source did not answer | — |
 | [2026-12-22 05:17](checks/2026-12.md#ee-eu-nim-20261222t051739z) | eu-nim | 11 | 0 | 0 | 0 | 34 (0) | no change | — |
 | [2026-12-22 05:16](checks/2026-12.md#ee-riigikogu-20261222t051634z) | riigikogu | 21 | 0 | 0 | 0 | 398 (0) | no change | — |
 | [2026-12-22 05:00](checks/2026-12.md#ee-riigi-teataja-20261222t050006z) | riigi-teataja | 16 | 0 | 0 | 0 | 23 (0) | the source did not answer | — |
