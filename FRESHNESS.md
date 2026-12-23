@@ -9,17 +9,17 @@ Kuidas global-law mõõdab iga riigi ajakohasust: [global-law FRESHNESS.md](http
 ### Riigi Teataja (terviktekstid) · `estonia/national/acts`
 
 - Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-20 07:49 UTC**.
-- Avaldamata: 40 (jõustub hiljem: 40); põhjuseta: 0.
+- Avaldamata: 41 (jõustub hiljem: 41); põhjuseta: 0.
 
 ### Riigikogu avaandmed (eelnõud ja vastuvõetud seadused) · `estonia/national/acts`
 
-- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-22 05:17 UTC**.
-- Siin olevaid akte: 9 077; allikaga kooskõlas: 9 077; allikas pärast siinset versiooni muudetud: 0; allikas enam ei ole: 0.
-- Avaldamata: 398 (kontroll on selle kinni pidanud: 198, allikas ei ole teksti veel avaldanud: 193, jõustub hiljem: 1, allikas uus, siin veel avaldamata: 6); põhjuseta: 0.
+- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-23 05:18 UTC**.
+- Siin olevaid akte: 9 078; allikaga kooskõlas: 9 078; allikas pärast siinset versiooni muudetud: 0; allikas enam ei ole: 0.
+- Avaldamata: 399 (kontroll on selle kinni pidanud: 198, allikas ei ole teksti veel avaldanud: 193, jõustub hiljem: 1, allikas uus, siin veel avaldamata: 7); põhjuseta: 0.
 
 ### Euroopa Liidu Väljaannete Talitus (Eesti meetmed EL-i direktiivide ülevõtmiseks) · `estonia/national/acts`
 
-- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-22 05:18 UTC**.
+- Ametlikku allikat loeti viimati ja iga siin olevat akti võrreldi sellega: **2026-12-23 05:19 UTC**.
 - Siin olevaid akte: 4 035; allikaga kooskõlas: 4 015; allikas pärast siinset versiooni muudetud: 20; allikas enam ei ole: 0.
 - Avaldamata: 34 (allikas pärast siinset versiooni muudetud: 20, kontroll on selle kinni pidanud: 14); põhjuseta: 0.
 
