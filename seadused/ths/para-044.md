@@ -28,6 +28,24 @@
 
 - 4) hindab kompleksloa nõuete läbivaatamisel, kas käesoleva paragrahvi lõikes 6 sätestatud erandi kohaldamine on endiselt põhjendatud.
 
+(7¹) Erandina käesoleva paragrahvi lõigetes 3 ja 5 sätestatust võib loa andja kriisi korral kirjalikult lubada järgida kompleksloas määratud heite piirväärtustest leebemaid heite piirväärtusi. Leebemaid heite piirväärtusi määratakse vaid juhul, kui kriisi on põhjustanud käitaja ja riigi kontrolli alt väljas olevad erakorralised asjaolud, mis põhjustavad raskeid häireid või nappust seoses:
+
+- 1) energiavarustusega, kui energiavarustuskindluse tagamiseks on ülekaalukas avalik huvi;
+
+- 2) ressursside, materjalide või seadmetega, mis on käitajale vajalikud avalikes huvides tegutsemiseks kooskõlas kohaldatavate heite piirväärtustega, või
+
+- 3) oluliste ressursside, materjalide või seadmetega, kui toodang kompenseerib sellist nappust või selliseid häireid rahvatervise või avaliku julgeolekuga seotud põhjustel või muudel ülekaalukatel avaliku huviga seotud põhjustel.
+
+(7²) Käesoleva paragrahvi lõike 7¹ kohaldamisel loa andja:
+
+- 1) esitab erandi tegemise otsuses erandi kohaldamise ja määratud nõuete põhjendused;
+
+- 2) määrab erandi tegemise otsuses erandi kehtivuse ajal kohalduvad seire nõuded;
+
+- 3) tagab, et ei tekitata saastatust ning kõik vähem saastavad meetmed on ammendunud.
+
+(7³) Käesoleva paragrahvi lõike 7¹ kohase erandi tegemise võib loa andja määrata kuni tavapäraste tarnetingimuste taastamiseni või energiavarustusele, ressurssidele, materjalidele või seadmetele alternatiivi leidmiseni, kuid mitte kauemaks kui kolmeks kuuks. Kui erandi tegemist õigustavad põhjused püsivad, võib erandit pikendada kuni kolme kuu võrra.
+
 (8) Kujunemisjärgus tehnika katsetamise ja kasutamise korral võib loa andja teha ajutise erandi parima võimaliku tehnika ja selle alusel määratud heite piirväärtuste, võrdväärsete parameetrite, tehniliste meetmete ja muude saastatuse vältimiseks asjakohaste ennetusmeetmete rakendamise nõude kohaldamisest kuni üheksaks kuuks, kui selle järel lõpetatakse kujunemisjärgus tehnika kasutamine või selle tehnikaga seotud tegevuses saavutatakse vähemalt heitetase, mis vastab parima võimaliku tehnikaga saavutatavale heitetasemele.
 
 (9) Heite piirväärtus kehtib heite käitisest väljumise kohas. Heite piirväärtust määrates ei arvestata heite hajutamist või lahjendamist muude ainete või keskkonnakomponentidega enne keskkonda väljutamist.

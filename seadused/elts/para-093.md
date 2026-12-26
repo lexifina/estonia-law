@@ -18,13 +18,13 @@
 
 - 1) kontrollib Euroopa Parlamendi ja nõukogu määruses (EL) 2019/943 ning selle alusel kehtestatud komisjoni määrustes sätestatud tingimuste täitmist;
 
-- 1¹) kontrollib Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 täitmist;
+- 1¹) kontrollib Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 energia hulgimüügituru terviklikkuse ja läbipaistvuse kohta (ELT L 326, 08.12.2011, lk 1–16) täitmist;
 
 - 2) jälgib tootmisvõimsustesse ja salvestusse investeerimist, pidades silmas varustuskindlust;
 
 - 3) [Kehtetu]
 
-- 3¹) kooskõlastab käesoleva seaduse § 66² lõikes 1 ja § 66³ lõikes 2 nimetatud riigihanke tingimused;
+- 3¹) kooskõlastab käesoleva seaduse § 66² lõikes 1 ja § 66³ lõigetes 2 ja 3 nimetatud hanke tingimused;
 
 - 3²) kontrollib perioodiliselt võrdlemisvahendi vastavust käesoleva seaduse § 82¹ lõikes 3 esitatud nõuetele;
 
@@ -37,6 +37,8 @@
 - 7) kontrollib jaotusvõrguettevõtja vastavust käesoleva seaduse § 18 nõuetele;
 
 - 8) kontrollib käesoleva seaduse § 59² lõikes 4 nimetatud põhivõrguettevõtja tehtavate kulutuste põhjendatust;
+
+- 8¹) kontrollib, kas käesoleva seaduse § 43¹ lõikes 2 nimetatud riskimaandusstrateegia on kasutusele võetud;
 
 - 9) kontrollib, kas käesoleva seaduse § 44 lõikes 4² nimetatud avatud tarne raames müüdava elektrienergia hind on põhjendatud;
 
@@ -68,7 +70,7 @@
 
 - 22) kontrollib, et ei esineks lepingulist piiravat tegevust, sealhulgas keeldu osta määratud tarnet mitme müüja käest samal ajal;
 
-- 22¹) jälgib, et omatoodetud elektrienergia tarbimisele ja energiakogukondade arendamisele ei seataks turuosaliste poolt takistusi ega piiranguid;
+- 22¹) jälgib, et turuosalised ei seaks omatoodetud elektrienergia tarbimisele, hajutatud energiatootmisele ja selle võrguga ühendamisele, energiajagamisele ning taastuvenergia- ja energiakogukondade arendamisele takistusi ega piiranguid;
 
 - 22²) kooskõlastab käesoleva seaduse § 21⁴ lõikes 3 nimetatud tarbimiskajas osalemise tingimused;
 
@@ -115,3 +117,5 @@
 - 8) konkurentsi olukord elektriturul.
 
 (11) Kui käesolevas seaduses sätestatud suletud jaotusvõrku, energiakogukonda, tootmise piiramisega seotud kulude hüvitamist, mis ei lähtu käesoleva seaduse § 40 lõike 3 alusel kehtestatud korrast, agregeerimislepinguid ning aktiivseid võrguteenuse kasutajaid puudutavates võlaõiguslikes küsimustes kokkuleppele ei jõuta, lahendatakse need tsiviilkohtumenetluse seadustikus või tarbijakaitseseaduses sätestatud korras.
+
+(12) Konkurentsiametil on Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 nõuete täitmise üle järelevalve teostamisel lisaks käesoleva paragrahvi lõikes 6 sätestatule kõik nimetatud määruses sätestatud õigused. Konkurentsiamet võib avalikustada teabe nimetatud määruses sätestatud kohustuse rikkumise eest määratud karistuse kohta oma veebilehel sama määruse artikli 18 lõike 6 kohaselt.

@@ -1,6 +1,6 @@
 # § 74. Teabe andmine ja avaldamine
 
-(1) Võrguettevõtja kehtestatud võrgutasu hakkab kehtima võrguettevõtja määratud tähtpäeval pärast seda, kui asjakohane võrgutasu on avaldatud võrguettevõtja veebilehel ning avaldamisest on möödunud vähemalt 90 päeva. Sätet ei kohaldata liitumistasu, tingimuste muutmise tasu või elektrienergia transiidi eest võetava edastamistasu suhtes.
+(1) Võrguettevõtja kehtestatud võrgutasu hakkab kehtima võrguettevõtja määratud tähtpäeval pärast seda, kui asjakohane võrgutasu on avaldatud võrguettevõtja veebilehel ning avaldamisest on möödunud vähemalt 90 päeva. Sätet ei kohaldata liitumistasu, tingimuste muutmise tasu ega elektrienergia transiidi eest võetava edastamistasu suhtes ning käesoleva seaduse § 71 lõike 1 punktides 3–6 sätestatud võrgutasu vähendamisel.
 
 (2) Võrguettevõtja avaldab võrguettevõtja veebilehel teate oma võrguteenuse osutamise tüüptingimuste muutmise või uute tüüptingimuste kehtestamise kohta vähemalt 30 päeva enne muudatuste või uute tüüptingimuste kehtima hakkamist.
 

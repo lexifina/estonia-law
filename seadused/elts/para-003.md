@@ -10,7 +10,7 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 
 - 1³) agregeerimine – tegevus, mille käigus ühendatakse tarbijate tarbimiskoormus või tootjate tootmisvõimsus elektriturul müümiseks või ostmiseks;
 
-- 1⁴) aktiivne võrguteenuse kasutaja – tarbija või tarbijate rühm, kes tarbib, salvestab või müüb elektrienergiat, mis on toodetud tema omandis oleval kinnistul (edaspidi omatoodetud elektrienergia), osutab paindlikkusteenust või osaleb omatoodetud elektrienergiaga hoone energiatõhususe parendamises, tingimusel, et selline tegevus ei ole tema peamine äri- või kutsetegevus;
+- 1⁴) aktiivne võrguteenuse kasutaja – tarbija või tarbijate rühm, kes toodab, tarbib, salvestab, jagab või müüb elektrienergiat (edaspidi omatoodetud elektrienergia), osutab paindlikkusteenust või osaleb omatoodetud elektrienergiaga hoone energiatõhususe parendamises, tingimusel, et selline tegevus ei ole tema peamine äri- või kutsetegevus;
 
 - 2) bilansienergia – elektrienergia, mida bilansi hoidmise eesmärgil ostab ja müüb süsteemihaldur bilansihalduriga sõlmitud bilansilepingu alusel;
 
@@ -89,6 +89,8 @@ Käesolevas seaduses kasutatakse termineid järgmises tähenduses:
 - 20¹) paindlikkusteenus – teenus, mis vähendab kulutõhusalt vajadust võrgu läbilaskevõimsust suurendada või asendada ja võrgu koormust juhtida ning aitab võrgul toimida, kaasates elektriturule teiste hulgas taastuvatest energiaallikatest elektrienergia tootjaid, hajatootjaid, tarbimiskajas osalevaid turuosalisi, energiasalvestusega tegelevaid ettevõtjaid, süsteemijuhtimiseks reservvõimsuste pakkujaid ja agregaatoreid;
 
 - 20²) piirkondlik koordineerimiskeskus – Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943, milles käsitletakse elektrienergia siseturgu (ELT L 158, 14.06.2019, lk 54–124), artikli 35 kohaselt asutatud piirkondlik koordineerimiskeskus;
+
+- 20³) parim võimalik tehnika – kauglugemisseadme puhul seoses andmekaitse ja -turvalisusega kõige tõhusamad, paremini väljaarendatud ning praktiliselt sobivad meetodid, mis loovad aluse andmekaitset ja -turvalisust käsitlevate Euroopa Liidu õigusnormide järgimisele;
 
 - 21) põhivõrk – vähemalt 110 kV pingega üleriigiline võrk koos üle 10 kV pingega ühendustega teiste riikide võrkudega ning süsteemi kui terviku toimimiseks, haldamiseks ja arendamiseks vajalike muude, ka keskpingel talitlevate elektripaigaldistega ning juhtimis-, kaitse- ja sideseadmestikuga, mis moodustavad ühtse majandusüksuse;
 

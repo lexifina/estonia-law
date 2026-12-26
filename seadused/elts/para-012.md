@@ -8,6 +8,8 @@
 
 (1³) Väiketarbija on kodutarbija, korteriühistu, hooneühistu ja see äritarbija, kelle elektripaigaldis on võrguga ühendatud madalpingel kuni 63-amprise peakaitsme kaudu.
 
+(1⁴) Kaitsetu tarbija on kodutarbija, kellele on määratud toimetulekutoetus sotsiaalhoolekande seaduse § 131 lõigete 2 ja 3 alusel.
+
 (2) Elektrienergiat ostev isik on käesoleva seaduse tähenduses tarbija üksnes oma tarbeks kasutatava elektrienergia osas.
 
 (3) Tarbijaks ei peeta isikut, kes kasutab elektrijaama omatarbeks toodetud elektrienergiat.

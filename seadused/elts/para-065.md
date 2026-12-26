@@ -44,6 +44,10 @@
 
 - 3) liidestada V2G-süsteemi mõõtepunkti nutiarvesti reaalajalähedaste mõõtmistega.
 
+(1⁴) Jaotusvõrguettevõtja võimaldab paindlikku võrguga ühendamist tähtajaga, millisel juhul on võrguettevõtjal võrgulepingu alusel õigus piirata ja kontrollida elektrienergia võrku andmist ja võrgust võtmist (edaspidi paindlik ühendamine). Paindlikku ühendamist võimaldatakse tähtajaga ja piirkondades, kus võrgu võimsus uute ühenduste jaoks on piiratud. Paindlikku ühendamist võimaldatakse tähtajatult piirkondades, kus võrgu arendamine ei ole võrguettevõtja hinnangul optimaalne, või juhul, kui turuosaline on võrguettevõtjaga tähtajatus paindlikus ühendamises kokku leppinud.
+
+(1⁵) Jaotusvõrguettevõtja ei tohi käesoleva paragrahvi lõikes 1⁴ nimetatud piirkonnas planeeritud võrgutugevdustöid edasi lükata ja ta peab pärast võrgutugevdustööde lõpetamist võimaldama paindliku ühendamise lepingu sõlminud tarbijal sõlmida tavalepingu, välja arvatud juhul, kui paindlik ühendamine on tagatud tähtajatult.
+
 (2) Võrguettevõtja järgib võrguteenust osutades turuosaliste võrdse kohtlemise põhimõtet.
 
 (3) Võrguettevõtjal on õigus keelduda võrguteenuse osutamisest, kui:
@@ -54,7 +58,7 @@
 
 - 3) võrguteenust ei ole võimalik osutada võrguettevõtjast sõltumatutel põhjustel;
 
-- 4) võrguettevõtja võrgus puudub võrguteenuse osutamiseks vajalik edastamisvõimsus;
+- 4) võrguettevõtja võrgus puudub võrguteenuse osutamiseks vajalik edastamisvõimsus ja paindliku ühendamise kokkulepet ei saavutatud;
 
 - 4¹) tootmisseadme liitumiseks või tarbimis- ja tootmistingimuste muutmiseks puudub võrguettevõtja teeninduspiirkonnas asuvas üliväikeses eraldatud võrgus võrguteenuse osutamiseks vajalik tarbimisnõudlus;
 

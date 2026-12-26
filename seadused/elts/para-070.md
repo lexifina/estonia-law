@@ -14,4 +14,4 @@
 
 (7) Jaotusvõrguettevõtja esitab Riigi Kaitseinvesteeringute Keskusele selle nõudmisel andmed tsiviiltoetuse registrisse kandmiseks. Võrguettevõtja ei võta andmete esitamise eest tasu.
 
-(8) Võrguettevõtja annab turuosalistele võrdsetel alustel võrgule tõhusaks juurdepääsuks ja võrgu kasutamiseks vajalikku teavet.
+(8) Võrguettevõtja annab turuosalistele võrdsetel alustel teavet, mida on vaja tõhusaks juurdepääsuks võrgule ja võrgu kasutamiseks, sealhulgas jaotusvõrgu puhul teavet paindliku ühendamise võimaluse kohta.

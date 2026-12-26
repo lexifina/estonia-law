@@ -8,6 +8,8 @@
 
 - 3) toetuse saamise taotluses esitatavad mõõdetavad andmed kasutatud kütuse koguse, kütuse kütteväärtuse määramise ning koostootmise protsessis toodetud soojuse koguse kohta on käesoleva seaduse § 59³ kohaselt kontrollitud.
 
+(1¹) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimus peab käesoleva seaduse § 108 lõikes 3¹ nimetatud tootmisseadme puhul olema täidetud kahe aasta jooksul tootmisseadme võrguga sünkroniseerimisest arvates.
+
 (2) Tootja ei saa käesoleva seaduse §-des 59 ja 59⁴–59⁶ nimetatud toetust:
 
 - 1) kui tuuleenergiast elektrienergia tootjale on riik maksnud sama tootmisseadme eest investeeringutoetust ning tootja ei ole investeeringutoetust riigile hüvitanud;

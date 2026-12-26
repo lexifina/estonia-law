@@ -6,7 +6,7 @@
 
 - 2) käitise suhtes kohalduvate PVT-järelduste või PVT-viitedokumentide pealkirjad või käesoleva seaduse § 42 lõikes 4 sätestatud juhul parima võimaliku tehnika kindlaksmääramise selgitus;
 
-- 3) käesoleva seaduse § 44 lõikes 6 sätestatud erandi kohaldamisel selle põhjus ning kehtestatud nõuded;
+- 3) käesoleva seaduse § 44 lõikes 6 või 7¹ sätestatud erandi kohaldamisel selle põhjus ning kehtestatud nõuded;
 
 - 4) käitaja poolt kavandatava tehnoloogia, meetodite ja meetmete alternatiivide lühikirjeldus, kui käitaja on neid alternatiive uurinud.
 

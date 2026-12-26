@@ -44,7 +44,11 @@
 
 (17²) Käesoleva seaduse § 87¹ lõike 7¹ teist lauset rakendatakse tagasiulatuvalt alates 2023. aasta 17. märtsist.
 
-(18) Käesoleva seaduse § 87¹ lõigetes 6 ja 7 nimetatud tasu rakendatakse riikliku julgeoleku tagamise eesmärgil kehtestatud piirangute piirkonnas käesoleva lõike jõustumise seisuga elektrienergia tootmiseks sõlmitud võrgu- või liitumislepingu suhtes mitte varem kui alates 2025. aasta 1. jaanuarist § 87¹ lõikes 4 nimetatud perioodi möödumisel tingimusel, et piirangud on kõrvaldatud.
+(17³) Käesoleva seaduse § 87¹ lõikes 7⁵ nimetatud nelja aasta pikkust perioodi rakendatakse põhivõrguettevõtjaga sõlmitud võrgulepingute suhtes alates 2025. aasta 17. märtsist.
+
+(17⁴) Käesoleva seaduse § 87¹ lõiget 7⁶ kohaldatakse ka § 87¹ lõikes 7 või 7¹ sätestatud tootmissuunalise võimsuse kasutamise perioodi suhtes, mis ei ole lõike 7⁶ jõustumise ajaks lõppenud, kui lõikes 7⁶ sätestatud asjaolu esineb või jätkub pärast lõike 7⁶ jõustumist.
+
+(18) Käesoleva seaduse § 87¹ lõigetes 6 ja 7 nimetatud tasu rakendatakse riikliku julgeoleku tagamise eesmärgil kehtestatud piirangute piirkonnas 2023. aasta 17. märtsi seisuga elektrienergia tootmiseks sõlmitud võrgu- või liitumislepingu suhtes alates 2025. aasta 1. jaanuarist, kui § 87¹ lõikes 4 nimetatud periood on möödunud ning piirangud on kõrvaldatud. Seda tasu rakendatakse 2023. aasta 17. märtsi seisuga rajatud ja võrguga ühendatud tootmisseadme või uue tootmisseadme suhtes, mille rajamist riikliku julgeoleku tagamise eesmärgil kehtestatud piirang ei takista.
 
 (19) Pärast universaalteenuse regulatsiooni kehtetuks muutumist muutub tootjale, kellel on kohustus käesoleva seaduse § 76⁶ alusel toota elektrienergiat universaalteenuse osutamiseks, väljastatud täitmiseks kohustuslik otsus sellest hetkest kehtetuks.
 
@@ -73,3 +77,13 @@
 (31) Käesoleva seaduse § 59² lõikes 4¹ nimetatud vähendamismäära rakendatakse tagasiulatuvalt 2026. aasta 1. jaanuarist.
 
 (32) Perioodil 2026. aasta 1. jaanuarist kuni 2026. aasta 30. aprillini tarbitud võrguteenuse tarbimismahu eest saab käesoleva seaduse § 59² lõikes 4¹ nimetatud vähendamismäära rakendamist taotleda tagasiulatuvalt alates 2026. aasta 1. maist ühekordse tagasimaksena. Tagasimakse teeb põhivõrguettevõtja.
+
+(33) Süsteemihaldur loob andmevahetusplatvormile funktsioonid ja määrab kindlaks arvelduspõhimõtted käesoleva seaduse § 58³ lõikes 4 nimetatud tarbimiskoha piires ja mõõtepunktide üleselt elektrienergia jagamises osalemiseks. Andmete esitamise eest vastutab võrguettevõtja.
+
+(34) Käesoleva seaduse § 76¹ lõikes 2 nimetatud konkursi peab võrguettevõtja korraldama alates 2027. aasta 1. juunist jõustuvate lepingute sõlmimiseks.
+
+(35) Enne 2027. aasta 1. veebruari algatatud väärtegude kohtuvälised menetlused menetletakse lõpuni menetluse alustamise ajal kehtinud õigusaktide kohaselt.
+
+(36) Käesoleva seaduse § 65 lõikeid 1⁴ ja 1⁵ rakendatakse alates 2028. aasta 1. veebruarist.
+
+(37) Käesoleva seaduse § 73 lõikeid 4–5 ning § 74 lõiget 1 kohaldatakse käesoleva sätte jõustumisel kehtivas sõnastuses tagasiulatuvalt alates 2026. aasta 1. detsembrist.

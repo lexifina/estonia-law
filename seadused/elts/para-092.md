@@ -18,6 +18,8 @@
 
 (4¹) Müüja võib elektrilepingu üles öelda enne kokkulepitud tähtpäeva või käesoleva paragrahvi lõikes 3 nimetatud etteteatamistähtaja lõppu, kui lepingujärgne tarbimiskoht on võõrandatud ning tarbijal puudub selle kasutamiseks seaduslik alus.
 
+(4²) Kui füüsilisest isikust tarbija on müüja suhtes algatanud vaidluse kohtuvälise lahendamise menetluse, ei või müüja vaidluse esemeks olevate faktiliste asjaolude tõttu elektrilepingut üles öelda. Müüja võib elektrilepingu üles öelda käesolevas paragrahvis sätestatud korras, kui tarbija kaebus jäetakse menetlusse võtmata või rahuldamata.
+
 (5) [Kehtetu]
 
 (6) [Kehtetu]

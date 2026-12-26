@@ -8,7 +8,9 @@
 
 (3) Võrguettevõtjal on õigus moodustada turuosaliste rühmi ning rühmakaupa eristada võrgutasusid ja võrguteenuste osutamise muid tingimusi, järgides käesoleva seaduse muid asjakohaseid sätteid.
 
-(4) Konkurentsiamet töötab välja ja avalikustab käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasude arvutamise ühtse kaalutud keskmisel kapitalikulul põhineva metoodika ning lähtub sellest võrguettevõtjate võrgutasude kooskõlastamisel. Konkurentsiameti kasutatav metoodika peab arvestama käesolevas paragrahvis ja §-s 71 sätestatut.
+(3¹) Energiasalvestust käsitletakse kõikide võrgutasu komponentide kehtestamisel tootjatega võrdselt. Võrguettevõtja peab energiasalvestusüksustel käesoleva seaduse § 42⁷ lõikes 4, § 59² lõikes 1 ja § 71 lõike 1 punktis 4 nimetatud tasude saldeerimise korral võimaldama valida tootjatega samadel alustel asjaomase liitumispunkti peakaitsme võimsuse või samaväärse lepingulise võrguvõimsuse kohta kehtivate võrgupakettide ja hinnastamismudelite vahel.
+
+(4) Konkurentsiamet töötab välja ja avalikustab käesoleva seaduse § 71 lõike 1 punktides 3–5 nimetatud võrgutasude arvutamise ühtse kaalutud keskmisel kapitalikulul põhineva metoodika ning lähtub sellest võrguettevõtjate võrgutasude kooskõlastamisel. Konkurentsiameti kasutatav metoodika peab arvestama käesolevas paragrahvis ja §-s 71 sätestatut ning looma võrguettevõtjale stiimuli võtta elektrisüsteemi kulutõhusaks käitamiseks ja arendamiseks kasutusele paindlikkusteenused, sealhulgas tarbimiskaja ja energia salvestamise, järgides Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artiklit 18.
 
 (5) Erinevatest võrgutasudest tulenevate piirkondlike hinnaerinevuste vähendamiseks võib Vabariigi Valitsuse otsuse alusel rakendada toetusmeetmeid võrguettevõtja või tarbijate toetamiseks.
 

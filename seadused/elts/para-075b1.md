@@ -44,6 +44,6 @@
 
 (3) Arve esitamise eest lisatasu ei võeta.
 
-(4) Tagamaks, et müüja poolt tarbijale tarnitud elektrienergia eest esitataval arvel ja muudel müüja väljastatavatel reklaammaterjalidel, mida on mainitud käesoleva paragrahvi lõikes 1, on esitatud elektrienergia tootmiseks kasutatud energiaallikate õige jaotus müügiperioodile eelnenud aruandeaastal, kohustub müüja kasutama audiitori teenuseid. Audiitori ülesanne on kontrollida, kas müüja poolt tarbijatele esitatavates andmetes toodud kasutatud taastuvenergia kogus (protsentides) on tõendatud päritolutunnistustega, mille kasutamisest tarbijatele elektrienergia päritolu tõendamiseks on põhivõrguettevõtjale teada antud.
+(4) [Kehtetu]
 
 (5) Tarbija taotluse alusel esitab müüja tarbijale selgituse, kuidas tema arve on koostatud.

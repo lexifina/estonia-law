@@ -6,6 +6,8 @@
 
 (3) Süsteemihaldur töötab välja elektriturul tarbimiskajas osalemise tingimused, korraldab avaliku konsultatsiooni, kooskõlastab tingimused Konkurentsiametiga ja avalikustab need tingimused oma veebilehel. Tingimuste väljatöötamisel lähtutakse käesolevast seadusest, elektrituru toimimise võrgueeskirjast, Euroopa Parlamendi ja nõukogu määrusest (EL) 2019/943 ning sama määruse artikli 59 alusel kehtestatud rakendusaktidest.
 
+(3¹) Süsteemihaldur korraldab tarbimiskaja elektriturgudel osalemisega seotud kulude kogumise Konkurentsiametiga kooskõlastatud referentshinna arvutamise metoodika alusel elektrituru toimimise võrgueeskirjas sätestatud korras.
+
 (4) Võrguettevõtjad koostavad käesoleva paragrahvi lõikes 3 nimetatud tarbimiskajas osalemise tingimuste alusel vajalikud metoodikad ja esitavad need Konkurentsiametile. Konkurentsiamet võib nõuda metoodika muutmist.
 
 (5) Käesoleva paragrahvi lõikes 3 nimetatud tarbimiskajas osalemise tingimused võimaldavad tarbimiskaja agregeerimist ja iseseisva agregaatori tegutsemist järgmiste elektrituru mehhanismide kaudu:

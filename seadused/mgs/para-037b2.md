@@ -4,4 +4,6 @@
 
 (2) Konkurentsiamet teeb käesoleva paragrahvi lõikes 1 nimetatud ülesande täitmisel koostööd Euroopa Liidu liikmesriikide reguleerivate asutustega ja energeetikasektorit reguleerivate asutuste koostööametiga.
 
+(2¹) Konkurentsiametil on Euroopa Parlamendi ja nõukogu määruse (EL) nr 1227/2011 nõuete täitmise üle järelevalve teostamisel kõik nimetatud määruses sätestatud õigused. Konkurentsiamet võib avalikustada teabe nimetatud määruses sätestatud kohustuse rikkumise eest määratud karistuse kohta oma veebilehel määruse artikli 18 lõike 6 kohaselt.
+
 (3) [Kehtetu]

@@ -43,3 +43,7 @@
 (12) Käesoleva paragrahvi lõikeid 1, 2 ja 8–11 kohaldatakse ka tootja ja liinivaldaja ning teise võrguettevõtja võrguühenduse katkestamisele ja võrguühenduse võimsuse piiramisele.
 
 (13) Käesoleva paragrahvi sätteid kohaldatakse ka juhul, kui elektrienergiat edastatakse ja müüakse käesoleva seaduse § 15 lõike 6 punkti 1 või 2 kohaselt.
+
+(14) Kui füüsilisest isikust tarbija on võrguettevõtja suhtes algatanud vaidluse kohtuvälise lahendamise menetluse, ei või võrguettevõtja vaidluse esemeks olevate faktiliste asjaolude tõttu katkestada tarbija võrguühendust. Võrguettevõtja võib võrguühenduse katkestada käesoleva paragrahvi lõigetes 1–4 ja 7–9 sätestatud korras, kui tarbija kaebus jäetakse menetlusse võtmata või rahuldamata.
+
+(15) Kui võrguettevõtja on loovutanud võrguteenuse tasu võlgnevuse müüjale, võib müüja esitada võrguettevõtjale taotluse katkestada võrguühendus käesoleva paragrahvi lõigetes 1–4 ja 7–9 sätestatud korras. Võrguettevõtjal on õigus jätta nimetatud taotlus rahuldamata või lükata võrguühenduse katkestamine edasi.

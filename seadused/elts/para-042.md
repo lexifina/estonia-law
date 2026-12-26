@@ -44,7 +44,7 @@
 
 - 8) elektrisüsteemi saartalitlusvõime tagamise tehnilised nõuded;
 
-- 9) tarbimiskajas osalemise tingimustega seotud õigused ja kohustused;
+- 9) [Kehtetu]
 
 - 10) spetsiaalsele mõõtevahendile kohaldatavad andmete valideerimise nõuded ning tehnilised ja metroloogianõuded.
 
@@ -60,7 +60,7 @@
 
 - 5) elektrienergia müügi tingimused avatud tarne ahela katkemise korral;
 
-- 6) üldteenuse hinna tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise kord;
+- 6) üldteenuse hinna tasaarvestuse, üldteenusega seotud andmevahetuse ja väiketarbijate teavitamise ning üldteenuse osutamiseks müüja leidmise konkursi korraldamise kord;
 
 - 7) andmed, mida müüja peab edastama usaldusmärgisega ja süsteemihalduri loodud võrdlemisvahendi käitajale;
 

@@ -6,6 +6,8 @@
 
 - 1¹) tagab elektrisüsteemi saartalitluseks vajaliku elektritootmisvõimsuse kättesaadavuse käesoleva seaduse ja selle alusel kehtestatud õigusakti nõuete kohaselt;
 
+- 1²) arendab elektriturgu, tagades elektri kättesaadavuse võimalikult soodsa lõpphinnaga ja ühiskonna vajadustele vastava varustuskindluse;
+
 - 2) koostab igal aastal tegevuskava varustuskindluse tagamiseks järgmisel aastal ja vajaduse korral täiendab seda;
 
 - 3) kavandab ja juhib tootmist süsteemis ning elektrienergia ülekannet põhivõrgus ja tarbimist, arvestades süsteemi tehnilisi võimalusi;
@@ -50,7 +52,7 @@
 
 (2¹) Rahalist hüvitist makstakse Euroopa Parlamendi ja nõukogu määruse (EL) 2019/943 artikli 13 lõike 7 kohase koormuse ümberjaotamise korral ja juhul, kui see on käesoleva paragrahvi lõikes 2² nimetatud metoodika alusel ette nähtud. Süsteemihaldur ja jaotusvõrguettevõtja ei maksa tootjale rahalist hüvitist tootmise piiramise korral, kui süsteemihaldur andis tootjale tootmise vähendamise korralduse käesoleva seaduse § 40 lõikes 2 nimetatud alustel ja kõik muud võimalused olid ammendatud.
 
-(2²) Süsteemihaldur koostab tootmissuunalise võimsuse piiramise hüvitamise metoodika ja esitab selle enne kehtestamist turuosalistele avalikule konsultatsioonile.
+(2²) Süsteemihaldur koostab käesoleva seaduse § 72 lõikes 6³ sätestatud liitumistasu alusel liitunud liituja suhtes kohalduva tootmissuunalise võimsuse piiramise hüvitamise metoodika ja esitab selle enne kehtestamist turuosalistele avalikule konsultatsioonile.
 
 (3) Süsteemihaldur ei või oma ülesannete täitmise käigus saadud teavet avaldada kolmandale isikule. See ei kehti, kui teabe avaldamine on ette nähtud seadusega või kui teave tuleb edastada käesolevast seadusest tulenevate kohustuste täitmiseks.
 
