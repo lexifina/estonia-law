@@ -18,6 +18,6 @@
 
 - 8) mille registreerimist taotleb enda nimele asjaomase kaubamärgi omaniku nõusolekuta tema agent või esindaja, kelle tegevus ei ole põhjendatud;
 
-- 9) mille kasutamist saab keelata isik, kes on geograafilise tähise kaitse seaduse või päritolunimetuste ja geograafiliste tähiste kaitset tagava Euroopa Liidu õigusakti kohaselt õigustatud kasutama varasemast registreeritud päritolunimetusest või geograafilisest tähisest tulenevaid õigusi.
+- 9) mille kasutamist saab keelata päritolunimetuste või geograafiliste tähiste kaitset tagava Euroopa Liidu õigusakti kohaselt.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 1–8 sätestatud õiguskaitset välistavaid asjaolusid ei arvestata, kui on olemas varasema kaubamärgi omaniku või muu varasema õiguse omaniku kirjalik luba.

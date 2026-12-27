@@ -1,7 +1,13 @@
-# § 32. Registreerimistaotluse kontrollimine
+# § 32. Taotluse kontrollimine
 
-(1) Menetluse käigus ei kontrollita geograafilise tähise vastavust käesoleva seaduse § 8 punktides 1–3 ja 5–7 sätestatule ega registreerimistaotluses esitatud faktide õigsust.
+(1) Patendiamet kontrollib pärast taotluse menetlusse võtmist:
 
-(2) Registreerimistaotluse dokumentide vormi ja sisu puuduste või muude menetlust takistavate asjaolude ilmnemisel teatatakse nendest taotlejale kirjalikult ning määratakse puuduste kõrvaldamiseks või asjakohaste selgituste andmiseks kahekuuline tähtaeg.
+- 1) kas taotlus vastab käesoleva seaduse § 23¹ lõigetes 1–3 ja §-s 24 sätestatule;
 
-(3) Taotleja avalduse alusel pikendatakse registreerimistaotluse puuduste kõrvaldamise või selgituste andmise tähtaega kuue kuuni käesoleva paragrahvi lõikes 2 nimetatud tähtaja algusest arvates. Avaldus peab olema esitatud ja riigilõiv tasutud enne käesoleva paragrahvi lõikes 2 määratud tähtaja lõppemist.
+- 2) kas taotlus on ilmsete vigadeta ja koonddokument on kooskõlas tootespetsifikaadiga.
+
+(2) Taotluse puuduste või muude menetlust takistavate asjaolude ilmnemisel teatatakse nendest taotlejale ning määratakse puuduste kõrvaldamiseks ja lisateabe või selgituste andmiseks kuni kahekuuline tähtaeg. Patendiamet selgitab teates puuduste kõrvaldamata ja lisateabe või selgituste andmata jätmise tagajärgi.
+
+(3) Taotleja avalduse alusel pikendatakse käesoleva paragrahvi lõikes 2 nimetatud tähtaega kuni kuue kuuni esialgse tähtaja algusest arvates. Põhistatud avaldus peab olema esitatud enne käesoleva paragrahvi lõikes 2 määratud tähtaja lõppemist.
+
+(4) Käesoleva paragrahvi lõigetes 2 ja 3 nimetatud tähtaegu võib põhjendatud juhul määrata korduvalt.

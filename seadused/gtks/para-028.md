@@ -1,10 +1,10 @@
 # § 28. Taotleja esindamine
 
-(1) Geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toiminguid teostab taotleja või tema volitatud patendivolinik.
+(1) Geograafilise tähise alaseid toiminguid Patendiametis ja tööstusomandi apellatsioonikomisjonis (edaspidi apellatsioonikomisjon) teeb asjast huvitatud isik isiklikult või teda esindav patendivolinik, kellele on patendivoliniku seaduse kohaselt antud patendivoliniku kutse tegutsemiseks geograafiliste tähiste valdkonnas. Asjast huvitatud isik või patendivolinik võib suulisel menetlemisel Patendiametis või apellatsioonikomisjonis kaasata oma kulul tõlgi või esindamise õiguseta nõuandja.
 
-(2) Kui taotleja elu- või asukoht on väljaspool Eesti Vabariiki, esitab registreerimistaotluse taotleja või patendivolinik. Registreerimistaotluse esitamisele järgnevaid geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toiminguid teostab ainult taotleja volitatud patendivolinik.
+(2) Isik, kellel ei ole elukohta, asukohta või tegutsevat kaubandus- või tööstusettevõtet Eestis, peab volitama oma esindajaks patendivoliniku geograafilise tähise alaste toimingute tegemiseks Patendiametis ja apellatsioonikomisjonis, välja arvatud taotluse esitamine.
 
-(3) Kui registreerimistaotluse esitavad ühiselt mitu taotlejat, peavad nad volitama järgnevate geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toimingute teostamiseks patendivoliniku või valima enda hulgast esindaja (edaspidi ühine esindaja), kelle elu- või asukoht on Eesti Vabariigis.
+(3) Kui geograafilise tähise alaseid toiminguid Patendiametis ja apellatsioonikomisjonis teevad mitu isikut ühiselt, võivad nad oma esindajaks volitada patendivoliniku või määrata enda hulgast esindaja, kelle elu- või asukoht või tegutsev kaubandus- või tööstusettevõte on Euroopa Majanduspiirkonna lepingu osalisriigis.
 
 (4) Volikirjas peab sisalduma:
 
@@ -24,6 +24,6 @@
 
 - 8) volikirja väljaandmise koht ja kuupäev.
 
-(5) Patendivoliniku puhul, kes esindajana teeb geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toiminguid, eeldatakse esindusõiguse olemasolu. Esindusõiguse olemasolus kahtlemise korral on Patendiametil või tööstusomandi apellatsioonikomisjonil õigus nõuda patendivolinikult volikirja esitamist. Volikiri tuleb esitada kahe kuu jooksul nõude esitamisest arvates. Põhjendatud taotluse alusel võib Patendiamet pikendada volikirja esitamise tähtaega üks kord ühe kuu võrra.
+(5) Patendivoliniku puhul, kes esindajana teeb geograafilise tähise alaseid toiminguid, eeldatakse esindusõiguse olemasolu. Esindusõiguse olemasolus kahtlemise korral on Patendiametil või apellatsioonikomisjonil õigus nõuda patendivolinikult volikirja esitamist. Volikiri tuleb esitada ühe kuu jooksul nõude esitamisest arvates.
 
-(6) Taotleja isiklikku osavõttu geograafilise tähise registreerimise ja registreeringu jõushoidmisega seotud toiminguga seotud menetlusest ei loeta esindajast loobumiseks, kui esindatav ei ole Patendiametile kirjalikult teatanud teisiti.
+(6) Taotleja isiklikku osavõttu geograafilise tähise alasest toiminguga seotud menetlusest ei loeta esindajast loobumiseks, kui esindatav ei ole Patendiametile kirjalikult teatanud teisiti.

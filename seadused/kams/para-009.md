@@ -24,7 +24,7 @@
 
 - 10) mille registreerimist taotlev isik (edaspidi taotleja) on esitanud taotluse pahauskselt või mida on hakatud kasutama pahauskselt;
 
-- 11) mis sisaldab registreeritud geograafilist tähist või on sellega eksitavalt sarnane, kui see võib kaasa tuua geograafilise tähise õigusvastase kasutamise geograafilise tähise kaitse seaduses sätestatu järgi, või mille registreerimine on välistatud vastavalt Euroopa Liidu õigusaktile või rahvusvahelisele lepingule, milles Eesti või Euroopa Liit on osaline ja millega nähakse ette päritolunimetuste ja geograafiliste tähiste kaitse;
+- 11) mille registreerimine on välistatud Euroopa Liidu õigusaktiga või rahvusvahelise lepinguga, milles Eesti või Euroopa Liit on osaline ja millega nähakse ette päritolunimetuste või geograafiliste tähiste kaitse;
 
 - 11¹) mille registreerimine on välistatud vastavalt Euroopa Liidu õigusaktile või rahvusvahelisele lepingule, milles Euroopa Liit on osaline ja millega nähakse ette traditsiooniliste veininimetuste või garanteeritud traditsiooniliste toodete nimetuste kaitse;
 

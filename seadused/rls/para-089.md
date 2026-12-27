@@ -30,6 +30,6 @@
 
 (11) Tööstusdisainilahenduse variante sisaldava registreerimistaotluse esitamise eest tasutakse riigilõivu käesoleva paragrahvi lõikes 9 või 10 sätestatud määras ja lisaks 26 eurot iga järgmise variandi eest alates kolmandast variandist.
 
-(12) Geograafilise tähise registreerimise taotluse esitamise eest tasutakse riigilõivu 105 eurot.
+(12) Geograafilise tähise registreerimise taotluse esitamise eest tasutakse riigilõivu 160 eurot.
 
 (13) Mikrolülituse topoloogia registreerimise taotluse esitamise eest tasutakse riigilõivu 105 eurot.

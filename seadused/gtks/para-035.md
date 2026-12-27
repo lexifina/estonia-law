@@ -1,3 +1,3 @@
 # § 35. Menetluse lõpetamine
 
-Kui registreerimistaotlus on tagasi võetud või tagasivõetuks loetud, tehakse menetluse lõpetamise otsus.
+Kui taotlus on tagasi võetud või tagasivõetuks loetud, lõpetab Patendiamet menetluse ja teatab sellest taotlejale. Tagasivõetud taotlust ei loeta esitatuks. Tasutud riigilõivu ei tagastata, kui taotlus oli võetud menetlusse.

@@ -1,15 +1,11 @@
-# § 30. Registreerimistaotluse menetlusse võtmine
+# § 30. Taotluse menetlusse võtmine
 
-(1) Registreerimistaotluse esitamise kuupäevaks loetakse selle saabumise kuupäev, kui esitatud on:
+(1) [Kehtetu]
 
-- 1) geograafilise tähise registreerimise sooviavaldus;
+(2) Esitatud taotlus võetakse menetlusse, kui tasutud on riigilõiv.
 
-- 2) geograafilise tähise reproduktsioon;
+(3) Patendiamet teatab taotlejale taotluse menetlusse võtmist takistavast asjaolust.
 
-- 3) kaupade ja teenuste loetelu, mille tähistamiseks geograafilist tähist kasutatakse;
+(4) Kui takistust ei kõrvaldata või taotlus võetakse enne menetlusse võtmise otsustamist tagasi, ei loeta taotlust esitatuks. Riigilõivu tasunud isikul on õigus tasutud riigilõiv tagasi saada.
 
-- 4) geograafilise ala määratlus;
-
-- 5) taotleja nimi, elu- või asukoha aadress ja muud kontaktandmed.
-
-(2) Esitatud registreerimistaotlus võetakse menetlusse, kui tasutud on riigilõiv ja esitatud volikiri, kui see on nõutav.
+(5) Patendiamet teatab taotlejale taotluse menetlusse võtmisest või käesoleva paragrahvi lõikes 4 nimetatud asjaoludest.

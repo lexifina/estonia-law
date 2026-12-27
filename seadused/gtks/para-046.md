@@ -4,8 +4,8 @@
 
 (1¹) [Kehtetu]
 
-(2) Käesoleva seaduse § 43 lõigetes 1 ja 3 ning § 44 lõikes 1 nimetatud avalduse esitamisest teatab kohus ametlikus väljaandes Ametlikud Teadaanded ning määrab tähtaja, mille jooksul geograafilise tähise kasutajad võivad esitada kohtule avalduse protsessi astumiseks hageja või kostja poolel, kusjuures tähtaeg ei või olla lühem kui kaks kuud teate avaldamise kuupäevast arvates.
+(2) [Kehtetu]
 
 (3) Kohus saadab Patendiametile teadmiseks geograafilise tähise kaitse alases vaidluses tehtud lahendi ärakirja ka siis, kui Patendiamet ei ole protsessis osalenud.
 
-(4) Isikul, kelle vastu on esitatud hagi käesoleva seaduse § 45 alusel, on õigus esitada vastuhagi § 43 lõikes 1, 3 või 5 või § 44 lõikes 1 nimetatud nõudes.
+(4) Isik, kelle vastu on esitatud hagi käesoleva seaduse § 45 alusel, on õigustatud huviga isik käesoleva seaduse § 41¹ lõike 1 tähenduses.

@@ -10,4 +10,4 @@
 
 (5) Mikrolülituse topoloogia ülemineku või litsentsi registreerimise kohta kande tegemise avalduse esitamise eest tasutakse riigilõivu 32 eurot.
 
-(6) Geograafilise tähise registreeringu andmete muutmise kande tegemise avalduse esitamise eest tasutakse riigilõivu 32 eurot.
+(6) [Kehtetu]

@@ -12,6 +12,6 @@
 
 - 5) selle toimingu nimetus, mille eest riigilõiv tasutakse, või riigilõivuseaduse asjakohase paragrahvi number;
 
-- 6) registreerimistaotluse number, geograafilise tähise registreeringu number või nende puudumise korral muud andmed, mis võimaldavad geograafilise tähise tuvastada.
+- 6) taotluse number, geograafilise tähise registreeringu number või nende puudumise korral muud andmed, mis võimaldavad geograafilise tähise tuvastada.
 
-(2) Andmed riigilõivu tasumise kohta esitatakse iga registreerimistaotluse või registreeringu ja iga toimingu või tegevuse kohta eraldi. Kui riigilõiv tasutakse korraga mitme toimingu tegemise eest, esitatakse loetelu tasutud summa registreerimistaotluste või registreeringute ja toimingute vahel jaotumise kohta.
+(2) Andmed riigilõivu tasumise kohta esitatakse iga taotluse või registreeringu ja iga toimingu või tegevuse kohta eraldi. Kui riigilõiv tasutakse korraga mitme toimingu tegemise eest, esitatakse loetelu tasutud summa taotluste või registreeringute ja toimingute vahel jaotumise kohta.

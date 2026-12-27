@@ -60,7 +60,7 @@
 
     - 1. jaotis Notariaadiseaduse alusel tehtavad toimingud
 
-  - 5. jagu Patendiameti, patendivoliniku kutsekomisjoni ja tööstusomandi apellatsioonikomisjoni toimingud
+  - 5. jagu Patendiameti ja tööstusomandi apellatsioonikomisjoni toimingud
 
   - 6. jagu Konkurentsiameti toimingud
 

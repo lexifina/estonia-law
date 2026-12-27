@@ -1,3 +1,5 @@
-# § 38. Geograafilise tähise registreerimisest keeldumise otsus
+# § 38. Riigisisese menetluse lõpuleviimine
 
-Kui registreerimistaotlus ei vasta kas või ühele käesoleva seaduse §-des 4, 24 ja 25 ning § 26 lõigetes 1 ja 4 sätestatud nõuetest või on vastuolus avaliku korra või heade tavadega, tehakse viivitamata geograafilise tähise registreerimisest keeldumise otsus.
+(1) Kui vastuväidet ei esitata või käesoleva seaduse § 37³ lõikes 3 või 4 sätestatud kontrolli tulemusel ei ilmne taotluse vastuolu § 23¹ lõigetes 1–3 ja §-s 24 sätestatuga, kiidab Patendiamet taotluse oma otsusega heaks. Sel juhul edastatakse Euroopa Parlamendi ja nõukogu määruse (EL) 2023/2411 artikli 22 lõikes 1 nimetatud andmed Euroopa Liidu ametile ning Patendiameti otsus koos heakskiidetud tootespetsifikaadiga avaldatakse Eesti Kaubamärgilehes.
+
+(2) Kui käesoleva seaduse § 37³ lõikes 3 või 4 sätestatud kontrolli tulemusel ilmneb, et taotlus ei vasta § 23¹ lõigetes 1–3 või §-s 24 sätestatule, teeb Patendiamet taotluse tagasilükkamise otsuse. Sel juhul avaldatakse Patendiameti otsus Eesti Kaubamärgilehes.
