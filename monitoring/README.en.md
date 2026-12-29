@@ -6,21 +6,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Estonia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-23 05:19 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 34 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 05:19 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 34 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
 | [Riigi Teataja (consolidated texts)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | daily | 2026-12-20 07:49 UTC | the source did not answer | watched: one request every 6 seconds (its API limits how many it answers); texts here that came from copies of Riigi Teataja's data (legalize-ee, lahend.ee: see PLAN.md) are set to Riigi Teataja's own XML, as tools/build.py writes it, by correction commits |
-| [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2026-12-23 05:18 UTC | changes found | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
+| [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2026-12-29 05:18 UTC | changes found | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
 | [Tartu city council document register](https://info.raad.tartu.ee/dhs.nsf/volmaarused) | `kov/tartu/` | — | — | — | not watched yet: its robots.txt disallows all automated reading (Disallow: /), so it is not read; Riigi Teataja publishes the council's regulations but not its decisions |
-| [EU Publications Office (Estonia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-23 05:19 UTC | no change | watched: records of the measures only; their texts are in Riigi Teataja |
+| [EU Publications Office (Estonia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-29 05:19 UTC | no change | watched: records of the measures only; their texts are in Riigi Teataja |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 05:18](checks/2026-12.md#ee-eu-nim-20261229t051842z) | eu-nim | 11 | 0 | 0 | 0 | 34 (0) | no change `publish-lag` | — |
+| [2026-12-29 05:17](checks/2026-12.md#ee-riigikogu-20261229t051716z) | riigikogu | 19 | 0 | 5 | 0 | 401 (0) | changes found `publish-lag` | [5](https://github.com/lexifina/estonia-law/compare/dec5c840f49a...4258825cc684) |
+| [2026-12-29 05:00](checks/2026-12.md#ee-riigi-teataja-20261229t050005z) | riigi-teataja | 23 | 0 | 3 | 0 | 57 (0) | the source did not answer | — |
+| [2026-12-23 17:09](checks/2026-12.md#ee-riigi-teataja-20261223t170925z) | riigi-teataja | 447 | 0 | 4 | 0 | 137 (0) | the check failed | — |
+| [2026-12-23 08:00](checks/2026-12.md#ee-riigi-teataja-20261223t080003z) | riigi-teataja | 15 | 0 | 0 | 0 | 42 (0) | the source did not answer | — |
 | [2026-12-23 05:18](checks/2026-12.md#ee-eu-nim-20261223t051808z) | eu-nim | 11 | 0 | 0 | 0 | 34 (0) | no change | — |
 | [2026-12-23 05:16](checks/2026-12.md#ee-riigikogu-20261223t051634z) | riigikogu | 21 | 1 | 1 | 0 | 399 (0) | changes found | [2](https://github.com/lexifina/estonia-law/compare/28e2868b6f42...52556cc6dbff) |
 | [2026-12-23 05:00](checks/2026-12.md#ee-riigi-teataja-20261223t050006z) | riigi-teataja | 16 | 0 | 0 | 0 | 41 (0) | the source did not answer | — |
@@ -116,33 +121,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-30 05:23](checks/2026-11.md#ee-eu-nim-20261130t052310z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
 | [2026-11-30 05:22](checks/2026-11.md#ee-riigikogu-20261130t052204z) | riigikogu | 21 | 0 | 0 | 0 | 392 (0) | no change | — |
 | [2026-11-30 05:00](checks/2026-11.md#ee-riigi-teataja-20261130t050006z) | riigi-teataja | 48 | 0 | 0 | 0 | 18 (0) | no change | — |
-| [2026-11-29 05:11](checks/2026-11.md#ee-eu-nim-20261129t051117z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-29 05:10](checks/2026-11.md#ee-riigikogu-20261129t051013z) | riigikogu | 21 | 0 | 0 | 0 | 392 (0) | no change | — |
-| [2026-11-29 05:00](checks/2026-11.md#ee-riigi-teataja-20261129t050005z) | riigi-teataja | 47 | 0 | 0 | 0 | 18 (0) | changes found | [1](https://github.com/lexifina/estonia-law/compare/8d81beb09a69...97c7ee8009ca) |
-| [2026-11-28 05:44](checks/2026-11.md#ee-eu-nim-20261128t054451z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-28 05:43](checks/2026-11.md#ee-riigikogu-20261128t054321z) | riigikogu | 21 | 0 | 10 | 0 | 392 (0) | changes found | [10](https://github.com/lexifina/estonia-law/compare/92e5777d638c...372f73b20d2d) |
-| [2026-11-28 05:00](checks/2026-11.md#ee-riigi-teataja-20261128t050005z) | riigi-teataja | 43 | 0 | 0 | 0 | 33 (0) | no change | — |
-| [2026-11-27 05:44](checks/2026-11.md#ee-eu-nim-20261127t054459z) | eu-nim | 12 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-27 05:43](checks/2026-11.md#ee-riigikogu-20261127t054327z) | riigikogu | 21 | 9 | 10 | 0 | 392 (0) | changes found | [20](https://github.com/lexifina/estonia-law/compare/06f3eaf58e5a...63485a9b00b6) |
-| [2026-11-27 05:00](checks/2026-11.md#ee-riigi-teataja-20261127t050004z) | riigi-teataja | 44 | 0 | 6 | 0 | 32 (0) | changes found | — |
-| [2026-11-26 05:13](checks/2026-11.md#ee-eu-nim-20261126t051356z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-26 05:12](checks/2026-11.md#ee-riigikogu-20261126t051213z) | riigikogu | 21 | 1 | 30 | 0 | 392 (0) | changes found | [31](https://github.com/lexifina/estonia-law/compare/8fee00e8b60e...76a562a246cf) |
-| [2026-11-26 05:00](checks/2026-11.md#ee-riigi-teataja-20261126t050005z) | riigi-teataja | 46 | 0 | 0 | 0 | 18 (0) | no change | — |
-| [2026-11-25 05:11](checks/2026-11.md#ee-eu-nim-20261125t051115z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-25 05:09](checks/2026-11.md#ee-riigikogu-20261125t050943z) | riigikogu | 21 | 2 | 19 | 0 | 395 (0) | changes found | [21](https://github.com/lexifina/estonia-law/compare/3383a13d004c...4e58c3fe1772) |
-| [2026-11-25 05:00](checks/2026-11.md#ee-riigi-teataja-20261125t050003z) | riigi-teataja | 45 | 0 | 0 | 0 | 18 (0) | no change | — |
-| [2026-11-24 05:10](checks/2026-11.md#ee-eu-nim-20261124t051017z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-24 05:09](checks/2026-11.md#ee-riigikogu-20261124t050912z) | riigikogu | 21 | 0 | 0 | 0 | 392 (0) | no change | — |
-| [2026-11-24 05:00](checks/2026-11.md#ee-riigi-teataja-20261124t050001z) | riigi-teataja | 46 | 0 | 0 | 0 | 18 (0) | no change | — |
-| [2026-11-23 22:42](checks/2026-11.md#ee-eu-nim-20261123t224202z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-11-23 22:40](checks/2026-11.md#ee-riigikogu-20261123t224056z) | riigikogu | 21 | 0 | 0 | 0 | 392 (0) | no change | — |
-| [2026-11-23 21:49](checks/2026-11.md#ee-riigi-teataja-20261123t214924z) | riigi-teataja | 74 | 0 | 0 | 0 | 18 (0) | changes found | [45](https://github.com/lexifina/estonia-law/compare/b4648e5829a2...6346b05da7f5) |
-| [2026-11-23 21:47](checks/2026-11.md#ee-eu-nim-20261123t214749z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | changes found | [9](https://github.com/lexifina/estonia-law/compare/5ed2f842869e...703326cc8062) |
-| [2026-11-23 21:46](checks/2026-11.md#ee-riigikogu-20261123t214614z) | riigikogu | 21 | 2 | 4 | 0 | 400 (0) | changes found | [62](https://github.com/lexifina/estonia-law/compare/27f2436e23ba...5ed2f842869e) |
-| [2026-11-23 21:21](checks/2026-11.md#ee-riigi-teataja-20261123t212128z) | riigi-teataja | 54 | 0 | 0 | 0 | 35 (0) | changes found `verify-differ` `audit-disagrees` | [3](https://github.com/lexifina/estonia-law/compare/5b6a11ff7ec4...27f2436e23ba) |
-| [2026-11-23 10:12](checks/2026-11.md#ee-eu-nim-20261123t101202z) | eu-nim | 1 | 0 | 0 | 0 | 23 (0) | no change | — |
-| [2026-11-23 10:11](checks/2026-11.md#ee-riigikogu-20261123t101115z) | riigikogu | 16 | 0 | 0 | 0 | 457 (0) | no change | — |
-| [2026-11-23 09:53](checks/2026-11.md#ee-riigi-teataja-20261123t095348z) | riigi-teataja | 77 | 0 | 0 | 0 | 21 (0) | no change `publish-lag` | — |
 
 ## Check it yourself
 
