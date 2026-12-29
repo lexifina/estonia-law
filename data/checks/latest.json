@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:19:40Z",
+ "generated": "2026-12-29T09:35:34Z",
  "latest": {
   "eu-nim|estonia/national/acts": {
    "attempt": 1,
@@ -104,40 +104,131 @@
    }
   },
   "riigi-teataja|estonia/national/acts": {
-   "attempt": 1,
-   "audit": null,
-   "census": {},
-   "check_id": "ee-riigi-teataja-20261229T050005Z",
-   "commits": null,
+   "attempt": 2,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "Riigi Teataja's own plain text of the version in force (public API /akt/<id>/txt, a second rendering of the version by the publisher; check, update and verify read its XML): every line of the law's folder at the tip found in it, whitespace, superscripts and Riigi Teataja's bracketed notes aside (tools/check_repo.py's canonical and official rules; a section printed as HTML is left out: the plain text stops there); the laws published this check first, then a seeded sample of held laws, 5 a day (20 on a mass change)",
+    "rows": [
+     {
+      "folder": "seadused/sms",
+      "id": "161985",
+      "lines": 240,
+      "published": true,
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/111122026004/txt",
+      "verdict": "match_new"
+     },
+     {
+      "folder": "seadused/tkindls",
+      "id": "162491",
+      "lines": 588,
+      "published": true,
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/111122026007/txt",
+      "verdict": "match_new"
+     },
+     {
+      "folder": "seadused/toms",
+      "id": "1056097",
+      "lines": 264,
+      "published": true,
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/111122026002/txt",
+      "verdict": "match_new"
+     },
+     {
+      "folder": "seadused/tvts",
+      "id": "1027098",
+      "lines": 267,
+      "published": true,
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/111122026010/txt",
+      "verdict": "match_new"
+     },
+     {
+      "folder": "seadused/elts",
+      "id": "156289",
+      "lines": 1874,
+      "published": true,
+      "read": "https://www.riigiteataja.ee/public-api/api/v1/akt/116122026002/txt",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 385,
+    "current": 385,
+    "gone": 1,
+    "held": 386,
+    "newest_at_source": "2026-12-27",
+    "newest_in_repo": "2026-12-27",
+    "out_of_scope": 617,
+    "pending": 0,
+    "repo": 386,
+    "source_in_scope": 1003
+   },
+   "check_id": "ee-riigi-teataja-20261229T080002Z",
+   "commits": {
+    "count": 3,
+    "from": "bf2c83c9a54dd4b53b5cadea57ab5bbcd416b33c",
+    "to": "78fe80c278666c63bdaa7ffca8da743986bebfc6"
+   },
    "corpus": "estonia/national/acts",
-   "error": "SourceError: HTTP 429 for https://www.riigiteataja.ee/public-api/api/v1/akt/1039062/redaktsioonid",
-   "finished": "2026-12-29T05:17:16Z",
+   "error": null,
+   "finished": "2026-12-29T09:35:32Z",
    "flags": [],
-   "gap": 57,
-   "note": null,
-   "outcome": "source-error",
+   "gap": 134,
+   "note": "617 laws in force at Riigi Teataja have no consolidated text here: this repository holds 386 consolidated laws and the rest as the Riigikogu adopted them (riigikogu/; README, 'What it does not show'); not counted as gaps; laws read newest version first down to 2026-12-25 (1 page)",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "1013729",
+     "1027098",
+     "1027446",
+     "1056097",
+     "156254",
+     "156289",
+     "159410",
+     "161969",
+     "161985",
+     "162491",
+     "162870"
+    ],
     "removed": []
    },
-   "requests": 23,
+   "requests": 445,
    "runner": "lawwatch estonia (caf943c63b)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "159410",
-     "162870",
-     "1027446"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-27",
    "source": "riigi-teataja",
-   "started": "2026-12-29T05:00:05Z",
+   "started": "2026-12-29T08:00:02Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "commits": 3,
+    "corrections": 0,
+    "empty": 0,
+    "files": 139,
+    "laws_kept": 0,
+    "laws_read": 385
+   },
+   "verify": {
+    "cycle_days": 1,
+    "examples": [],
+    "files_checked": 35036,
+    "files_html_not_compared": 165,
+    "laws_held": 386,
+    "method": "every held law, every check: Riigi Teataja's XML of the version in force today (public API /akt/<id>/xml, read this check) rendered by the repository's own builder (tools/build.py: Reader, states_of, tree_of; sections inside a jaotis or alljaotis walked like a jagu) against the law's folder at the tip, file for file, byte for byte (tools/check_repo.py's rule for git against the XML); a section whose words Riigi Teataja prints as HTML (amending provisions for other acts), which the builder does not write, is not compared (the audit reads it)",
+    "ok": false,
+    "unread": 1,
+    "versions_checked": 385,
+    "versions_differ": 0
+   }
   },
   "riigikogu|estonia/national/acts": {
    "attempt": 1,
