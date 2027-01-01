@@ -4,7 +4,7 @@
 
 (1¹) Käesoleva paragrahvi lõikes 1 nimetatud luba ei ole seotud välismaalase isikuga ning see antakse ühe või mitme töökoha täitmiseks välismaalasega Eesti äriregistrisse kantud tööandja juures.
 
-(1²) Kui välismaalane taotleb tähtajalist elamisluba töötamiseks renditöötajana, kohaldatakse käesoleva paragrahvi lõikes 1 sätestatud tingimusi Eesti äriregistrisse kantud kasutajaettevõtja töökoha täitmisele.
+(1²) Kui välismaalane taotleb tähtajalist elamisluba töötamiseks renditööl, kohaldatakse käesoleva paragrahvi lõikes 1 sätestatud tingimusi Eesti äriregistrisse kantud kasutajaettevõtja töökoha täitmisele.
 
 (2) [Kehtetu]
 

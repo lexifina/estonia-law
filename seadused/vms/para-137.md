@@ -8,7 +8,7 @@
 
 (2²) Käesoleva paragrahvi lõiget 2¹ ei kohaldata välismaalasele, kelle välismaalasest abikaasale või registreeritud elukaaslasele on antud tähtajaline elamisluba õppimiseks doktoriõppes.
 
-(2³) Tähtajalist elamisluba ei anta elama asumiseks abikaasa või registreeritud elukaaslase juurde, kui välismaalasest abikaasale või registreeritud elukaaslasele on antud tähtajaline elamisluba käesoleva seaduse § 176² alusel.
+(2³) [Kehtetu]
 
 (3) [Kehtetu]
 

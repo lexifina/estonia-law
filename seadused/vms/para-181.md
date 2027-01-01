@@ -36,13 +36,13 @@
 
 - 3) tippspetsialistina, kui välismaalasel on selleks erialane ettevalmistus.
 
-- 4) töötamiseks käesoleva paragrahvi lõike 8 alusel antud Vabariigi Valitsuse korralduses nimetatud valdkonnas;
+- 4) töötamiseks tööjõupuudusega tegevusalal;
 
 - 5) töötamiseks ettevõtjasiseselt üleviidud töötajana käesoleva seaduse § 190¹⁴ alusel;
 
-- 6) töötamiseks kasvuettevõttes;
+- 6) töötamiseks kasvuettevõttes.
 
-- 7) lühiajaliseks töötamiseks käesoleva seaduse § 176² lõike 1 alusel.
+- 7) [Kehtetu]
 
 (3) Käesoleva paragrahvi lõike 2 punktis 2 nimetatud Eesti äriregistrisse kantud eraõigusliku juriidilise isiku juhtimis- või järelevalvefunktsiooni täitmise eesmärgil võib anda tähtajalise elamisloa töötamiseks täisühingu ja usaldusühingu osanikule, osaühingu, aktsiaseltsi, sihtasutuse ja tulundusühingu juhatuse või nõukogu liikmele, mittetulundusühingu juhatuse liikmele, prokuristile, likvideerijale, pankrotihaldurile, audiitorile, revidendile, revisjonikomisjoni liikmele ja välismaa äriühingu filiaali juhatajale.
 
@@ -64,6 +64,32 @@
 
 (7) Käesoleva paragrahvi lõike 2 punktis 3 nimetatud alusel võib elamisloa töötamiseks anda, kui äriühing, kuhu välismaalane tööle asub, on olnud kantud Eesti äriregistrisse vähem kui 12 kuud ja alustab tegevust riigi või erainvesteeringu toel, olles saanud investeeringu või laenu riigilt või Finantsinspektsiooni tegevusloaga erafondivalitsejalt või toetuse mõnest riiklikust toetusmeetmest.
 
-(8) Tähtajalise elamisloa töötamiseks võib anda ilma Eesti Töötukassa loa nõuet täitmata töötamiseks valdkonnas, milles on Eestis vaja vähendada tööjõupuudust ning võtta Eestisse tööle vajalike teadmiste ja oskustega välismaalasi, et soodustada Eesti majanduse, teaduse, hariduse või kultuuri arengut. Loetelu valdkondadest, milles on tööjõupuudus, võib kehtestada Vabariigi Valitsus korraldusega kuni kaheks aastaks.
+(8) Tähtajalise elamisloa töötamiseks võib anda töötamiseks tööjõupuudusega tegevusalal, kui välismaalase tööandja Eesti äriregistrisse kantud põhitegevusala kuulub käesoleva paragrahvi lõike 12 alusel Vabariigi Valitsuse kehtestatud tööjõupuudusega tegevusalade loetelusse.
 
-(9) Käesoleva seaduse §-s 176² nimetatud uue tähtajalise elamisloa võib anda üks aasta pärast eelmise §-s 176² nimetatud tähtajalise elamisloa kehtivusaja lõppemist.
+(9) [Kehtetu]
+
+(10) Tööjõupuudusega tegevusala käesoleva seaduse tähenduses on Vabariigi Valitsuse kehtestatud tööjõupuudusega tegevusalade loetellu kantud tegevusala. Tööjõupuudusega tegevusalade loetelu kehtestatakse kuni viieks aastaks.
+
+(11) Käesoleva paragrahvi lõikes 8 nimetatud tööjõupuudusega tegevusala määratlemisel võetakse aluseks selle kahekohaline numbrikood Eesti majanduse tegevusalade klassifikaatori (edaspidi EMTAK-i tegevusala) järgi.
+
+(12) Vabariigi Valitsus võib kehtestada määrusega riigi sisejulgeoleku eest vastutava ministri ettepanekul tööjõupuudusega tegevusalade loetelu ja selle kehtivusaja.
+
+(13) Käesoleva paragrahvi lõike 12 alusel kehtestatava tööjõupuudusega tegevusalade loetelu väljatöötamisel arvestatakse vähemalt:
+
+- 1) Haridus- ja Teadusministeeriumi või kutseseaduse § 6 lõikes 2 nimetatud asutuse avaldatud tööjõuvajaduse prognoosi EMTAK-i tegevusalade lõikes;
+
+- 2) Statistikaameti viimati avaldatud ettevõtete aastasest müügitulust müügitulu osatähtsust mitteresidentidele EMTAK-i tegevusalade lõikes;
+
+- 3) Statistikaameti viimati avaldatud EMTAK-i tegevusala aasta keskmist brutokuupalka.
+
+(14) Vabariigi Valitsus kehtestab määrusega valdkonna eest vastutava ministri ettepanekul käesoleva paragrahvi lõike 12 alusel kehtestatud tööjõupuudusega tegevusaladel töötamiseks antavate tähtajaliste elamislubade maksimaalse arvu igaks kalendriaastaks, arvestades, et tööjõupuudusega tegevusaladel töötamiseks võib anda tähtajalisi elamislube kalendriaastas:
+
+- 1) majanduskasvu tingimustes kuni 0,2 protsenti Eesti alalisest elanikkonnast;
+
+- 2) muudes majanduse tingimustes kuni 0,1 protsenti Eesti alalisest elanikkonnast.
+
+(15) Majanduskasv käesoleva paragrahvi tähenduses on Rahandusministeeriumi viimati avaldatud majandusprognoosi kohaselt jooksva aasta sisemajanduse koguprodukti aastane reaalkasv alates kahest protsendist.
+
+(16) Valdkonna eest vastutav minister võib määrusega kehtestada käesoleva paragrahvi lõike 14 alusel kehtestatud tähtajaliste elamislubade maksimaalse arvu jaotuse lõike 12 alusel kehtestatud tööjõupuudusega tegevusalade vahel.
+
+(17) Vabariigi Valitsus võib riigi sisejulgeoleku eest vastutava ministri põhjendatud ettepanekul muuta või tunnistada kehtetuks käesoleva paragrahvi lõike 12 alusel kehtestatud tööjõupuudusega tegevusalade loetelu ja lõike 14 alusel tööjõupuudusega tegevusalal töötamiseks antavate tähtajaliste elamislubade maksimaalse arvu enne lõike 12 alusel kehtestatud tähtaja möödumist.

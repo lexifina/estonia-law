@@ -12,7 +12,7 @@
 
 - 2) ta on lähetatud töötaja Eestisse lähetatud töötajate töötingimuste seaduse tähenduses.
 
-(3) Töötamine uue tööandja juures ei pea vastama käesoleva seaduse § 176² lõike 1 punktides 1, 2 ja 4 sätestatud elamisloa andmise tingimustele, kui välismaalasel on tähtajaline elamisluba lühiajaliseks töötamiseks ning ta jätkab uue tööandja juures töötamist samal alusel.
+(3) [Kehtetu]
 
 (4) Politsei- ja Piirivalveamet ei registreeri töökohavahetust, kui:
 

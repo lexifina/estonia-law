@@ -1,8 +1,8 @@
 # § 176¹. Renditöö
 
-(1) Tähtajalise elamisloa töötamiseks võib anda välismaalasele ka töötamiseks renditöötajana kasutajaettevõtja juures töölepingu seaduse § 6 lõike 5 tähenduses.
+(1) Tähtajalise elamisloa töötamiseks võib anda välismaalasele töötamiseks renditööl töölepingu seaduse § 6 lõike 5 tähenduses, välja arvatud käesoleva seaduse § 181 lõike 8 alusel.
 
-(2) Tähtajalise elamisloa töötamiseks renditöötajana võib anda, kui:
+(2) Tähtajalise elamisloa töötamiseks renditööl võib anda, kui:
 
 - 1) tööandja on kantud Eesti äriregistrisse või on teises Euroopa Majanduspiirkonna liikmesriigis registreeritud äriühing;
 

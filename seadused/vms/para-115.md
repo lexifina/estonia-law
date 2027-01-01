@@ -42,6 +42,6 @@ Sisserände piirarvu täitumise arvutamisel ei arvestata järgmisi isikuid:
 
 - 18) välismaalane, kellele antakse käesoleva seaduse § 181 lõike 2 punkti 3 alusel tähtajaline elamisluba töötamiseks tippspetsialistina;
 
-- 19) välismaalane, kellele antakse käesoleva seaduse § 176² alusel tähtajaline elamisluba lühiajaliseks töötamiseks;
+- 19) välismaalane, kellele antakse käesoleva seaduse § 181 lõike 8 alusel tähtajaline elamisluba töötamiseks tööjõupuudusega tegevusalal;
 
 - 20) välismaalane, kellele antakse elamisluba töötamiseks kasvuettevõttes.

@@ -72,7 +72,7 @@
 
 (12) Kui hooajatöötaja majutus on korraldatud tööandja poolt või kaudu, ei tohi majutuse maksumus olla ülemäära suur ega ebaproportsionaalne võrreldes välismaalase ühe kuu töötasuga ning majutuse maksumust ei tohi välismaalase töötasust maha arvata.
 
-(12¹) Kui välismaalane on eelnevalt töötanud käesoleva seaduse § 176² alusel antud tähtajalise elamisloa alusel, võib tööandja registreerida tema uue lühiajalise töötamise ühe aasta möödumisel pärast nimetatud elamisloa kehtivusaja lõppemist.
+(12¹) [Kehtetu]
 
 (13) Käesoleva paragrahvi lõiget 1³ ei kohaldata välismaalasele, kes töötab ettevõtjasisese üleviimise eesmärgil lühiajaliselt Eestis juhtivtöötaja, spetsialisti või praktikandina teise Euroopa Liidu liikmesriigi kehtiva ettevõtjasiseselt üleviidud töötaja elamisloa alusel.
 

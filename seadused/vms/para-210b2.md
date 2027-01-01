@@ -16,7 +16,7 @@
 
 (3) Käesoleva paragrahvi lõike 1 punktis 1 sätestatud tingimusi ei kohaldata välismaalase suhtes, kellel on olnud Eesti tähtajaline elamisluba või elamisõigus, kuid kes on elamisloa või elamisõiguse kehtivusaja jooksul viidud mõnda teise riiki tahtevastase abielu eesmärgil ning kes on selle tagajärjel kaotanud Eesti elamisloa või elamisõiguse.
 
-(4) Käesoleva paragrahvi lõike 1 punktis 1 nimetatud kolmeaastase perioodi hulka ei arvestata aega, millal välismaalasele on antud tähtajaline elamisluba käesoleva seaduse § 176² alusel.
+(4) [Kehtetu]
 
 (5) Välismaalase eesti keele oskust hinnatakse eesti keele tasemeeksamil keeleseaduses sätestatud tingimustel.
 

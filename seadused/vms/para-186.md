@@ -8,4 +8,4 @@
 
 (4) [Kehtetu]
 
-(5) Käesoleva seaduse § 176² alusel antakse tähtajaline elamisluba lühiajaliseks töötamiseks kehtivusajaga kuni kaks aastat ja seda ei pikendata.
+(5) [Kehtetu]

@@ -38,7 +38,7 @@
 
 (4) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 90 päeva jooksul elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase tähtajalise elamisloa kehtivusaeg lõppes tähtaja saabumisel.
 
-(4¹) Käesoleva paragrahvi lõikes 4 sätestatud Eestis viibimise seaduslik alus ei kohaldu, kui välismaalasele on antud elamisluba lühiajaliseks töötamiseks käesoleva seaduse § 176² alusel.
+(4¹) [Kehtetu]
 
 (5) Käesoleva paragrahvi lõike 1 punktis 8 sätestatud alus on välismaalase Eestis viibimise seaduslik alus järgneva 270 päeva jooksul käesoleva seaduse § 118 punkti 3 või § 181 lõike 1 punkti 6 alusel antud tähtajalise elamisloa kehtivusaja lõppemise päevast arvates, kui välismaalase elamisloa kehtivusaeg lõppes tähtaja saabumisel.
 
