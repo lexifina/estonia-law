@@ -58,11 +58,11 @@
 
 - 15) kaup, mis võõrandatakse internetipõhist kauplemiskohta omavale isikule juhul, kui teda loetakse käesoleva seaduse § 4 lõike 1³ kohaselt kauba soetajaks.
 
-(3¹) Käesoleva paragrahvi lõike 3 punkti 2 ei kohaldata, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba või kui puudub kauba, välja arvatud uue transpordivahendi või aktsiisikauba soetaja või oma kauba teise liikmesriiki toimetaja kehtiv teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimise number või selle kauba käivet pole kajastatud ühendusesisese käibe aruandes vastavalt käesoleva seaduse §-le 28.
+(3¹) Käesoleva paragrahvi lõike 3 punkti 2 ei kohaldata, kui käesoleva seaduse § 16 kohaselt on selle kauba käive maksuvaba või kui puudub kauba, välja arvatud uue transpordivahendi või aktsiisikauba soetaja või oma kauba teise liikmesriiki toimetaja kehtiv teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimise number või selle kauba käivet pole kajastatud käibedeklaratsioonil vastavalt § 27 lõikele 1⁵.
 
 (4) Käibemaksumäär on null protsenti järgmiste teenuste maksustatavast väärtusest:
 
-- 1) teenus, mille käibe tekkimise koht ei ole Eesti, välja arvatud juhul, kui käesoleva seaduse § 16 kohaselt on selle teenuse käive maksuvaba;
+- 1) teenus, mille käibe tekkimise koht ei ole Eesti, välja arvatud juhul, kui käesoleva seaduse § 16 kohaselt või §-s 19¹ sätestatud väikeettevõtete erikorra rakendamise korral on selle teenuse käive maksuvaba;
 
 - 2) rahvusvahelise reisi ajal laeval või õhusõidukil reisijale osutatav reisiks vajalik teenus;
 
