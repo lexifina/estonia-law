@@ -26,7 +26,7 @@
 
 (3) [Kehtetu]
 
-(3¹) Kaitseliitu võib tema nõusolekul kaasata järgmiste Kaitseväe ülesannete täitmisse:
+(3¹) Kaitseliitu võib tema nõusolekul kaasata järgmiste Kaitseväe ülesannete ja tegevuste täitmisse:
 
 - 1) riigi sõjaline kaitsmine ja osalemine kollektiivses enesekaitses;
 
@@ -34,7 +34,7 @@
 
 - 3) osalemine rahvusvahelises sõjalises koostöös.
 
-(3²) Kaitseväe täpsemad ülesanded, mille täitmisse võib Kaitseliitu kaasata, ning kaasamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
+(3²) Kaitseväe täpsemad ülesanded ja tegevused, mille täitmisse võib Kaitseliitu kaasata, ning kaasamise tingimused ja korra kehtestab Vabariigi Valitsus määrusega.
 
 (4) Kaitseliidu ülesanne ei ole oma liikmetele tulu teenimine.
 

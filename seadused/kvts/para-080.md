@@ -16,6 +16,8 @@
 
 (7) Reservväelasele tagatakse reservteenistuses transport, majutus ja toitlustus.
 
-(8) Reservväelasele tagatava toitlustuse ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(7¹) Reservväelasele makstakse toidukulu katteks hüvitist, kui reservväelase väljaõppe või teenistusülesande korralduse tõttu ei ole võimalik toitlustust tagada.
+
+(8) Reservväelasele tagatava toitlustuse ning toidukulu hüvitise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (9) Reservväelasel on lisaks käesolevas paragrahvis sätestatule õigus teenistusalastele tagatistele käesoleva seaduse 11. peatükis sätestatud ulatuses ja korras.

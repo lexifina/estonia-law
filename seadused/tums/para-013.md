@@ -62,7 +62,7 @@
 
 - 12) [Kehtetu]
 
-- 13) kaitseväelasele sõjaväelisel väljaõppel, reservteenistuses, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava toitlustamise maksumust;
+- 13) kaitseväelasele ja Kaitseväes avalikus teenistuses olevale ametnikule või töölepingu alusel töötavale isikule sõjaväelisel väljaõppel, reservteenistuses, rahvusvahelisel sõjalisel operatsioonil, Kaitseväe õhusõidukis või sõjalaeval antava toitlustamise maksumust;
 
 - 13¹) päästeseaduse § 47 lõike 1 ning politsei ja piirivalve seaduse § 72¹ lõike 1 alusel tagatava tasuta toitlustamise maksumust;
 
@@ -78,7 +78,7 @@
 
 - 18) Kaitseliidu liikmele teenistuskohustuse täitmisel isikliku mootorsõiduki kasutamise eest Kaitseliidu seaduse § 67 alusel makstavat hüvitist;
 
-- 19) Kaitseliidu liikmele, kelle teenistuskohustuste täitmiseks on vajalik C-, CE-, D- või DE-kategooria mootorsõiduki juhtimiseks juhtimisõiguse olemasolu, tervisekontrolli kulude hüvitamine.
+- 19) Kaitseliidu liikmele, kelle teenistuskohustuste täitmiseks on vajalik C-, CE-, D- või DE-kategooria mootorsõiduki juhtimiseks juhtimisõiguse olemasolu, makstavat tervisekontrolli kulude hüvitist.
 
 (3¹) Ametnik käesoleva seaduse tähenduses on ka avaliku teenistuse seaduse § 2 lõikes 3 nimetatud isik.
 

@@ -50,6 +50,8 @@
 
 - 16) kaitseväeteenistuse seaduse alusel teenistusülesannete täitmise tõttu püsiva tervisekahjustuse saanud ja seetõttu tegevteenistusest vabastatud isikule makstavat täiendus- ja ümberõppekulu hüvitist;
 
+- 16¹) kaitseväeteenistuse seaduse § 36 lõike 1, § 54 lõigete 4¹ ja 8, § 80 lõigete 1, 3 ja 7¹, § 80⁸ lõike 1, § 81 lõike 5¹ ja § 82 lõike 5³ alusel kutsealusele, ajateenijale, reservis olevale isikule, reservväelasele, reservasendusteenistujale, kaitseväekohustust võtta soovivale isikule ning ajateenistusse asuda soovivale naissoost isikule makstavat sõidu- ja toidukulude hüvitist;
+
 - 17) paragrahvi 49 lõikes 4¹ nimetatud isikule, kes täidab välisriigis §-s 11 nimetatud ühingu antud ülesannet, tehtud väljamakset, mis ei ületa § 13 lõike 3 punktis 1 sätestatud välislähetuse päevaraha maksuvaba piirmäära iga välisriigis viibitud päeva kohta;
 
 - 18) muinsuskaitseseaduse § 48 lõikes 2 sätestatud uuringu ja § 56 lõikes 3 sätestatud muinsuskaitselise järelevalve teostamise kulu hüvitist.

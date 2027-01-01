@@ -26,4 +26,6 @@
 
 (3²) Õppekogunemise ja lisaõppekogunemise ajal sõjaaja ametikoha ülesandeid täitma asuvad tegevväelased määrab Kaitseväe juhataja.
 
+(3³) Õppekogunemise ja lisaõppekogunemise ajal võib reservväelast rakendada Kaitseväe korralduse seaduse §-s 4¹ nimetatud lahinguvalves, kui see on vältimatult vajalik kõrgendatud ohule või ründele reageerimiseks.
+
 (4) [Kehtetu]

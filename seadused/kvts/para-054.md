@@ -12,7 +12,9 @@
 
 (4) Ajateenijale tagatakse ajateenistuse läbiviimise kohas tasuta majutus ja toitlustus.
 
-(5) Ajateenijale tagatava toitlustuse ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
+(4¹) Ajateenijale makstakse toidukulu katteks hüvitist, kui ajateenija väljaõppe või teenistusülesande korralduse tõttu ei ole võimalik toitlustust tagada.
+
+(5) Ajateenijale tagatava toitlustuse ning toidukulu hüvitise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Ajateenijale antakse ajateenistuse ajal puhkust olenevalt ajateenistuse kestusest järgmiselt:
 

@@ -9,3 +9,5 @@
 (4) Käesoleva paragrahvi lõikes 2 nimetatud juhul hüvitatakse isikule tehtud töö vaba aja andmisega või rahas, arvestades täidetud ülesande keerukust ja ülesande täitmiseks kulunud aega. Hüvitamise ulatuse ja korra kehtestab Kaitseväe juhataja.
 
 (5) Käesoleva paragrahvi lõiget 2 ei kohaldata isikule, kes on rase või kellel on õigus emapuhkusele.
+
+(6) Käesoleva paragrahvi lõikes 2 nimetatud juhul tagatakse Kaitseväes avalikus teenistuses olevale ametnikule või töölepingu alusel töötavale isikule sõjaväelises väljaõppes osalemise ajal toitlustus kaitseväeteenistuse seaduse § 110 lõikes 1 sätestatud alustel.

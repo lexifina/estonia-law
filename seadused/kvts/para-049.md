@@ -4,6 +4,8 @@
 
 (2) Ajateenija on ajateenistuse kestel kohustatud viibima ajateenistuskohas või teenistuse huvides muus ülema määratud asukohas. Kaitseväe väljaõppe eeskirjast või õppekavast lähtudes võib ajateenistuskoha ülem või sõjaväelist väljaõpet läbiviiv tegevväelasest ülem ohutusnõudeid järgides seada ajateenija sõjaväelisel väljaõppel olukorda, mis tinglikult vastab sõjaajal toimuvale lahingutegevusele.
 
+(2¹) Ohutusnõudeid järgides võib käesoleva seaduse § 6¹ lõikes 1 nimetatud teenistusülesannete täitmisel seada ajateenija olukorda, mis tinglikult vastab sõjaajal toimuvale lahingutegevusele, kui see on kõrgendatud ohu või ründe tõrjumiseks vältimatult vajalik.
+
 (3) Ajateenija on kohustatud ajateenistuses olles järgima Kaitseväes kehtivaid õigusakte.
 
 (4) Ajateenija peab olema korrektse välimusega ja täitma isikliku hügieeni nõudeid. Kaitseväe juhataja võib seada piiranguid ajateenija välimusele, kui see on vajalik väljaõppe huvides või ohutuse tagamiseks.
@@ -24,7 +26,7 @@
 
 (12) Ajateenistuses on keelatud alkoholi ning narkootilise ja psühhotroopse aine tarbimine, omamine, edasiandmine ja müük ning hasartmängud. Ravimite kasutamine ja omamine on lubatud kooskõlastatult ajateenistuskoha ülema määratud tervishoiutöötajaga.
 
-(13) Ajateenijal on lubatud saada vähemalt üks kord kuus ajateenistuskohas kokku oma perekonnaliikmete ja teiste isikutega, välja arvatud juhul, kui see sõjaväelises väljaõppes osalemise või nakkushaiguste leviku tõkestamise tõttu ei ole võimalik.
+(13) Ajateenijal on lubatud saada vähemalt üks kord kuus ajateenistuskohas kokku oma perekonnaliikmete ja teiste isikutega, välja arvatud juhul, kui see sõjaväelises väljaõppes osalemise, käesoleva seaduse § 6¹ lõikes 1 nimetatud teenistusülesannete täitmise või nakkushaiguste leviku tõkestamise tõttu ei ole võimalik.
 
 (14) Ajateenijal on keelatud ajateenistuskohas oma poliitiliste vaadete levitamine.
 
