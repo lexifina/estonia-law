@@ -1,4 +1,4 @@
-# § 16. Dokumentide säilitamine
+# § 16. Dokumentide ja salvestiste säilitamine
 
 (1) Ametitoimingute käigus notari ning notari asendaja poolt koostatud ja seaduse kohaselt säilitatavad dokumendid, sealhulgas ametitoimingu alusdokumendid ning ametitegevuse raamatud, kuuluvad riigile.
 
@@ -8,7 +8,7 @@
 
 (2) Notar annab ametist lahkumisel või teise tööpiirkonda üleminekul käesoleva paragrahvi lõike 1 kohaselt riigile kuuluvad dokumendid üle tööpiirkonnajärgsele riigi arhiivile. Notari surma või raske haiguse korral teeb seda Notarite Koja esindaja. Dokumente võib üle anda ametisoleku ajal. Digitaalset notariaalarhiivi riigi arhiivile üle ei anta.
 
-(3) Valdkonna eest vastutava ministri korraldusel võib notari dokumentide ülevõtmise teha kohustuslikuks ajutiselt täitmata notari ametikohale nimetatud notari asendajale. Valdkonna eest vastutava ministri korraldusel võib teisele samas tööpiirkonnas ametit pidavale notarile teha kohustuslikuks notari dokumentide ülevõtmise, mis on vajalikud alustatud toimingute lõpuleviimiseks.
+(3) Notarite Koja korraldusel võib notari dokumentide ülevõtmise teha kohustuslikuks notari asendajale, kes on nimetatud ajutiselt täitmata notari ametikohale. Notarite Koja korraldusel võib teisele samas tööpiirkonnas ametit pidavale notarile teha kohustuslikuks notari nende dokumentide ülevõtmise, mis on vajalikud alustatud toimingute lõpuleviimiseks. Notarite Koda edastab asjakohase korralduse viivitamata valdkonna eest vastutavale ministeeriumile teadmiseks.
 
 (4) [Kehtetu]
 

@@ -16,4 +16,6 @@
 
 (3) Kui isiklik kasutusõigus vastab oma sisult mõnele reaalservituudile, määratakse tehinguväärtus vastavalt käesoleva seaduse §-le 10.
 
-(4) Elamule seatud isikliku kasutusõiguse minimaalne aastaväärtus on 4% elamu väärtusest.
+(4) Elamule seatud isikliku kasutusõiguse minimaalne aastaväärtus on 4% koormatava eseme väärtusest.
+
+(5) Isikliku kasutusõiguse seadmise tehingu tõestamise eest on notari tasu vähemalt 120 eurot. Asjaõigusseaduse §-s 158¹ sätestatud tehnovõrgu või -rajatise jaoks isikliku kasutusõiguse seadmise tehingu tõestamise eest on notari tasu vähemalt 75 eurot.

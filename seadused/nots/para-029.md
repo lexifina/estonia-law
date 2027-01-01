@@ -30,9 +30,11 @@
 
 - 8³) nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), artikli 66 kohase tõendi väljastamine notari või perekonnaseisuasutuse poolt registreeritud abielulahutuse kohta ja artikli 67 lõikes 1 ettenähtud juhul notari väljastatud tõendis paranduse tegemine;
 
+- 8⁴) nõukogu määruse (EÜ) nr 2201/2003, mis käsitleb kohtualluvust ning kohtuotsuste tunnustamist ja täitmist kohtuasjades, mis on seotud abieluasjade ja vanemliku vastutusega, ning millega tunnistatakse kehtetuks määrus (EÜ) nr 1347/2000 (ELT L 338, 23.12.2003, lk 1–29), alusel tõendi kinnitamine ja väljastamine;
+
 - 9) raha, väärtpaberite ning dokumentide hoiule võtmine;
 
-- 10) kinnistus- või registriosakonna peetavasse registrisse kantud andmetega või selles registris säilitatava dokumendiga tutvumise võimaldamine;
+- 10) kinnistus- või registriosakonna peetavasse registrisse, abieluvararegistrisse või pärimisregistrisse kantud andmetega või selles registris säilitatava dokumendiga tutvumise võimaldamine;
 
 - 11) ettevõtja taotlusel teate või taotluse edastamine majandushaldusasutusele majandustegevuse seadustiku üldosa seaduse § 9 lõike 3 alusel, majandushaldusasutuselt dokumentide või muu teabe vastuvõtmine majandustegevuse seadustiku üldosa seaduse § 9 lõike 4 alusel ning haldusakti ettevõtjale kättetoimetamine majandustegevuse seadustiku üldosa seaduse § 60 lõike 4 alusel;
 

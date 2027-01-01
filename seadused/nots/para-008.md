@@ -6,4 +6,4 @@
 
 (3) Notar nimetatakse kindlasse tööpiirkonda ja talle väljastatakse ametitunnistus.
 
-(4) Notar nimetatakse ametisse eluaegsena. Notari taotlusel võib valdkonna eest vastutav minister lubada notaril pärast pensioniea saabumist jääda ametisse, kui see on vajalik õiguskäibe vajaduste rahuldamiseks, kuid mitte kauemaks kui 10 aastaks.
+(4) Notari ametisoleku vanuse ülemmäär on 70 aastat.

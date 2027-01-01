@@ -10,7 +10,7 @@
 
 - 3) kohustatud isiku nimi ning aadress;
 
-- 4) notariaalregistri ja tasuregistri numbrid;
+- 4) ametitegevuse raamatu number;
 
 - 5) tehinguväärtus;
 

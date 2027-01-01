@@ -1,3 +1,3 @@
 # § 13. Reaalkoormatise tehinguväärtus
 
-Reaalkoormatise tehinguväärtus on reaalkoormatise aastaväärtuste summa, kuid mitte rohkem kui 25 aasta eest. Minimaalne aastaväärtus on 255 eurot.
+Reaalkoormatise tehinguväärtus on reaalkoormatise aastaväärtuste summa, kuid mitte rohkem kui 25 aasta eest. Minimaalne aastaväärtus on 400 eurot.

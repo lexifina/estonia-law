@@ -4,7 +4,7 @@
 
 (2) Asja või õiguse väärtuseks loetakse notariaaltoimingut taotlevate isikute poolt avaldatud asja või õiguse hind.
 
-(3) Kui notariaaltoimingut taotlevate isikute asja või õiguse avaldatud hind on väiksem kui asja või õiguse harilik väärtus, määratakse tehinguväärtus maa maksustamishinna, kinnistusraamatusse kantud hüpoteegi suuruse, asja või õiguse kindlustussumma või muude usaldusväärsete andmete alusel.
+(3) Kui notariaaltoimingut taotlevate isikute asja või õiguse avaldatud hind on väiksem kui asja või õiguse harilik väärtus, määratakse tehinguväärtus maa maksustamishinna, kinnistusraamatusse kantud hüpoteegi suuruse, asja või õiguse kindlustussumma, majandusaasta aruande või muude usaldusväärsete andmete alusel.
 
 (4) Tehingu objektiks oleval asjal või õigusel lasuvaid kohustusi tehinguväärtuse määramisel maha ei arvata.
 

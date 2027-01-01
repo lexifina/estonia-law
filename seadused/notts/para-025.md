@@ -1,3 +1,3 @@
-# § 25. Asjaõiguslepingu tõestamine
+# § 25. Käsutustehingu tõestamine
 
-Kui asjaõiguslepingu, sealhulgas laeva omandiõiguse ülemineku kokkuleppe aluseks olev võlaõiguslik tehing on eelnevalt juba notariaalselt tõestatud, on notari tasu asjaõiguslepingu või laeva omandiõiguse ülemineku kokkuleppe tõestamise eest 19,10 eurot. Kui asjaõigusleping ja kinnistamisavaldus on ühes dokumendis vastava võlaõigusliku tehinguga, siis asjaõiguslepingu ja kinnistamisavalduse tõestamise eest tasu ei võeta.
+Kui käsutustehingu, sealhulgas laeva omandiõiguse ülemineku kokkuleppe aluseks olev kohustustehing on eelnevalt juba notariaalselt tõestatud, on notari tasu käsutustehingu, sealhulgas laeva omandiõiguse ülemineku kokkuleppe tõestamise eest 50 eurot. Kui käsutustehing ja kinnistamisavaldus on ühes dokumendis vastava kohustustehinguga, siis käsutustehingu ja kinnistamisavalduse tõestamise eest tasu ei võeta.

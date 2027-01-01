@@ -26,4 +26,8 @@
 
 - 9) [Kehtetu]
 
-- 10) ettevõtja esitatud selgitustaotlustele vastamine majandustegevuse seadustiku üldosa seaduses sätestatud korras.
+- 10) ettevõtja esitatud selgitustaotlustele vastamine majandustegevuse seadustiku üldosa seaduses sätestatud korras;
+
+- 11) notariaalakti või -märke võõrkeeles koostamine;
+
+- 12) ametitoiminguga kaasnev suuline võõrkeelde tõlkimine.

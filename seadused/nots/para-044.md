@@ -38,7 +38,7 @@
 
 - 5) loob Notarite Koja juurde palgalisi ametikohti;
 
-- 6) eraldab oma eelarvest raha notarile, kelle tulu on temast mittesõltuvatel asjaoludel ametipidamiseks ebapiisav, kuid kelle ametisolek on hädavajalik vastava tööpiirkonna elanike teenindamiseks;
+- 6) eraldab oma eelarvest raha notarile, kelle tulu on temast mittesõltuvatel asjaoludel ametipidamiseks ebapiisav, kuid kelle ametisolek on vajalik vastava tööpiirkonna elanike teenindamiseks;
 
 - 7) vajadusel toetab oma eelarvest pensionil olevaid notareid ja nende pereliikmeid;
 

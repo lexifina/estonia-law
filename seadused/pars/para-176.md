@@ -2,13 +2,27 @@
 
 (1) [Kehtetu]
 
-(2) Pärimisregistrit peab Notarite Koda (edaspidi registripidaja).
+(2) [Kehtetu]
 
-(2¹) Pärimisregister on elektrooniline andmekogu, mille eesmärk on aidata kaasa pärimismenetluse korrektsele läbiviimisele ning pärija ja pärandaja õiguste kaitse tagamisele, võimaldada dokumentide ja andmete elektroonilist säilimist, edastamist ning avalikkuse informeerimist.
+(2¹) Pärimisregister on elektrooniline andmekogu, mille eesmärk on toetada korrektset pärimismenetlust ning kaitsta pärija ja pärandaja õigusi, avalikustada asjakohaseid andmeid pärimismenetluse kohta ning teha statistikat.
 
-(2²) Pärimisregistri vastutav töötleja on Justiits- ja Digiministeerium ning volitatud töötlejad on notarid, erikutsega konsulaarametnikud ja kohtud.
+(2²) Pärimisregistri vastutav töötleja on Notarite Koda.
 
-(3) Valdkonna eest vastutav minister kehtestab määrusega pärimisregistri pidamise, pärimisregistrisse kannete tegemise ja pärimisregistrist teabe väljastamise korra.
+(3) Pärimisregistri põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
+
+- 1) pärimisregistri vastutava töötleja ja volitatud töötleja ülesanded;
+
+- 2) pärimisregistrisse kannete tegemise kord;
+
+- 3) pärimisregistrisse kantavate andmete täpsem koosseis;
+
+- 4) andmetele juurdepääsu ja andmete väljastamise täpsem kord;
+
+- 5) andmeandjate loetelu ja nendelt saadavad andmed;
+
+- 6) pärimisregistri logide säilitamise tähtajad;
+
+- 7) muud korraldusküsimused.
 
 (4) Pärimisregistrile ja selle pidamisele kohaldatakse avaliku teabe seaduses andmekogude kohta sätestatut käesolevas seaduses sätestatud erisustega.
 
