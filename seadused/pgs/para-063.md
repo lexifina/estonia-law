@@ -16,7 +16,7 @@
 
 - 5) koolitervishoiuteenuse osutaja kirjalik nõusolek osutada koolitervishoiuteenust ja andmed koolitervishoiuteenuse tegevusloa olemasolu kohta;
 
-- 6) andmed kooli tegevuseks vajalike ruumide, hoonete, maa-ala, õpperuumide ja õppehoonete sisustuse olemasolu ning nende vastavuse kohta tervisekaitse- ja ohutusnõuetele;
+- 6) andmed kooli tegevuseks vajalike ruumide, hoonete, maa-ala, õpperuumide ja õppehoonete sisustuse olemasolu kohta;
 
 - 7) [Kehtetu]
 
@@ -30,7 +30,7 @@
 
 (7) Valdkonna eest vastutav minister vaatab koolitusloa taotluse läbi kahe kuu jooksul taotluse esitamise päevast arvates. Kooli õppekava kavandile ekspertiisi tegemiseks võib valdkonna eest vastutav minister pikendada koolitusloa läbivaatamise tähtaega kuni kahe kuu võrra, teavitades sellest kirjalikult taasesitatavas vormis koolitusloa taotlejat.
 
-(8) Valdkonna eest vastutav minister ei anna koolitusluba, kui taotlusele ei ole lisatud käesoleva paragrahvi lõikes 3 ettenähtud andmeid või dokumente või need ei vasta õigusaktidega kehtestatud nõuetele, õppemateriaalne baas ei vasta kooli õppekavast tulenevatele vajadustele, kool ei ole täitnud isikuandmete kaitse seadusest tulenevaid eriliiki isikuandmete töötlemise nõudeid või tähtajalise koolitusloa alusel tegutsenud kool ei ole esitanud dokumente, mis tõendavad haldusjärelevalve käigus tehtud ettekirjutuste täitmist.
+(8) Valdkonna eest vastutav minister ei anna koolitusluba, kui taotlusele ei ole lisatud käesoleva paragrahvi lõikes 3 ettenähtud andmeid või dokumente või need ei vasta õigusaktidega kehtestatud nõuetele, kooli tegevuseks vajaliku hoone või ruumi ehitisregistris märgitud kasutusotstarve ei vasta õppetegevuse eesmärgile, õppemateriaalne baas ei vasta kooli õppekavast tulenevatele vajadustele, kool ei ole täitnud isikuandmete kaitse seadusest tulenevaid eriliiki isikuandmete töötlemise nõudeid või tähtajalise koolitusloa alusel tegutsenud kool ei ole esitanud dokumente, mis tõendavad haldusjärelevalve käigus tehtud ettekirjutuste täitmist.
 
 (9) Koolitusloa andmisest või selle andmisest keeldumisest teavitatakse koolitusloa taotlejat kirjalikult taasesitatavas vormis viie tööpäeva jooksul.
 

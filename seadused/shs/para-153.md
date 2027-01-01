@@ -6,7 +6,7 @@ Sotsiaalteenuse osutamiseks antakse tegevusluba, kui:
 
 - 2) teenust vahetult osutaval isikul puudub karistatus tahtlikult toimepandud kuriteo eest, mis võib ohtu seada teenust saama õigustatud isiku elu, tervise ja vara;
 
-- 3) teenuse osutamise koht vastab käesolevas seaduses ja rahvatervishoiu seaduses sätestatud ning nende alusel kehtestatud nõuetele;
+- 3) teenuse osutamiseks valitud hoone või ruumide ehitisregistrisse kantud kasutusotstarve vastab teenuse osutamise eesmärgile;
 
 - 4) teenuse osutamise koht vastab tuleohutusnõuetele;
 

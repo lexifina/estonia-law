@@ -16,7 +16,7 @@
 
 - 6) kooli pidaja kinnitus kvalifikatsiooninõuetele vastavate direktori, õppealajuhataja ja õpetajate ning kutseõppe läbiviimise õiguse taotlemisel õppe-kasvatusala töötajate olemasolu kohta;
 
-- 7) andmed erakooli tegevuseks vajalike ruumide, hoonete, sisustuse, maa-ala ja muu vara olemasolu kohta või kasutuse kohta liisingu- või rendilepingu alusel ning nende vastavuse kohta tervisekaitse-, tuleohutus- ja päästenõuetele;
+- 7) andmed erakooli tegevuseks vajalike ruumide, hoonete, sisustuse, maa-ala ja muu vara olemasolu kohta või kasutuse kohta liisingu- või rendilepingu alusel ning nende vastavuse kohta tuleohutus- ja päästenõuetele;
 
 - 8) koolitervishoiuteenuse osutaja kirjalik nõusolek koolitervishoiuteenuse osutamiseks ning andmed koolitervishoiuteenuse tegevusloa olemasolu kohta põhikoolis, gümnaasiumis ja kutseõppeasutuses;
 
