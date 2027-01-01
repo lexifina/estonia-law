@@ -32,7 +32,7 @@
 
 - 4) maksukohustuslane peab teise liikmesriiki toimetatud kauba kohta arvestust vastavalt käesoleva seaduse § 36 lõike 5 alusel kehtestatud korrale;
 
-- 5) maksukohustuslane esitab teise liikmesriiki toimetatud kauba soetaja andmed ühendusesisese käibe aruandes.
+- 5) maksukohustuslane esitab teise liikmesriiki toimetatud kauba soetaja andmed käibedeklaratsioonil.
 
 (4) Elektrooniliselt osutatav teenus käesoleva seaduse tähenduses on:
 

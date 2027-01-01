@@ -22,7 +22,7 @@
 
 (5) Käesoleva paragrahvi lõigetes 3 ja 4 sätestatud juhtudel ettevõtluses kasutatava sõiduauto soetamisel või kasutuslepingu alusel kasutamisel ning sellise sõiduauto tarbeks kaupade soetamisel ja teenuste saamisel arvestatakse sisendkäibemaksu mahaarvamisel ka käesoleva seaduse §-s 32 sätestatut.
 
-(6) Käesoleva paragrahvi lõigete 3 ja 4 rakendamisest tuleb maksuhaldurit teavitada käesoleva seaduse § 27 lõike 1 alusel valdkonna eest vastutava ministri kehtestatud käibedeklaratsiooni vormil.
+(6) [Kehtetu]
 
 (7) Käesoleva paragrahvi lõike 4 punktides 2–5 nimetatud juhtudel ei kohaldata sõiduauto soetamisel käesoleva paragrahvi lõikes 3 nimetatud piirangut juhul, kui sõiduautot kasutatakse käesoleva paragrahvi lõike 4 punktides 2–5 nimetatud otstarbel järjest vähemalt kahe aasta jooksul selle soetamisest arvates või müügiks soetatud sõiduauto käesoleva paragrahvi lõike 4 punktides 2–5 nimetatud otstarbel kasutusele võtmisest arvates. Kui kahe aasta jooksul sõiduauto kasutusotstarve muutub ja seda hakatakse kasutama käesoleva paragrahvi lõike 4 punktides 2–5 nimetamata otstarbel ning maksukohustuslane on nimetatud kahe aasta jooksul arvestanud käibemaksu käesoleva paragrahvi lõike 4 punktides 3 ja 4 nimetatud juhtudel kasutatava sõiduauto omatarbena kasutamiselt, vähendatakse tekkinud maksukohustust nimetatud kahe aasta jooksul sellise sõiduauto omatarbena kasutamiselt arvestatud käibemaksusumma võrra. Sätet ei kohaldata, kui sõiduauto võõrandatakse kahe aasta jooksul selle käesoleva paragrahvi lõike 4 punktides 2–5 nimetatud otstarbel kasutusele võtmisest arvates.
 
