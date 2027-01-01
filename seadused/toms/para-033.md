@@ -12,6 +12,6 @@
 
 (6) Kui isik on enne 2026. aasta 1. jaanuari esitanud töötukassale töötutoetuse saamise avalduse ja töötutoetuse maksmise kohta ei ole tehtud otsust enne 2026. aasta 1. jaanuari, tehakse asjakohane otsus käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel.
 
-(7) Isikule, kellele makstakse töötutoetust või kellele töötutoetuse maksmine on peatatud käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel ning kelle töötutoetuse saamise periood lõppeb pärast 2025. aasta 31. detsembrit, kohaldatakse käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni kuni toetuse maksmise lõpetamiseni.
+(7) Isikule, kellele makstakse töötutoetust või kellele töötutoetuse maksmine on peatatud käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel ning kelle töötutoetuse saamise periood lõppeb pärast 2025. aasta 31. detsembrit, kohaldatakse käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni, välja arvatud § 24 lõike 1 punkte 1–3 ja lõiget 2 ning § 25 lõike 1 punkte 1–3, kuni toetuse maksmise lõpetamiseni.
 
 (8) Käesoleva seaduse enne 2026. aasta 1. jaanuari kehtinud redaktsiooni alusel määratud töötutoetuse maksmist rahastatakse riigieelarvest Majandus- ja Kommunikatsiooniministeeriumi eelarve kaudu sihtotstarbelise eraldisena töötukassa eelarvesse eraldatud vahenditest.

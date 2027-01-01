@@ -4,41 +4,53 @@
 
 - 1) osalema tegevuskava koostamisel ja seda täitma;
 
-- 2) osalema nõustamisel temaga kokkulepitud ajal ja viisil vähemalt üks kord 30 päeva jooksul;
+- 2) osalema nõustamisel töötukassa määratud ajal ja viisil;
 
 - 3) olema valmis vastu võtma sobiva töö ja kohe tööle asuma;
 
 - 4) otsima tööd iseseisvalt ja teavitama töötukassat enda tööotsingutest.
 
-(2) Nõustamine võib toimuda töötukassas kohapeal, töötukassa infosüsteemi kaudu, telefoni teel või muul viisil. Nõustamise viisi otsustab töötukassa, arvestades isiku soovi ja võimalusi tööd leida. Töötukassa võib nõustamise viisi tööotsingute vältel olenevalt vajadusest muuta.
+(2) Nõustamine võib toimuda töötukassas kohapeal, töötukassa infosüsteemi kaudu, telefoni teel või muul viisil. Nõustamise viisi otsustab töötukassa. Töötukassa võib nõustamise viisi tööotsingute vältel olenevalt vajadusest muuta.
+
+(2¹) Nõustamise aja ja viisi määramisel arvestatakse töötu võimalusi tööd leida, tema tööotsingu olukorda ning nõustamiskohtumise eesmärki.
 
 (3) Töötu on valmis kohe tööle asuma, kui puuduvad tema töölerakendumist takistavad asjaolud või need on sellised, mida on võimalik tööturumeetmetega kõrvaldada. Eeldatakse, et töötu viibib tööotsingu ajal Eestis. Välisriigis töö otsimine peab olema enne töötukassaga kokku lepitud.
 
 (4) Töötu peab lisaks käesoleva paragrahvi lõikes 1 loetletud põhikohustustele täitma ka muid käesolevast seadusest ja teistest õigusaktidest tulenevaid kohustusi.
 
-(5) Sobivaks tööks töötule esimese 20 nädala vältel töötuna arvelevõtmisest arvates loetakse tööd:
+(5) Sobivaks tööks töötule esimese 20 nädala vältel töötuna arvelevõtmisest arvates loetakse töö, mis sisaldub tegevuskavas ja mis arvestab eelkõige töötu:
 
-- 1) mis tervislikel põhjustel ei ole töötule vastunäidustatud;
+- 1) terviseseisundit;
 
-- 2) mille puhul sõiduks elukohast töökohta ja tagasi ühissõidukiga ei kulu töötul rohkem kui kaks tundi päevas ega rohkem kui 15 protsenti kuupalgast;
+- 2) elukohta;
 
-- 3) mis vastab töötu haridusele, erialale ja varasemale töökogemusele;
+- 3) varasemat töötasu;
 
-- 4) mille eest pakutav töötasu on vähemalt 60 protsenti isiku ühe kuu keskmisest sotsiaalmaksuga maksustatavast tulust, kuid mitte vähem kui kahekordne töölepingu seaduse § 29 lõike 5 alusel kehtestatud töötasu alammäär, kusjuures isiku sotsiaalmaksuga maksustatava ühe kuu keskmise tulu arvutamisel võetakse arvesse töötuna arvelevõtmisele eelnenud viimase kuue kuu kolm esimest kuud.
+- 4) haridustaset;
 
-(6) Sobivaks tööks töötule alates 21. nädalast töötuna arvelevõtmisest arvates loetakse tööd:
+- 5) töökogemust;
 
-- 1) mis tervislikel põhjustel ei ole töötule vastunäidustatud;
+- 6) olemasolevat või omandatavat eriala;
+
+- 7) hoolduskoormust.
+
+(6) Sobivaks tööks töötule alates 21. nädalast töötuna arvelevõtmisest arvates loetakse töö:
+
+- 1) mis terviseseisundit arvestades ei ole töötule vastunäidustatud;
 
 - 2) mis võib olla tähtajaline;
 
-- 3) mille puhul sõiduks elukohast töökohta ja tagasi ühissõidukiga ei kulu töötul rohkem kui kaks tundi päevas ega rohkem kui 15 protsenti kuupalgast;
+- 3) mille korral elukohast töökohta ja tagasi jõudmiseks ei kulu rohkem kui kaks tundi päevas või mida on võimalik teha töötu elukohas püsivalt kaugtööna;
 
-- 4) mille eest pakutav töötasu on täistööajaga töötamise korral suurem kui töötu samal perioodil saadav töötuskindlustushüvitis, kuid ei ole väiksem kui töölepingu seaduse § 29 lõike 5 alusel kehtestatud töötasu alammäär;
+- 4) mille eest makstakse töötasu vähemalt töölepingu seaduse § 29 lõike 5 alusel kehtestatud töötasu alammääras või mis töötuskindlustushüvitise saamise korral on suurem töötu samal perioodil saadavast töötuskindlustushüvitisest, kui see ületab töötasu alammäära;
 
-- 5) mis ei pea vastama töötu haridusele, erialale ega varasemale töökogemusele.
+- 5) mis arvestab töötu haridust, eriala ja töökogemust või tööturukoolitusel omandatavat eriala;
 
-(7) Kui isik võetakse kuue kuu jooksul töötuna arveloleku lõpetamisest arvates uuesti töötuna arvele ja ta ei ole selle aja jooksul olnud hõivatud käesoleva paragrahvi lõikes 8 nimetatud tegevusega, võetakse talle sobiva töö määratlemisel arvesse ka viimase 12 kuu töötuna arveloleku perioodid. Kui isik on viimase 12 kuu jooksul olnud töötuna arvel kokku 20 nädalat või vähem, loetakse talle sobivaks töö, mis vastab käesoleva paragrahvi lõikele 5, ja alates 21. töötuna arveloleku nädalast loetakse töötule sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6. Töötuna arveloleku 21. nädalast, mis on saadud viimase 12 kuu töötuna arveloleku perioodide liitmisel, loetakse töötule sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6.
+- 6) mis arvestab mõistlikul määral töötu hoolduskoormust.
+
+(6¹) Hoolduskoormus käesoleva paragrahvi lõike 5 punkti 7 ja lõike 6 punkti 6 tähenduses on töötu vajadus abistada hooldusvajadusega lähedast või pereliiget.
+
+(7) Kui isik võetakse kuue kuu jooksul töötuna arveloleku lõpetamisest arvates uuesti töötuna arvele ja ta ei ole selle aja jooksul olnud hõivatud käesoleva paragrahvi lõikes 8 nimetatud tegevusega, võetakse talle sobiva töö kindlaksmääramisel arvesse ka viimase 12 kuu töötuna arveloleku perioodid. Kui isik on viimase 12 kuu jooksul olnud töötuna arvel kokku 20 nädalat või vähem, loetakse talle sobivaks töö, mis vastab käesoleva paragrahvi lõikele 5. Kui isik on viimase 12 kuu jooksul olnud töötuna arvel kokku üle 20 nädala, loetakse talle sobivaks töö, mis vastab käesoleva paragrahvi lõikele 6.
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud tegevuseks loetakse:
 

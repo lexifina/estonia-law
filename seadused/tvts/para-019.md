@@ -32,4 +32,4 @@
 
 (5) Töötukassa toimetab käesoleva paragrahvi lõikes 4 nimetatud otsuse isikule kätte elektrooniliselt, posti teel lihtkirjaga või töötukassa kohalikus osakonnas.
 
-(6) Töötukassa on kohustatud välja selgitama menetletavas asjas olulise tähendusega asjaolud ja vajaduse korral koguma selleks tõendeid oma algatusel haldusmenetluse seaduse § 6 tähenduses. Töötukassa ei tohi töövõimetoetuse maksmist peatada või lõpetada enne käesoleva seaduse § 18 lõigetes 1 ja 2 või § 19 lõikes 1 nimetatud asjaolude väljaselgitamist.
+(6) Töötukassa on kohustatud välja selgitama menetletavas asjas olulise tähendusega asjaolud ja vajaduse korral koguma selleks tõendeid oma algatusel haldusmenetluse seaduse § 6 tähenduses. Töötukassa ei tohi töövõimetoetuse maksmist lõpetada enne käesoleva seaduse § 19 lõikes 1 nimetatud asjaolude väljaselgitamist.

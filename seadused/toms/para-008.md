@@ -38,4 +38,4 @@
 
 - 14) saab päästeteenistuse seaduse § 19 alusel vanaduspensioni ootel oleva päästeteenistuja toetust.
 
-(5) Isikut ei võeta töötuna arvele enne 90 päeva möödumist viimasest töötuna arveloleku lõpetamisest, kui asjakohase avalduse esitamisele eelneva 12 kuu jooksul lõpetati isiku kaks viimast järjestikust töötuna arvelolekut käesoleva seaduse § 12 lõike 1 punktis 1, 2, 4 või 5 sätestatud alusel.
+(5) Isikut ei võeta töötuna arvele enne 90 päeva möödumist viimasest töötuna arveloleku lõpetamisest, kui asjakohase avalduse esitamisele eelneva 12 kuu jooksul lõpetati isiku kaks viimast järjestikust töötuna arvelolekut käesoleva seaduse § 12 lõike 1 punktis 2 sätestatud alusel.

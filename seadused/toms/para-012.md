@@ -2,15 +2,15 @@
 
 (1) Töötukassa teeb otsuse isiku töötuna arveloleku lõpetamise kohta:
 
-- 1) kui töötu vähemalt üks kord 30 päeva jooksul ei osale nõustamisel, välja arvatud juhul, kui ta ei saanud osaleda mõjuva põhjuse tõttu;
+- 1) [Kehtetu]
 
-- 2) kui töötu mõjuva põhjuseta kolmandat korda ei osale nõustamisel temaga kokkulepitud ajal või viisil;
+- 2) kui töötu mõjuva põhjuseta kokku kolm korda kas ei osale nõustamisel töötukassa määratud ajal või viisil, ei täida muud tegevuskavas kokkulepitud tegevust või keeldub sobivast tööst;
 
 - 3) käesoleva seaduse § 8 lõike 4 punktides 2–14 loetletud juhtudel, välja arvatud käesoleva seaduse §-s 11 nimetatud ajutise töötamise korral;
 
-- 4) kui töötu keeldub tegevuskava täitmisest mõjuva põhjuseta kolmandat korda;
+- 4) [Kehtetu]
 
-- 5) kui töötu keeldub sobivast tööst mõjuva põhjuseta kolmandat korda;
+- 5) [Kehtetu]
 
 - 6) kui ettevõtluse toetamise tööturumeetme raames on toetus ettevõtlusega alustamiseks töötu pangakontole üle kantud;
 
