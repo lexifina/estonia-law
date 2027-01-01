@@ -50,4 +50,12 @@
 
 - 5) isik, kes soovib kasutada § 39 lõikes 3 sätestatud õigust.
 
+(6²) Paragrahvi 2 lõikes 1 nimetatud maksumaksja, välja arvatud mitteresident, esitab deklaratsiooni elektrooniliselt, kui ta deklareerib maksustamisperioodi kohta:
+
+- 1) paragrahvi 15, 16 või 18 alusel tulusid rohkem kui viiel korral asjaomase paragrahvi kohta kokku;
+
+- 2) paragrahvi 17² alusel sisse- ja väljamakseid kokku rohkem kui viiel korral.
+
+(6³) Maksumaksja motiveeritud taotluse alusel võib maksuhaldur lubada käesoleva paragrahvi lõikes 6² nimetatud deklaratsiooni esitada paberil.
+
 (7) Tuludeklaratsioonide ja nende lisade andmekoosseisu ning täitmise korra kehtestab valdkonna eest vastutav minister määrusega.
