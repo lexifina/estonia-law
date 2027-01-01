@@ -2,7 +2,7 @@
 
 (1) Riiklikku järelevalvet käesoleva seaduse ja selle alusel kehtestatud õigusaktide nõuete täitmise üle teostavad Sotsiaalkindlustusamet, Tarbijakaitse ja Tehnilise Järelevalve Amet ja kohaliku omavalitsuse üksus (edaspidi korrakaitseorgan).
 
-(2) Sotsiaalkindlustusamet teostab riiklikku järelevalvet käesoleva seaduse §-des 19–21, § 22 lõigetes 2–4, § 24 lõikes 3, §-des 27 ja 28, § 29 lõigetes 2–5, §-s 31, § 32 lõigetes 1–4 ja lõike 5 punktides 1 ja 2 ning §-des 33, 34, 36 ja 37 sätestatud nõuete täitmise üle.
+(2) Sotsiaalkindlustusamet teostab riiklikku järelevalvet käesoleva seaduse § 20 lõigetes 1–3, §-s 21, § 22 lõigetes 2–4, § 24 lõikes 3, §-des 27, 28 ja 31, § 33 lõikes 4 ning §-des 36–37 sätestatud nõuete täitmise üle..
 
 (3) [Kehtetu]
 

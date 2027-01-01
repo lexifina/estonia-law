@@ -90,6 +90,6 @@
 
 - 2) seos ja suhted lapsega.
 
-(7) Sotsiaalkindlustusametil on õigus töödelda käesoleva paragrahvi lõigetes 3–6 nimetatud isikuandmeid käesoleva seaduse § 15 lõike 2 punktides 2–4 ja lõike 3 punktides 6–7 nimetatud ülesannete täitmiseks.
+(7) Sotsiaalkindlustusametil on õigus töödelda käesoleva paragrahvi lõigetes 3–6 nimetatud isikuandmeid käesoleva seaduse § 15 lõike 2 punktides 2 ja 3 ning lõike 3 punktides 6–7 nimetatud ülesannete täitmiseks.
 
 (8) Kohaliku omavalitsuse üksus ning käesoleva seaduse §-des 29¹ ja 33 sätestatud juhtudel Sotsiaalkindlustusamet võivad lapse abivajaduse hindamiseks ja sobiva abi osutamiseks kaasata selle lapsega töötavaid isikuid ning teisi asjaomaseid spetsialiste ja asutusi. Käesoleva lõike esimeses lauses nimetatud eesmärkide täitmiseks on ka menetlusse kaasatud osapooltel õigus töödelda käesoleva paragrahvi lõigetes 3–6 nimetatud andmeid.

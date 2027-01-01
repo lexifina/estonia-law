@@ -6,7 +6,7 @@
 
 - 2) lapse õigusi ja heaolu tagavate programmide ja projektide väljatöötamine ning nende rakendamine oma haldusterritooriumil last ohustavate riskide ennetamiseks ja vähendamiseks;
 
-- 3) abivajavast lapsest teada saamisel viivitamata lapse abivajaduse hindamine ja lapse abistamiseks meetmete pakkumine;
+- 3) abivajavast lapsest teada saamisel lapse abivajaduse hindamine ja lapse abistamiseks meetmete pakkumine;
 
 - 4) perekonnast eraldatud lapsele ja tema perekonnale meetmete pakkumine;
 

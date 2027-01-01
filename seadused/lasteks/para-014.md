@@ -10,9 +10,9 @@
 
 - 4) rahvusvahelises lastekaitsepoliitika kujundamises ja koostöös osalemine;
 
-- 5) lastekaitsealaste uuringute ja analüüside tegemise korraldamine ning lastekaitsemeetmete planeerimine ja arendamine;
+- 5) lastekaitsealaste uuringute ja analüüside tegemise korraldamine ning lastekaitsemeetmete planeerimine ja arendamine.
 
-- 6) lapse õiguste kaitseks ja heaolu tagamiseks juhiste, rakendussuuniste ja muude teabematerjalide väljatöötamine ning nendest avalikkuse teavitamine.
+- 6) [Kehtetu]
 
 - 7) [Kehtetu]
 

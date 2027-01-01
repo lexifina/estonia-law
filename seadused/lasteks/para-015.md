@@ -8,9 +8,9 @@
 
 - 2) rahvusvaheliste lastekaitse üksikjuhtumite vahendamine kohaliku omavalitsuse üksusele ja sellealane kohaliku omavalitsuse üksuse nõustamine;
 
-- 3) kohaliku omavalitsuse üksuse abistamine lastekaitse juhtumite lahendamisel;
+- 3) kohaliku omavalitsuse üksuse nõustamine seoses lastekaitsejuhtumitega ja lapsele või perele sobivate meetmete leidmisel.
 
-- 4) kohaliku omavalitsuse üksuse toetamine lapsele või perele sobivate meetmete leidmisel olemasolevate riiklike meetmete hulgast.
+- 4) [Kehtetu]
 
 (3) Sotsiaalkindlustusamet rakendab järgmisi lapsi ja peresid toetavaid riiklikke meetmeid:
 
@@ -22,7 +22,7 @@
 
 - 3) riigi ja kohaliku omavalitsuse üksuse ametiasutuste ja nende ametiisikute ning juriidiliste ja füüsiliste isikute ööpäevaringne nõustamine abivajava või hädaohus oleva lapse abistamiseks;
 
-- 4) lastekaitsealase teavitustegevuse korraldamine;
+- 4) lapse õiguste kaitseks ja heaolu tagamiseks juhiste, rakendussuuniste ja muude teabematerjalide väljatöötamine ning lastekaitsealase teavitustegevuse korraldamine;
 
 - 4¹) lastekaitsetöötajate täienduskoolituse korraldamine;
 
@@ -41,3 +41,5 @@
 (4) Käesoleva paragrahvi lõike 3 punktis 4 loetletud ülesannete täitmise võib halduslepinguga anda üle eraõiguslikule isikule.
 
 (5) Sotsiaalkindlustusamet täidab keskasutusena nõukogu määruse (EL) 2019/1111, mis käsitleb kohtualluvust, abieluasjade ja vanemliku vastutusega seotud kohtuasjades tehtud lahendite tunnustamist ja täitmist ning rahvusvahelisi lapserööve (uuesti sõnastatud) (ELT L 178, 02.07.2019, lk 1–115), artikli 79 punktides a, b, f ja g ning artiklites 80 ja 82 ette nähtud ülesandeid.
+
+(6) Käesoleva paragrahvi lõike 2 punktis 3 ja lõikes 5 nimetatud ülesannete täitja peab vastama käesolevas seaduses lastekaitsetöötajale esitatavatele nõuetele.

@@ -6,7 +6,7 @@
 
 - 1) selgitada välja kõik asjassepuutuvad lapse olukorra ja isikuga seonduvad asjaolud ning muu informatsioon, mis on vajalik, et hinnata otsuse mõju lapse õigustele ja heaolule;
 
-- 2) selgitada lapsele kavandatava otsuse sisu ja põhjuseid, kuulata laps ära tema vanust ja arengutaset arvestades sobival viisil ning võtta lähtuvalt lapse vanusest ja arengutasemest tema arvamus arvesse ühe asjaoluna huvide väljaselgitamisel;
+- 2) lapse vanust ja arengutaset arvestades sobival viisil selgitada lapsele tema õigusi, kavandatava otsuse sisu ja põhjuseid, kuulata laps ära ning võtta lähtuvalt tema vanusest ja arengutasemest tema arvamus arvesse ühe asjaoluna huvide väljaselgitamisel;
 
 - 3) kõiki asjassepuutuvaid asjaolusid kogumis hinnates kujundada põhjendatud seisukoht lapse huvide kohta seoses kavandatava otsusega.
 
