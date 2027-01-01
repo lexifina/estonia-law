@@ -20,6 +20,6 @@
 
 (4) Krediidiasutusel on õigus avaldada e-identimise ja e-tehingute usaldusteenuste seaduse tähenduses e-allkirjastamist võimaldavale usaldusteenuse osutajale käesoleva paragrahvi lõikes 1 nimetatud eesmärgil usaldusteenuse kasutaja isikukood, seadme- ja sessiooniandmed ning kasutaja elektroonilise side võrgu identifikaatori andmed.
 
-(5) Krediidiasutusel on õigus avaldada krediidiandjale ja -vahendajale krediidi andmisega seotud pettuste avastamiseks ja väljaselgitamiseks andmeid ja teavet krediidiandjate ja -vahendajate seaduse §-s 50² sätestatud tingimustel.
+(5) Krediidiasutusel on õigus avaldada krediidiandjale ja -vahendajale krediidi andmisega seotud pettuste avastamiseks ja väljaselgitamiseks andmeid ja teavet krediidiandjate ja -vahendajate seaduse §-s 50³ sätestatud tingimustel.
 
 (6) Käesolevas paragrahvis sätestatud juhtudel ei ole lubatud avaldada eriliiki isikuandmeid.

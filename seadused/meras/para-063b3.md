@@ -6,4 +6,4 @@
 
 (3) Makseasutusel ja e-raha asutusel on õigus avaldada e-identimise ja e-tehingute usaldusteenuste seaduse tähenduses e-allkirjastamist võimaldavale usaldusteenuse osutajale krediidiasutuste seaduse § 89⁴ lõikes 1 nimetatud eesmärgil usaldusteenuse kasutaja isikukood, seadme- ja sessiooniandmed, samuti kasutaja elektroonilise side võrgu identifikaatori andmed.
 
-(4) Makseasutusel ja e-raha asutusel on krediidi andmisega seotud pettuste avastamiseks ja väljaselgitamiseks õigus avaldada andmeid ja teavet krediidiandjate ja -vahendajate seaduse §-s 50² sätestatud tingimustel.
+(4) Makseasutusel ja e-raha asutusel on krediidi andmisega seotud pettuste avastamiseks ja väljaselgitamiseks õigus avaldada andmeid ja teavet krediidiandjate ja -vahendajate seaduse §-s 50³ sätestatud tingimustel.
