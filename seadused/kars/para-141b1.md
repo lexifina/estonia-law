@@ -1,12 +1,24 @@
-# § 141¹. Tahtevastane sugulise iseloomuga tegu
+# § 141¹. Nõusolekuta sugulise iseloomuga tegu
 
-(1) Inimese tahte vastaselt temaga sugulise iseloomuga teo toimepanemise eest vägivallaga või ära kasutades tema seisundit, milles ta ei olnud võimeline vastupanu osutama või toimunust aru saama, ja kui puudub käesoleva seadustiku §-s 141 sätestatud süüteokoosseis, –
+(1) Inimese vaba ja väljendatud nõusolekuta temaga sugulise iseloomuga teo toimepanemise eest, kui puudub käesoleva seadustiku §-s 141 sätestatud süüteokoosseis, –
 
-karistatakse ühe- kuni viieaastase vangistusega.
+karistatakse kuni kolmeaastase vangistusega.
 
-(2) Sama teo eest:
+(1¹) Sama teo eest, kui see on toime pandud, ära kasutades kannatanu sõltuvust süüdlasest või kuritarvitades saavutatud mõjuvõimu või usaldust, –
 
-- 1) kui see on toime pandud noorema kui kaheksateistaastase isiku suhtes;
+karistatakse ühe- kuni kolmeaastase vangistusega.
+
+(1²) Sama teo eest, kui see on toime pandud:
+
+- 1) vägivallaga;
+
+- 2) ära kasutades kannatanu seisundit, milles ta ei olnud võimeline vastupanu osutama või toimunust aru saama, –
+
+- karistatakse ühe- kuni viieaastase vangistusega.
+
+(2) Käesoleva paragrahvi lõikes 1, 1¹ või 1² sätestatud teo eest:
+
+- 1) kui selle on toime pannud täisealine isik noorema kui kaheksateistaastase isiku suhtes;
 
 - 2) kui see on toime pandud grupi poolt;
 
@@ -16,9 +28,9 @@ karistatakse ühe- kuni viieaastase vangistusega.
 
 - 5) kui sellega on kannatanu viidud enesetapuni või selle katseni;
 
-- 6) kui see on toime pandud isiku poolt, kes on varem toime pannud käesolevas jaos sätestatud kuriteo või
+- 6) kui see on toime pandud isiku poolt, kes on varem toime pannud käesolevas jaos sätestatud kuriteo, või
 
-- 7) kui see on toime pandud ära kasutades teo toimepanija poolt narkootilise või psühhotroopse aine abil kannatanule tekitatud seisundit, milles ta ei olnud võimeline vastupanu osutama või toimunust aru saama, –
+- 7) kui see on toime pandud, ära kasutades teo toimepanija poolt narkootilise või psühhotroopse aine abil kannatanule tekitatud seisundit, milles ta ei olnud võimeline vastupanu osutama või toimunust aru saama, –
 
 - karistatakse kolme- kuni viieteistaastase vangistusega.
 
@@ -32,7 +44,7 @@ karistatakse ühe- kuni viieaastase vangistusega.
 
 - karistatakse kolme- kuni viieteistaastase või eluaegse vangistusega.
 
-(4) Käesoleva paragrahvi lõikes 1, 2 või 3 sätestatud teo eest, kui selle on toime pannud juriidiline isik, –
+(4) Käesoleva paragrahvi lõikes 1, 1¹, 1², 2 või 3 sätestatud teo eest, kui selle on toime pannud juriidiline isik, –
 
 karistatakse rahalise karistusega.
 
