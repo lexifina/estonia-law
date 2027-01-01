@@ -28,4 +28,4 @@
 
 (7) Hankija avaldab hankekorra või muu organisatsioonisisese töökorraldust käsitleva dokumendi või selle osa oma veebilehel viivitamata pärast hankekorra kehtestamist või muutmist või käesoleva paragrahvi lõikes 5 nimetatud meetmete kindlaksmääramist või muutmist ja avaldab registris viite oma veebilehele.
 
-(8) Hankija avaldab iga-aastase hankeplaani oma veebilehel viivitamata pärast selle kinnitamist.
+(8) Hankija avaldab iga-aastase hankeplaani registris viivitamata pärast selle kinnitamist.
