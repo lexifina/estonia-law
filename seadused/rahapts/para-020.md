@@ -26,6 +26,18 @@
 
 (2⁵) Käesoleva paragrahvi lõikes 2⁴ nimetatud kohustust ei ole kliendi majandusaasta aruande auditit või ülevaatust teostaval audiitoril, kui klient kõrvaldab erinevuse auditi arvamuse või ülevaatuse kokkuvõtte allkirjastamise ajaks.
 
+(2⁶) Kohustatud isik säilitab tegeliku kasusaaja kohta käesoleva seaduse alusel kogutud andmed, sealhulgas:
+
+- 1) nimi;
+
+- 2) isikukood ja selle väljastanud riik, isikukoodi puudumise korral sünniaeg ja -koht;
+
+- 3) kodakondsus või kodakondsused;
+
+- 4) elukohariik;
+
+- 5) andmed kontrolli tegemise viisi kohta.
+
 (3) Ärisuhte väliselt juhuti tehtava tehingu puhul kogub kohustatud isik käesoleva paragrahvi lõike 1 punkti 4 rakendamise asemel teavet tehingus kasutatud vara päritolu kohta.
 
 (4) Kohustatud isik kogub teavet kliendi rikkuse päritolu kohta, kui see on asjakohane.

@@ -4,6 +4,6 @@
 
 2. peatükk Maatulundusmaa sihtotstarbega kinnisasja omandamise kitsendused
 
-3. peatükk Kinnisasja omandamise riigikaitselised kitsendused
+3. peatükk Riigi julgeoleku kaalutlustest lähtuvad kinnisasja omandamise kitsendused
 
 4. peatükk Rakendussätted

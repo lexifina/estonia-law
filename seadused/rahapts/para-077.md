@@ -2,7 +2,7 @@
 
 (1) Lähtudes käesoleva seaduse § 9 lõigetes 2–4² ja §-s 76 sätestatust, esitab täisühing, usaldusühing, osaühing, aktsiaselts või tulundusühistu äriregistri infosüsteemi kaudu tegelike kasusaajate andmekogusse oma tegeliku kasusaaja kohta järgmised andmed:
 
-- 1) isiku nimi, isikukood ja isikukoodi riik, isikukoodi puudumise korral sünniaeg ja -koht ning elukohariik;
+- 1) isiku nimi, isikukood ja isikukoodi riik, isikukoodi puudumise korral sünniaeg ja -koht, kodakondsus või kodakondsused ning elukohariik;
 
 - 2) andmed isiku kontrolli tegemise viisi kohta.
 

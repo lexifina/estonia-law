@@ -4,7 +4,7 @@
 
 - 1) nimi;
 
-- 2) isikukood, selle puudumise korral sünniaeg ning elu- või asukoht;
+- 2) isikukood, selle puudumise korral sünniaeg ja -koht, kodakondsus või kodakondsused ning elu- või asukoht;
 
 - 3) teave esindusõiguse ja selle ulatuse tuvastamise ja kontrollimise kohta, ning kui esindusõigus ei tulene seadusest, siis esindusõiguse aluseks oleva dokumendi nimetus, väljaandmise kuupäev ja väljaandja nimi või nimetus;
 
