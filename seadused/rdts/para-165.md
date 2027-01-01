@@ -1,6 +1,6 @@
-# § 165. Raudteeliiklusregistris registreerimata raudteel raudteeveo korraldamine
+# § 165. Ehitisregistris registreerimata raudteel raudteeveo korraldamine
 
-(1) Raudteeliiklusregistris registreerimata raudteel raudteeveo korraldamise eest –
+(1) Ehitisregistris registreerimata raudteel raudteeveo korraldamise eest –
 
 karistatakse rahatrahviga kuni 300 trahviühikut.
 

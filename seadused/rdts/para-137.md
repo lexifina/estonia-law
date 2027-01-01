@@ -1,6 +1,6 @@
 # § 137. Raudteeliiklusregister
 
-(1) Raudteeliiklusregistri eesmärk on pidada arvestust raudteerajatiste, vedurijuhilubade, sertifikaatide, tegutsemise ohutustunnistuste ja ohutuslubade üle, et tagada raudteeohutus ning käesolevast seadusest ja Euroopa Liidu õigusaktidest tulenevate nõuete ning riikliku järelevalve ülesannete täitmine.
+(1) Raudteeliiklusregistri eesmärk on pidada arvestust vedurijuhilubade, sertifikaatide, tegutsemise ohutustunnistuste ja ohutuslubade üle, et tagada raudteeohutus ning käesolevast seadusest ja Euroopa Liidu õigusaktidest tulenevate nõuete ning riikliku järelevalve ülesannete täitmine.
 
 (2) Raudteeliiklusregistri andmetel on informatiivne ja statistiline tähendus ning andmete kandmine raudteeliiklusregistrisse ei too kaasa õiguslikke tagajärgi, kui seaduses ei ole sätestatud teisiti.
 
@@ -8,7 +8,7 @@
 
 (4) [Kehtetu]
 
-(5) Enne raudteerajatise registreerimise taotluse või registrikande muutmise taotluse esitamist peab raudteerajatise omanik või valdaja tasuma selle raudteeliiklusregistrisse kandmise eest riigilõivu riigilõivuseaduses sätestatud määras ja esitama andmed tasumise kohta registreerimise taotluses.
+(5) [Kehtetu]
 
 (6) Raudteeliiklusregistri pidamise põhimääruse kehtestab valdkonna eest vastutav minister määrusega, milles sätestatakse:
 

@@ -32,7 +32,7 @@
 
 11. peatükk Liikmesriikides piiriüleseid koostalitlusteenuseid osutava liikuva töötaja töö- ja puhkeaja tingimused
 
-12. peatükk Raudteeliiklusregister
+12. peatükk Raudteeliiklusregister ja raudteerajatised ehitisregistris
 
 13. peatükk Riiklik järelevalve
 

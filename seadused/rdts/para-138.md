@@ -10,25 +10,7 @@
 
 - 4) Tarbijakaitse ja Tehnilise Järelevalve Ameti tehtud ettekirjutuste andmetest.
 
-(2) Raudteerajatiste andmebaasis registreeritakse raudteed, raudteesillad ja -viaduktid, pöörmed, raudteetruubid ja käigutunnelid, raudteeülesõidukohad, raudteeülekäigukohad, ooteplatvormid, laadimisplatvormid, dispetšeritsentralisatsioonid, jaamavaheblokeeringud ja kontaktvõrgud ning nende kohta kantakse andmebaasi järgmised andmed:
-
-- 1) raudteerajatise registrikood;
-
-- 2) raudteerajatise nimetus;
-
-- 3) raudteerajatise tähised, tehnilised andmed ja otstarve;
-
-- 4) raudteerajatise asukoha andmed;
-
-- 5) raudteerajatise omaniku ja muu valdaja andmed;
-
-- 6) raudteerajatise projekteerija ja projekteerimise andmed;
-
-- 7) raudteerajatise ehitaja ja ehitamise andmed;
-
-- 8) raudteerajatise kasutamise tingimused ja piirangud;
-
-- 9) Tarbijakaitse ja Tehnilise Järelevalve Ameti tehtud ettekirjutuste andmed.
+(2) [Kehtetu]
 
 (3) [Kehtetu]
 

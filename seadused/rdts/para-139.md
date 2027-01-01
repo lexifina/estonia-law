@@ -2,13 +2,13 @@
 
 (1) [Kehtetu]
 
-(2) Raudteerajatise registreerimiseks, selle kohta tehtud kande muutmiseks või kehtetuks tunnistamiseks esitab raudteerajatise omanik või valdaja Tarbijakaitse ja Tehnilise Järelevalve Ametile taotluse koos käesoleva seaduse § 138 lõike 2 punktides 2–8 sätestatud andmetega.
+(2) [Kehtetu]
 
-(3) Kui raudteeliiklusregistrisse kantud raudteerajatist ei kasutata, tuleb Tarbijakaitse ja Tehnilise Järelevalve Ametile esitada sellekohane teatis. Kasutusel mitteoleva raudteerajatise uuesti kasutusele võtmise korral tuleb Tarbijakaitse ja Tehnilise Järelevalve Ametile esitada sellekohane teatis koos raudteeinfrastruktuuri nõuetele vastavuse kontrollimise aruandega.
+(3) Kui ehitisregistrisse kantud raudteerajatist ei kasutata, tuleb Tarbijakaitse ja Tehnilise Järelevalve Ametile esitada sellekohane teatis. Kasutusel mitteoleva raudteerajatise uuesti kasutusele võtmise korral tuleb Tarbijakaitse ja Tehnilise Järelevalve Ametile esitada sellekohane teatis koos raudteeinfrastruktuuri nõuetele vastavuse kontrollimise aruandega.
 
 (4) Raudteeliiklusregistrile esitavad andmeid:
 
-- 1) raudteerajatise omanik või valdaja käesoleva seaduse § 138 lõike 2 punktides 2–8 sätestatud andmete puhul;
+- 1) [Kehtetu]
 
 - 2) [Kehtetu]
 
