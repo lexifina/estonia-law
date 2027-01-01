@@ -12,10 +12,10 @@
 
 (2) Kui töötaja kiirgusdoos ületab 6 millisiivertit aastas, peab tööandja lisaks käesoleva paragrahvi lõikes 1 sätestatule:
 
-- 1) kooskõlastama töötajate kaitseks rakendatavad meetmed Keskkonnaametiga;
+- 1) kooskõlastama töötajate kaitseks rakendatavad meetmed Tarbijakaitse ja Tehnilise Järelevalve Ametiga;
 
 - 2) tagama töötaja tervisekontrolli vähemalt üks kord aastas.
 
-(3) Kosmoselaeva meeskonna kaitsmiseks juhul, kui see võib kosmilise kiirguse tõttu saada aastas suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud kiirgustöötaja efektiivdoosi piirmäär, rakendatavad meetmed kooskõlastatakse Keskkonnaametiga.
+(3) Kosmoselaeva meeskonna kaitsmiseks juhul, kui see võib kosmilise kiirguse tõttu saada aastas suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud kiirgustöötaja efektiivdoosi piirmäär, rakendatavad meetmed kooskõlastatakse Tarbijakaitse ja Tehnilise Järelevalve Ametiga.
 
 (4) Kosmoselaev käesoleva seaduse tähenduses on mehitatud sõiduk, mis on kavandatud töötama kõrgemal kui 100 kilomeetrit merepinnast.

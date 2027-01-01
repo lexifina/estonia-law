@@ -1,8 +1,8 @@
 # § 107. Sekkumine avariikiirituse olukorras
 
-(1) Sekkumisel osalejad on Päästeamet päästeseaduses sätestatud alusel ja korras, Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras, Keskkonnaamet, sekkumises osalev radioaktiivsete jäätmete käitleja ning vajaduse korral muud isikud.
+(1) Sekkumisel osalejad on Päästeamet päästeseaduses sätestatud alusel ja korras, Politsei- ja Piirivalveamet politsei ja piirivalve seaduses sätestatud alusel ja korras, Tarbijakaitse ja Tehnilise Järelevalve Amet, sekkumises osalev radioaktiivsete jäätmete käitleja ning vajaduse korral muud isikud.
 
-(2) Keskkonnaameti pädevuses on:
+(2) Tarbijakaitse ja Tehnilise Järelevalve Ameti pädevuses on:
 
 - 1) radioaktiivse aine võimaliku ajas ja ruumis laialikandumise ning võimaliku saadava kiirituse hindamine;
 

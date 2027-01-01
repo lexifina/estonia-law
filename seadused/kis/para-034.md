@@ -24,7 +24,7 @@
 
 (3) Kiirgustegevuse ohuastme määramise korra kehtestab valdkonna eest vastutav minister määrusega, võttes arvesse käesoleva paragrahvi lõikes 2 sätestatut.
 
-(4) Keskkonnaamet määrab kiirgustegevuse ohuastme kiirgustegevusloa ja kiirgustegevuse registreeringu andmise menetluses käesoleva paragrahvi lõike 3 alusel kehtestatud korra kohaselt.
+(4) Tarbijakaitse ja Tehnilise Järelevalve Amet määrab kiirgustegevuse ohuastme kiirgustegevusloa ja kiirgustegevuse registreeringu andmise menetluses käesoleva paragrahvi lõike 3 alusel kehtestatud korra kohaselt.
 
 (5) Suure ohuga kiirgustegevuseks loetakse alati järgmised kiirgustegevused:
 

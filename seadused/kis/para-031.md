@@ -1,6 +1,6 @@
 # § 31. Kiirgusohutust tagavad tasulised teenused
 
-(1) Keskkonnaamet võib osutada oma põhitegevusega seotud kiirgusohutust tagavaid tasulisi teenuseid, kui see ei takista tema põhimäärusest tulenevate ülesannete täitmist.
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet võib osutada oma põhitegevusega seotud kiirgusohutust tagavaid tasulisi teenuseid, kui see ei takista tema põhimäärusest tulenevate ülesannete täitmist.
 
 (2) Tasuliste teenuste tasu alam- ja ülemmäärad teenuste liikide kaupa on järgmised:
 

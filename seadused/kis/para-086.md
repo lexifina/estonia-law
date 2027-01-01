@@ -1,6 +1,6 @@
 # § 86. Veoloa ja läbiveo kooskõlastamisest keeldumine
 
-Keskkonnaamet keeldub lisaks käesoleva seaduse §-s 74 sätestatule veoloa andmisest ega kooskõlasta radioaktiivsete jäätmete läbivedu, kui:
+Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub lisaks käesoleva seaduse §-s 74 sätestatule veoloa andmisest ega kooskõlasta radioaktiivsete jäätmete läbivedu, kui:
 
 - 1) radioaktiivsete jäätmete sihtriik asub lõuna pool 60º lõunalaiust;
 

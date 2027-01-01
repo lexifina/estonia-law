@@ -1,6 +1,6 @@
 # § 109. Sekkumine püsikiirituse olukorras
 
-Keskkonnaamet tagab uuringute või muude asjakohaste meetmete abil avariikiirituse või minevikus toimunud tegevuste tagajärjel tekkinud püsikiirituse olukorra väljaselgitamise ning koostab olukorra ohjamise kava, mis sisaldab vähemalt järgmist:
+Tarbijakaitse ja Tehnilise Järelevalve Amet tagab uuringute või muude asjakohaste meetmete abil avariikiirituse või minevikus toimunud tegevuste tagajärjel tekkinud püsikiirituse olukorra väljaselgitamise ning koostab olukorra ohjamise kava, mis sisaldab vähemalt järgmist:
 
 - 1) püsikiirituse olukorra iseloomustus;
 

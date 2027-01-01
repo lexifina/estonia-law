@@ -1,6 +1,6 @@
 # § 70³. Tunnustamisest keeldumine ja tunnustuse kehtetuks tunnistamine
 
-(1) Keskkonnaamet keeldub lepinguriigi tegevusluba tunnustamast, kui:
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub lepinguriigi tegevusluba tunnustamast, kui:
 
 - 1) tunnustust taotletakse tegevuseks, milleks ei ole taotleja asukohariigis väljastatud lepinguriigi tegevusluba;
 
@@ -10,7 +10,7 @@
 
 - 4) kiirgustegevuseks taotletav asukoht või muud tingimused ei võimalda täita kiirgusohutusnõudeid.
 
-(2) Keskkonnaamet tunnistab tunnustuse kehtetuks, kui:
+(2) Tarbijakaitse ja Tehnilise Järelevalve Amet tunnistab tunnustuse kehtetuks, kui:
 
 - 1) ilmneb, et tunnustuse saanud ettevõtja on teadlikult esitanud tunnustuse taotluses valeandmeid või võltsitud dokumendi;
 

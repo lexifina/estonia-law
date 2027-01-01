@@ -8,4 +8,4 @@
 
 (4) Tarbekaup käesoleva seaduse tähenduses on toode, millesse on tahtlikult sisestatud üks või mitu radionukliidi või milles need on loodud aktiveerimise teel või mis tekitab ioniseerivat kiirgust ning mille saab müüa või elanikele kättesaadavaks teha ilma müügijärgse järelevalve või reguleeriva kontrollita.
 
-(5) Keskkonnaamet teavitab Euroopa Liidu liikmesriikide pädevaid asutusi käesoleva paragrahvi lõikes 4 nimetatud tarbekaupade tootmise ja sisseveo lubamisest või keelamisest.
+(5) Tarbijakaitse ja Tehnilise Järelevalve Amet teavitab Euroopa Liidu liikmesriikide pädevaid asutusi käesoleva paragrahvi lõikes 4 nimetatud tarbekaupade tootmise ja sisseveo lubamisest või keelamisest.

@@ -1,6 +1,6 @@
 # § 100. Elanike ja elanikkonna vaatlusrühma efektiiv- ja ekvivalentdoosi hindamine
 
-(1) Elanike ja elanikkonna vaatlusrühmade efektiiv- ja ekvivalentdooside hindamise tagab Keskkonnaamet.
+(1) Elanike ja elanikkonna vaatlusrühmade efektiiv- ja ekvivalentdooside hindamise tagab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Elanikkonna vaatlusrühm on isikute rühm, kelle mingist kiirgustegevusest põhjustatud kiiritus on ühtlane ja kes esindab sellest kiirgustegevusest enam kiiritatud elanikkonna osa.
 

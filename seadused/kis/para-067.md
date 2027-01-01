@@ -1,6 +1,6 @@
 # § 67. Radioaktiivsete jäätmete ladustuskoha ohutus pärast selle sulgemist
 
-Pärast radioaktiivsete jäätmete ladustuskoha sulgemist Keskkonnaamet:
+Pärast radioaktiivsete jäätmete ladustuskoha sulgemist Tarbijakaitse ja Tehnilise Järelevalve Amet:
 
 - 1) säilitab dokumendid radioaktiivsete jäätmete ladustuskoha asukoha, selle projekteerimise ja radioaktiivsete jäätmete inventuuri kohta tähtajatult;
 

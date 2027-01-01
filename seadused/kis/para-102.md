@@ -2,7 +2,7 @@
 
 (1) Kiirgustöötajate saadud kutsekiirituse dooside arvestuse pidamiseks peetakse riiklikku kiirgustöötajate doosiregistrit.
 
-(2) Riikliku kiirgustöötajate doosiregistri vastutav töötleja on Keskkonnaamet.
+(2) Riikliku kiirgustöötajate doosiregistri vastutav töötleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (3) Riiklikusse kiirgustöötajate doosiregistrisse kogutakse kiirgustöötaja isikuandmed, andmed tema tööandja ja saadud kutsekiirituse dooside kohta.
 

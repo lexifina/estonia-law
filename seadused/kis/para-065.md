@@ -2,7 +2,7 @@
 
 (1) Kui radioaktiivse aine, seda sisaldava seadme ja radioaktiivsete jäätmete omamine on ebaseaduslik või nendega seoses tekib põhjendatud kahtlus avariikiirituse olukorra tekkimises või kui tegemist on omanikuta kiirgusallika või omanikuta radioaktiivsete jäätmetega, võtab riik need oma valdusse.
 
-(1¹) Käesoleva paragrahvi lõikes 1 nimetatud radioaktiivse aine, seda sisaldava seadme ja radioaktiivsete jäätmete riigi valdusse võtmise otsustab Keskkonnaamet.
+(1¹) Käesoleva paragrahvi lõikes 1 nimetatud radioaktiivse aine, seda sisaldava seadme ja radioaktiivsete jäätmete riigi valdusse võtmise otsustab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (2) Käesoleva paragrahvi lõikes 1 nimetatud kiirgusallikad ja jäätmed, mis võetakse riigi valdusse, antakse üle käesoleva seaduse § 107 lõike 5 alusel nimetatud radioaktiivsete jäätmete käitlejale.
 

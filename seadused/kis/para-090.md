@@ -10,7 +10,7 @@
 
 - 4) on sooritanud kiirguseksperdi eksami;
 
-(2) Kiirguseksperdi tunnistuse väljastab Keskkonnaamet.
+(2) Kiirguseksperdi tunnistuse väljastab Tarbijakaitse ja Tehnilise Järelevalve Amet.
 
 (3) Kiirguseksperdi tunnistuse taotluse läbivaatamise eest tasub taotleja riigilõivu riigilõivuseaduses sätestatud määras.
 

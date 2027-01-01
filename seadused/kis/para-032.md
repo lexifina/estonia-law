@@ -30,9 +30,9 @@
 
 - 14) leevendama avariikiirituse olukorra tagajärgi;
 
-- 15) viivitamata teavitama Keskkonnaametit ja Häirekeskust hädaabinumbril 112 kiirgusallika kadumisest, vargusest või loata kasutamisest ning kiirgustegevuse käigus toimunud juhtumist või avariist, mille tagajärjel on töötaja või elanik saanud käesoleva seaduse § 50 lõike 6 alusel kehtestatud piirmääradest suurema ekvivalent- või efektiivdoosi, ning sündmuse järel esitama Keskkonnaametile analüüsi selle tekkepõhjuste ja parandusmeetmete rakendamise kohta;
+- 15) viivitamata teavitama Tarbijakaitse ja Tehnilise Järelevalve Ametit ja Häirekeskust hädaabinumbril 112 kiirgusallika kadumisest, vargusest või loata kasutamisest ning kiirgustegevuse käigus toimunud juhtumist või avariist, mille tagajärjel on töötaja või elanik saanud käesoleva seaduse § 50 lõike 6 alusel kehtestatud piirmääradest suurema ekvivalent- või efektiivdoosi, ning sündmuse järel esitama Tarbijakaitse ja Tehnilise Järelevalve Ametile analüüsi selle tekkepõhjuste ja parandusmeetmete rakendamise kohta;
 
-- 16) kontrollima kiirgusallika terviklikkust pärast iga sündmust, kui kiirgusallikas võib olla saanud kahjustada, ning teavitama vajaduse korral Keskkonnaametit sellest sündmusest ja rakendatud abinõudest;
+- 16) kontrollima kiirgusallika terviklikkust pärast iga sündmust, kui kiirgusallikas võib olla saanud kahjustada, ning teavitama vajaduse korral Tarbijakaitse ja Tehnilise Järelevalve Ametit sellest sündmusest ja rakendatud abinõudest;
 
 - 17) eelistama kiirgusallika hankel tootjat, kes on nõus lisama müügilepingusse tingimuse kiirgusallika tootjale tagastamise kohta;
 

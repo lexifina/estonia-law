@@ -10,4 +10,4 @@
 
 - 3) vedu toimub samade piiripunktide ja samade läbiveoriikide kaudu.
 
-(3) Radioaktiivsete jäätmete veoks kiirgustegevusloa (edaspidi veoluba) taotlus esitatakse Keskkonnaametile elektrooniliselt digitaalselt allkirjastatuna.
+(3) Radioaktiivsete jäätmete veoks kiirgustegevusloa (edaspidi veoluba) taotlus esitatakse Tarbijakaitse ja Tehnilise Järelevalve Ametile elektrooniliselt digitaalselt allkirjastatuna.

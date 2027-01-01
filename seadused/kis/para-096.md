@@ -1,6 +1,6 @@
 # § 96. Suurenenud looduskiiritus
 
-(1) Keskkonnaamet tagab, et uuringute või muude asjakohaste meetodite abil selgitatakse välja kõik sellised toimingud, mille korral looduslikud kiirgusallikad või looduslikud radioaktiivsed ained võivad põhjustada töötajatele või elanikele suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäär.
+(1) Tarbijakaitse ja Tehnilise Järelevalve Amet tagab, et uuringute või muude asjakohaste meetodite abil selgitatakse välja kõik sellised toimingud, mille korral looduslikud kiirgusallikad või looduslikud radioaktiivsed ained võivad põhjustada töötajatele või elanikele suuremat kiiritust, kui on käesoleva seaduse alusel kehtestatud elaniku efektiivdoosi piirmäär.
 
 (1¹) Looduslik kiirgusallikas on looduslik, maapinnas sisalduv või kosmilise päritoluga ioniseeriva kiirguse allikas.
 

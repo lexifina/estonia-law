@@ -1,6 +1,6 @@
 # § 92. Tunnistuse andmisest keeldumine
 
-Keskkonnaamet keeldub tunnistuse andmisest, kui:
+Tarbijakaitse ja Tehnilise Järelevalve Amet keeldub tunnistuse andmisest, kui:
 
 - 1) isik ei vasta käesoleva seaduse § 90 lõikes 1 sätestatud nõuetele;
 

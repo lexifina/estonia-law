@@ -1,3 +1,3 @@
 # § 122. Menetlus
 
-Käesolevas peatükis sätestatud väärtegude kohtuväline menetleja on Keskkonnaamet.
+Käesolevas peatükis sätestatud väärtegude kohtuväline menetleja on Tarbijakaitse ja Tehnilise Järelevalve Amet.
