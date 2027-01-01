@@ -10,7 +10,7 @@
 
 - 2) tööd tegev isik – füüsiline isik, kes teeb tööd käesoleva lõike punktis 1 toodud tähenduses;
 
-- 3) tööd võimaldav isik – Eesti residendist või mitteresidendist juriidiline isik, Eesti riigiasutus või kohaliku omavalitsusüksuse asutus, füüsiline isik või füüsilisest isikust ettevõtja, kes sõlmib töötamise aluseks oleva kokkuleppe või nimetab käesoleva lõike punktis 2 nimetatud isiku ametikohale;
+- 3) tööd võimaldav isik – Eesti residendist või mitteresidendist juriidiline isik, Eesti riigiasutus või kohaliku omavalitsusüksuse asutus või füüsilisest isikust ettevõtja, kes sõlmib töötamise aluseks oleva kokkuleppe või nimetab käesoleva lõike punktis 2 nimetatud isiku ametikohale, või füüsiline isik, kes sõlmib käesoleva paragrahvi lõike 4 punktis 1 nimetatud lepingu;
 
 - 4) töötamise alustamine – töölepingu alusel tööle asumine ja äriühingu või füüsilisest isikust ettevõtja majandushuvides tasu saamata tööle asumine kuupäeva täpsusega, võlaõigusliku lepingu alusel tööle asumine lepingu jõustumise kuupäeva täpsusega ning avalikus teenistuses ametniku ametikohale asumine kuupäeva täpsusega;
 

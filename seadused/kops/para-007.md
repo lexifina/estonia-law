@@ -1,8 +1,8 @@
 # § 7. Makse objekt
 
-(1) Makset tasutakse käesoleva paragrahvi lõikes 3 sätestatud ajavahemikul sotsiaalmaksuseaduse § 2 lõike 1 punktides 1–6, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasudelt.
+(1) Makset tasutakse käesoleva paragrahvi lõikes 3 sätestatud ajavahemikul sotsiaalmaksuseaduse § 2 lõike 1 punktides 1–6¹, 8 ja 9 ning § 6 lõike 1 punktis 2 nimetatud tasudelt.
 
-(2) Makset ei tasuta sotsiaalmaksuseaduse § 2 lõike 1 punktis 7 ning §-s 3 nimetatud summadelt, samuti sotsiaalmaksuseaduse §-s 6 nimetatud isikutele makstavatelt summadelt ning töötuskindlustuse seaduses sätestatud töötuskindlustushüvitiselt.
+(2) Makset ei tasuta sotsiaalmaksuseaduse §-s 3 nimetatud summadelt ja töötuskindlustuse seaduses sätestatud töötuskindlustushüvitiselt.
 
 (2¹) Ettevõtlustulu lihtsustatud maksustamise seaduse kohaselt ettevõtluskontole laekunud summadelt tasutakse käesoleva paragrahvi lõikes 3 sätestatud ajavahemikul makset vastavalt nimetatud seadusele, kohaldamata käesoleva paragrahvi lõikes 1 ning käesoleva seaduse §-des 8, 9 ja 11 sätestatut. Kui isik on esitanud käesoleva seaduse §-s 27³ nimetatud avalduse makse tasumiseks või tasumisest vabastamiseks, võetakse käesoleva paragrahvi lõikes 3 sätestatud ajavahemiku määramisel aluseks § 27³ lõikes 5 nimetatud makse tasumise kuupäevad.
 

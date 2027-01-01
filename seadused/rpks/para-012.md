@@ -8,7 +8,7 @@
 
 - 2) riigi, kohaliku omavalitsuse üksuse, muu avalik-õigusliku juriidilise isiku või loovisikute ja loomeliitude seaduse alusel tunnustatud loomeliidu poolt sotsiaalmaksuseaduse § 6 lõigetes 1–1² sätestatud juhtudel – arvestatud sotsiaalmaks;
 
-- 3) füüsilisest isikust ettevõtja poolt sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 ja §-s 6¹ sätestatud juhtudel – makstud sotsiaalmaks.
+- 3) füüsilisest isikust ettevõtja poolt sotsiaalmaksuseaduse § 2 lõike 1 punktis 5 ja §-s 6¹ ning sotsiaalmaksu maksja poolt sama seaduse § 2 lõike 1 punktis 6¹ sätestatud juhtudel – makstud sotsiaalmaks.
 
 (2¹) Pensionikindlustatu kindlustusosaku ja solidaarosaku arvutamisel võetakse arvesse summad, mis on laekunud pensionikindlustatu kohta riikliku pensionikindlustuse vahenditesse vastavalt nõukogu määrusele (EMÜ, Euratom, ESTÜ) nr 259/68, millega kehtestatakse Euroopa ühenduste ametnike personalieeskirjad ja Euroopa ühenduste muude teenistujate teenistustingimused ning komisjoni ametnike suhtes ajutiselt kohaldatavad erimeetmed (EÜT L 56, 04.03.1968, lk 1–7). Eelnimetatud summade laekumist ja nende üle arvestuse pidamist reguleeriva korra kehtestab valdkonna eest vastutav minister määrusega.
 

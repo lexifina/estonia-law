@@ -14,7 +14,9 @@
 
 - 5) füüsilisest isikust ettevõtja ettevõtlusest saadud tulult tulumaksuseaduse § 14 tähenduses, millest on tehtud tulumaksuseaduses lubatud ettevõtlusega seotud mahaarvamised, arvestades käesoleva paragrahvi lõigetes 5 ja 11 sätestatut, kuid mitte rohkem kui maksustamisperioodi kuude töötasu alammäära 10-kordselt summalt aastas;
 
-- 6) füüsilisele isikule töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel makstud tasudelt käesoleva seaduse § 9 lõike 1 punktis 2 sätestatud juhul;
+- 6) füüsilisele isikule töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel makstud tasudelt käesoleva seaduse § 9 lõike 1 punktides 2 ja 2¹ sätestatud juhul;
+
+- 6¹) füüsiliselt isikult töövõtu-, käsundus- või muu teenuse osutamiseks sõlmitud võlaõigusliku lepingu alusel saadud tasudelt, välja arvatud juhul, kui sellelt tasult makstakse sotsiaalmaksu käesoleva lõike punkti 6 alusel;
 
 - 7) erisoodustustelt tulumaksuseaduse tähenduses, ümberarvestatuna rahasse, ning erisoodustustelt maksmisele kuuluvalt tulumaksult;
 
@@ -26,7 +28,11 @@
 
 (1²) Käesolevas seaduses äriregistrisse kantud füüsilisest isikust ettevõtja kohta sätestatu laieneb ka notarile ja kohtutäiturile.
 
-(1³) Tööandja makstud tasuna käsitatakse ka Eestisse lähetatud töötajate töötingimuste seaduse § 5² alusel tööandjalt teenuse tellinud isiku makstud tasu.
+(1³) Tööandja makstud tasuna käsitatakse ka Eestisse lähetatud töötajate töötingimuste seaduse § 5² alusel tööandjalt alltöövõtu tellinud isiku makstud tasu.
+
+(1⁴) Tööandja makstud tasuna käsitatakse ka tööandjalt alltöövõtu tellinud isiku poolt töölepingu seaduse § 33¹ alusel makstud tasu.
+
+(1⁵) Käesoleva paragrahvi lõike 1 punktis 6¹ nimetatud tasu maksustamisel kohaldatakse füüsilisest isikust ettevõtjale ettevõtlustulu maksustamisel kehtivaid sätteid.
 
 (2) Sotsiaalmaksu makstakse töötajale või ametnikule kuu eest makstud tasult, kuid mitte vähem kui käesoleva seaduse §-s 2¹ nimetatud kuumääralt.
 
@@ -86,7 +92,7 @@
 
 (7) Kui füüsilisest isikust ettevõtja eest maksab sotsiaalmaksu ka tööandja või käesoleva seaduse § 6 alusel riik, linn, vald või juriidiline isik ja tema ettevõtlusest saadud tulu on käesoleva seaduse §-s 2¹ nimetatud kuumäära 12-kordsest summast väiksem, võib tema ettevõtlusest saadud tulu alusel makstava sotsiaalmaksu summa olla nimetatud summalt arvutatud maksusummast väiksem tingimusel, et tööandja või käesoleva seaduse § 6 alusel riigi, linna, valla või juriidilise isiku poolt tema eest ja ettevõtlusest saadud tulu alusel makstav sotsiaalmaksu summa kokku on vähemalt võrdne sellelt summalt arvutatud maksusummaga.
 
-(8) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise päevade arvuga.
+(8) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar ja kohtutäitur, kelle kohta on Maksu- ja Tolliametil samad andmed, maksavad sotsiaalmaksu proportsionaalselt ettevõtlusega tegelemise päevade arvuga.
 
 (9) Ettevõtluskontole laekunud tulu maksustatakse vastavalt ettevõtlustulu lihtsustatud maksustamise seadusele.
 
