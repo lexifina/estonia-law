@@ -10,7 +10,9 @@
 
 - 4) kohtuotsusest.
 
-(2) Kui valla- või linnavolikogu ei ole eelarvet eelarveaasta alguseks vastu võtnud, võib valla- või linnavalitsus kuni eelarve vastuvõtmiseni teha lõikes 1 nimetamata väljamineku valla- või linnavolikogu määratud liigenduses ühe kaheteistkümnendiku ulatuses:
+(2) Kui valla- või linnavolikogu ei ole eelarvet eelarveaasta alguseks vastu võtnud, võib valla- või linnavalitsus teha käesoleva paragrahvi lõikes 1 nimetamata väljamineku piiratud ulatuses käesoleva seaduse § 21 lõike 1 alusel kehtestatud määruse kohaselt.
+
+(3) Kui eelarveaasta alguseks vastu võtmata eelarve korral ei ole volikogu väljaminekute tegemise põhimõtteid sätestanud käesoleva seaduse § 21 lõike 1 alusel kehtestatud määruses, võib valla- või linnavalitsus kuni eelarve vastuvõtmiseni teha käesoleva paragrahvi lõikes 1 nimetamata väljamineku valla- või linnavolikogu määratud liigenduses ühe kaheteistkümnendiku ulatuses:
 
 - 1) eelmise aasta lõpliku eelarve vastavast väljaminekust, kui kavandatav väljaminek on alanud eelarveaasta eelarve eelnõus vähemalt samas summas, või
 
