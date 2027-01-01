@@ -8,6 +8,6 @@
 
 (4) Toetusfondi jaotamise ja kasutamise tingimused ning korra kehtestab Vabariigi Valitsus määrusega.
 
-(5) Vabariigi Valitsus kehtestab käesoleva paragrahvi lõikes 4 nimetatud määrusega ka toetusfondi jaotamise aluseks olevad arvnäitajad, kui toetusfondis on riigieelarvega määratud üheaastase kestusega toetus, mille jaotamise aluseks olevad arvnäitajad ei ole seadusega sätestatud.
+(5) [Kehtetu]
 
 (6) Toetusfondi jaotuse kohaliku omavalitsuse üksuste vahel kehtestab Vabariigi Valitsus korraldusega.
