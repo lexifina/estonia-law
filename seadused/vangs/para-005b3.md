@@ -44,7 +44,35 @@
 
 (1¹) Käesoleva paragrahvi lõike 1 punkti 5 ei kohaldata distsiplinaararesti kandva kaitseväelase, kainenema toimetatud joobeseisundis isiku, sundtoomisele allutatud või kuni 48 tunniks kinni peetud isiku suhtes.
 
+(1²) Sõjavangide andmestikku kantakse järgmised andmed:
+
+- 1) üldandmed;
+
+- 2) auastme andmed;
+
+- 3) andmed kinnipidamise asjaolude, sealhulgas kinnipidamise aja ja koha kohta;
+
+- 4) kinnipidamise korraldamiseks vajalikud terviseandmed;
+
+- 5) andmed asjade, sõjaliste dokumentide ja raha hoiulevõtmise ja tagastamise ning sõjavangile vanglateenistuse või Kaitseväe poolt antud asjade kohta;
+
+- 6) andmed sõjavangi paiknemise ja liikumise kohta;
+
+- 7) andmed sõjavangile määratud distsiplinaarkaristuse ja selle täideviimise kohta;
+
+- 8) andmed sõjavangi suhete, kontaktide, sealhulgas elektroonilise suhtluse, kirjavahetuse, interneti kasutamise ja telefonikõnede ning nende kontrollimise ja piiramise kohta;
+
+- 9) andmed sõjavangi töötamise kohta;
+
+- 10) digitaalsed dokumendid, mis koostatakse ning edastatakse kriisiolukorra ja riigikaitse seaduses või muus seaduses või nende alusel kehtestatud õigusaktides sätestatud ülesannete täitmise käigus;
+
+- 11) andmed usulise kuuluvuse kohta, kui sõjavang on need avaldanud;
+
+- 12) teave sõjavangi või kinnipidamiskohta ohustavate sündmuste kohta või nende toimumise ohule viitav teave.
+
 (2) Andmekogusse kantakse andmed alusdokumentide, teistest andmekogudest saadud teabe, isikutelt ja asutustelt saadud teabe või vanglateenistuse tegevuse käigus saadud teabe alusel.
+
+(2¹) Sõjavangide andmestikku kantakse andmed kinnipidamise alusdokumentide, teistest andmekogudest saadud teabe, isikutelt ja asutustelt saadud teabe ning vanglateenistuse tegevuse käigus saadud teabe alusel.
 
 (3) Käesoleva paragrahvi lõikes 1 sätestatud andmekogusse kantavate andmete saamiseks on vanglateenistusel õigus esitada päringuid ning saada andmeid teistest riigi, kohaliku omavalitsuse üksuse või muu avalik-õigusliku isiku või avalikke ülesandeid täitva eraõigusliku isiku andmekogudest või ristkasutuse korras teistest andmekogudest.
 

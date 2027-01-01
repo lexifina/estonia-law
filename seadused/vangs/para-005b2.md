@@ -21,3 +21,13 @@
 - 3) väljastamata jätmine on vajalik avaliku korra kaitseks või riigi julgeoleku ohustamise takistamiseks.
 
 (8) Andmesubjektile ei väljastata vangiregistrist andmeid ega teavet kuni käesoleva paragrahvi lõikes 7 märgitud põhjuse äralangemiseni.
+
+(9) Sõjavangide andmestikust väljastatakse andmeid:
+
+- 1) seaduses sätestatud ülesannete täitmiseks ning selleks vajalikus mahus vangiregistri põhimääruses nimetatud isikutele ja asutustele;
+
+- 2) käesoleva seaduse §-s 52 nimetatud tervishoiuteenuse osutajale, kellel on juurdepääs vangiregistrile, et täita käesolevas seaduses ja selle alusel sätestatud ülesandeid;
+
+- 3) teise riiki andmete edastamiseks seaduse, välislepingu või muu Eesti jaoks siduva rahvusvahelise kohustuse täitmiseks üksnes juhul, kui neid kasutatakse seaduses sätestatud ülesannete täitmiseks, ning kooskõlas andmete töötlemise ja andmekogusse kandmise eesmärgiga;
+
+- 4) sõjavangile tema kohta andmekogusse kantud andmetega tutvumiseks sõjavangi kirjaliku taotluse alusel.

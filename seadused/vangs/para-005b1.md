@@ -14,13 +14,15 @@
 
 - 6) võimaldada süstematiseeritud andmetöötlust uuringute ja statistiliste ülevaadete tegemiseks, poliitika kujundamiseks, vanglate ja arestimajade sisemise töökorralduse analüüsimiseks ning otsuste tegemiseks;
 
-- 7) võimaldada kinnipeetavatel kasutada vangiregistri iseteenindusportaali.
+- 7) võimaldada kinnipeetavatel kasutada vangiregistri iseteenindusportaali;
 
-(2) Vangiregistri vastutav töötleja on Justiits- ja Digiministeerium. Vangiregistri volitatud töötlejad sätestatakse vangiregistri põhimääruses.
+- 8) võimaldada pidada arvestust kriisiolukorra ja riigikaitse seaduse §-s 153 nimetatud sõjavangide kinnipidamise üle.
+
+(2) Vangiregistri vastutav töötleja on Justiits- ja Digiministeerium. Sõjavangide kinnipidamise arvestuse andmetöötluse (edaspidi sõjavangide andmestik) kaasvastutavad töötlejad on Justiits- ja Digiministeerium, Kaitseministeerium ning Kaitsevägi.
 
 (3) Vangiregistri põhimääruse kehtestab Vabariigi Valitsus määrusega, milles sätestatakse:
 
-- 1) vangiregistri vastutav töötleja ja volitatud töötleja ning nende ülesanded;
+- 1) vangiregistri vastutav töötleja, kaasvastutavad töötlejad ja volitatud töötleja ning nende ülesanded;
 
 - 2) vangiregistri ülesehitus;
 
