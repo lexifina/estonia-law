@@ -6,6 +6,6 @@
 
 (3) Avaliku konkursi võitnud isikule või isikule, kellele on pandud universaalse postiteenuse osutamise kohustus käesoleva paragrahvi lõikes 2 sätestatu alusel, väljastab Konkurentsiamet universaalse postiteenuse osutamise tegevusloa.
 
-(4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu alusel universaalse postiteenuse osutaja määramisel arvestatakse vajadust tagada universaalse postiteenuse osutamine lühikeses ja pikas perspektiivis kuluefektiivselt, konkurentsi kahjustamata ning taskukohase tasu eest.
+(4) Käesoleva paragrahvi lõigetes 1 ja 2 sätestatu alusel universaalse postiteenuse osutaja määramisel arvestatakse vajadust tagada universaalse postiteenuse osutamine lühikeses ja pikas perspektiivis kuluefektiivselt, konkurentsi kahjustamata ning põhjendatud tasu eest.
 
 (5) Käesoleva paragrahvi lõikes 1 nimetatud avaliku konkursi läbiviimise tingimused kehtestab valdkonna eest vastutav minister määrusega.

@@ -6,4 +6,4 @@
 
 - 2) tegevusloa omaja suhtes on välja kuulutatud pankrot.
 
-(2) Uue tegevusloa saamiseks esitatakse taotlus Konkurentsiametile vähemalt 60 päeva enne tegevusloa kehtivusaja lõppemist.
+(2) [Kehtetu]

@@ -27,3 +27,5 @@
 (13) Tegevusluba ei väljastata ajavahemikul 2009. aasta 1. jaanuarist kuni 2012. aasta 31. detsembrini postiteenuse osutajale, kellele on antud teises Euroopa Liidu liikmesriigis kuni 50 grammi kaaluva kirja riigisisese edastamise ainuõigus, samuti tema kontrollitud äriühingule.
 
 (14) Käesoleva seaduse § 21 lõiget 3 kohaldatakse alates 2016. aasta 1. juulist.
+
+(15) Enne 2027. aasta 1. jaanuari käesoleva seaduse § 10 lõike 1 punktides 2 ja 3 nimetatud postiteenuse osutamiseks antud tegevusluba kehtib kuni selle muutmiseni, kehtetuks tunnistamiseni või selles märgitud kehtivusaja lõpuni. Postiteenuse osutaja ei pea tegevusloa kehtivuse ajal esitama käesoleva seaduse §-s 21 sätestatud tegevuse alustamise teadet.

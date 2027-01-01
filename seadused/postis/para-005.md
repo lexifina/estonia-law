@@ -1,6 +1,6 @@
 # § 5. Universaalne postiteenus ja universaalse postiteenuse osutaja
 
-(1) Universaalne postiteenus on käesoleva paragrahvi lõikes 2 sätestatud postiteenuste järjepidev, kvaliteetne ja taskukohase tasu eest osutamine kogu Eesti Vabariigi territooriumil õigusaktidega sätestatud alustel ja korras.
+(1) Universaalne postiteenus on käesoleva paragrahvi lõikes 2 sätestatud postiteenuste järjepidev, kvaliteetne ja põhjendatud tasu eest osutamine kogu Eesti Vabariigi territooriumil õigusaktidega sätestatud alustel ja korras.
 
 (2) Universaalse postiteenuse moodustavad järgmised postiteenused:
 

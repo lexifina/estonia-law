@@ -10,8 +10,8 @@
 
 - 3) Konkurentsiameti tegevuse analüüsi, tegevuses esile kerkinud probleeme ning ettepanekuid edasise tegevuse kavandamiseks;
 
-- 4) arvamust universaalse postiteenuse osutaja tulu- ja kuluarvestuse vastavuse kohta käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele;
+- 4) arvamust universaalse postiteenuse osutaja tulu- ja kuluarvestuse vastavuse kohta käesolevas seaduses ja selle alusel kehtestatud õigusaktides sätestatud nõuetele.
 
-- 5) ülevaadet universaalse postiteenuse maksete kasutamise kohta ning universaalse postiteenuse makse määra ja universaalse postiteenuse taskukohase tasu prognoosi järgmiseks kalendriaastaks.
+- 5) [Kehtetu]
 
 (3) Konkurentsiamet avaldab käesoleva paragrahvi lõikes 1 nimetatud aruande oma veebilehel, jättes avaldamata asutusesiseseks kasutamiseks tunnistatud teabe.

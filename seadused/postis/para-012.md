@@ -10,4 +10,4 @@
 
 - 4) taotlejal on teenuse osutamiseks vajalik postivõrk või selle kasutusõigus.
 
-(2) Kui taotlejal on käesoleva seaduse § 10 lõike 1 punktis 2 või 3 nimetatud postiteenuse osutamiseks üksnes riigisisene tegevusluba, ei kohaldata tema suhtes nõudeid, mis on seotud asjaomase postiteenuse rahvusvahelise osutamisega.
+(2) [Kehtetu]

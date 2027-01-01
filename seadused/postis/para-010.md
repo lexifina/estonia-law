@@ -2,16 +2,18 @@
 
 (1) Tegevusluba on nõutav järgmiste postiteenuste osutamiseks:
 
-- 1) universaalne postiteenus;
+- 1) universaalne postiteenus.
 
-- 2) kirisaadetise edastamine nii liht-, täht-, väärt- kui ka partiisaadetisena;
+- 2) [Kehtetu]
 
-- 3) postipaki edastamine nii liht-, täht-, väärt- kui ka partiisaadetisena.
+- 3) [Kehtetu]
 
 (2) Universaalse postiteenuse osutamiseks väljastatakse tegevusluba ainult ühele isikule.
 
-(3) Tegevusluba käesoleva paragrahvi lõike 1 punktis 2 või 3 nimetatud postiteenuse osutamiseks lubab asjaomast postiteenust osutada nii riigisiseselt kui ka rahvusvaheliselt, välja arvatud juhul, kui ettevõtja on taotlenud luba üksnes riigisisese postiteenuse osutamiseks.
+(3) [Kehtetu]
 
-(4) Tegevusluba ei ole vaja perioodilise väljaande edastamiseks, otsepostiks ega kullerpostiks.
+(4) [Kehtetu]
 
 (5) Tegevusluba antakse viieks aastaks.
+
+(6) Universaalse postiteenuse osutamise tegevusloa taotluse läbivaatamise ja tegevusloa muutmise taotluse läbivaatamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.

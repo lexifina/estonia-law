@@ -16,9 +16,11 @@
 
 - 3) võrguettevõtja maagaasiseaduse tähenduses, kellel on võrguteenuse hinna kooskõlastamise kohustus;
 
-- 4) vee-ettevõtja ning isik, kelle suhtes kohalduvad ühisveevärgi ja -kanalisatsiooni seaduses vee-ettevõtja kohta sätestatud nõuded ja kohustused, kellel on veeteenuse hinna kooskõlastamise kohustus.
+- 4) vee-ettevõtja ning isik, kelle suhtes kohalduvad ühisveevärgi ja -kanalisatsiooni seaduses vee-ettevõtja kohta sätestatud nõuded ja kohustused, kellel on veeteenuse hinna kooskõlastamise kohustus;
 
 - 5) [Kehtetu]
+
+- 6) universaalse postiteenuse osutaja.
 
 (6) Kui käesoleva paragrahvi lõike 5 punktis 1 nimetatud ettevõtja on hinna kooskõlastanud hinnavalemi alusel, arvutatakse järelevalvetasu aluseks olev müügitulu vastavalt eelmise kalendriaasta 15. juuli seisuga antud hinna kooskõlastamise haldusaktile.
 
@@ -26,7 +28,7 @@
 
 (8) Käesoleva paragrahvi lõikes 7 nimetatud ettevõtjaks loetakse:
 
-- 1) universaalse postiteenuse osutaja;
+- 1) [Kehtetu]
 
 - 2) lennujaama haldaja;
 
