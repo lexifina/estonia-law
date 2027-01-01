@@ -1,22 +1,14 @@
 # § 50⁴. Veeteetasu arvestamine
 
-(1) Transpordiamet arvestab veeteetasu üks kord ööpäevas laeva saabumise eest sadamasse või sadama reidile, kui reidil olles laeva lastitakse, lossitakse, täiendatakse varudega (toit, vesi jms), remonditakse või on laev muul sellisel viisil seotud äritegevusega.
+(1) Transpordiamet arvestab veeteetasu üks kord ööpäevas laeva saabumise eest sadamasse või ankrualale, kui ankrualal olles laeva lastitakse, lossitakse, täiendatakse varudega (toit, vesi jms), remonditakse või on laev muul sellisel viisil seotud äritegevusega.
 
-(1¹) Kui sadamasse või sadama reidile saabumise järel suundub laev samas sadamate piirkonnas asuvasse teise sadamasse või teise sadama reidile, arvestatakse veeteetasu ühe saabumise eest. Sadamate piirkonnad on järgmised:
+(1¹) [Kehtetu]
 
-- 1) Soome lahe idaosa sadamate piirkond, kuhu kuuluvad meridiaanist 25°30'E ida pool asuvad sadamad;
-
-- 2) Soome lahe lääneosa sadamate piirkond, kuhu kuuluvad Soome lahes meridiaanist 24°00'E kuni meridiaanini 25°30'E asuvad sadamad;
-
-- 3) Lääne-Eesti sadamate piirkond, kuhu kuuluvad meridiaanist 24°00'E lääne pool asuvad sadamad, välja arvatud käesoleva lõike punktis 4 nimetatud sadamad;
-
-- 4) Liivi lahe sadamate piirkond, kuhu kuuluvad Liivi lahes meridiaanist 23°55'E ida pool ja Ruhnu saarel asuvad sadamad.
-
-(1²) Kui laev saabub ühe ööpäeva jooksul mitmesse sadamasse või mitme sadama reidile, mis asuvad eri sadamate piirkondades, arvestab Transpordiamet veeteetasu ühe saabumise eest.
+(1²) Kui laev saabub ühe ööpäeva jooksul mitmesse sadamasse või mitmele ankrualale, arvestab Transpordiamet veeteetasu ühe saabumise eest.
 
 (1³) [Kehtetu]
 
-(2) Transpordiamet esitab reederile või laevaagendile tasumisele kuuluva veeteetasu kohta makseteatise. Regulaarreise tegeva laeva puhul esitatakse makseteatis kalendrikuu kohta järgneva kuu 5. kuupäevaks, muude laevade puhul esitatakse makseteatis 30 päeva jooksul laeva sadamasse või sadama reidile saabumise päevast arvates.
+(2) Transpordiamet esitab reederile või laevaagendile tasumisele kuuluva veeteetasu kohta makseteatise. Regulaarreise tegeva laeva puhul esitatakse makseteatis kalendrikuu kohta järgneva kuu 5. kuupäevaks, muude laevade puhul esitatakse makseteatis 30 päeva jooksul laeva sadamasse või ankrualale saabumise päevast arvates.
 
 (2¹) Regulaarreise tegeva laeva puhul, mis külastab Eesti sadamat viis või enam korda kuus, koostatakse veeteetasu makseteatis mitte rohkem kui viie külastuskorra kohta ühes kuus. Enam kui viie maksmisele kuuluva külastuskorra eest koostatakse veeteetasu makseteatised järgnevatel kuudel mitte enam kui viie külastuskorra eest kuus. Kalendriaasta viimase kuu eest koostatakse veeteetasu makseteatis kõigi tasumisele kuuluvate külastuskordade eest.
 

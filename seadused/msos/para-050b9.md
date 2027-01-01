@@ -18,8 +18,12 @@
 
 - 8) Eesti mandri ja saarte vahel regulaarset ühendust pidavad laevad, kaasa arvatud postilaevad;
 
-- 9) reidil punkerdavad ning pilsi- ja tankipesuvett ning õlijääke äraandvad laevad, mis ei külasta Eesti sadamaid;
+- 9) ankrualal pilsi- ja tankipesuvett ning õlijääke äraandvad laevad, mis ei külasta Eesti sadamaid;
 
-- 10) laevad, mis on saabunud üksnes reidile tormivarju.
+- 9¹) ankrualal alternatiiv- ja taastuvkütuseid punkerdavad laevad;
+
+- 10) laevad, mis on saabunud üksnes ankrualale tormivarju;
+
+- 11) Põhja-Atlandi Lepingu Organisatsiooni liikmesriigi ja muu välisriigi, kellega Eesti teeb sõjalist koostööd, sõjalaevad ning ranniku- ja piirivalve ning reostustõrje funktsiooni täitvad Euroopa Liidu liikmesriigi ja Euroopa Majanduspiirkonna liikmesriigi laevad.
 
 (2) [Kehtetu]

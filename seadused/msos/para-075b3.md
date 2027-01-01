@@ -10,7 +10,7 @@
 
 - 1) millel on Euroopa Majanduspiirkonna liikmesriigis või Ühendkuningriigis turvategevuse või laevakaitse valdkonna tegevusluba;
 
-- 2) mis on akrediteeritud ISO standardi 28007 järgi.
+- 2) mis on akrediteeritud ISO standardi 28007-1 järgi.
 
 (5) Reeder teavitab mereturvatöötajate kasutamisest Transpordiametit, kust edastatakse samasisuline teavitus Politsei- ja Piirivalveametile.
 
