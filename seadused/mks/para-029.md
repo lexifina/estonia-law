@@ -48,6 +48,8 @@ Maksuhaldur võib avaldada maksusaladust sisaldavat teavet:
 
 - 18¹) [Kehtetu]
 
+- 18²) töövaidluskomisjonile töötaja ja mitteresidendist tööandjana registreeritud tööandja vahelise töövaidluse lahendamiseks;
+
 - 19) [Kehtetu]
 
 - 20) Majandus- ja Kommunikatsiooniministeeriumile, dumpingunõukogule ja Vabariigi Valitsusele dumpinguvastase uurimismenetluse läbiviimiseks ning dumpinguvastaste meetmete rakendamise otsustamiseks;

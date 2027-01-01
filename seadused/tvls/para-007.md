@@ -20,10 +20,10 @@
 
 (3) Töövaidluskomisjoni juhataja põhipalk moodustab 80–100 protsenti riikliku lepitaja põhipalgast. Põhipalga kinnitab valdkonna eest vastutav minister Tööinspektsiooni peadirektori ettepanekul.
 
-(4) Ametikohale nimetatud töövaidluskomisjoni juhataja ametikohale sobivuse, sealhulgas tööõiguse ja töövaidluse menetluse läbiviimise tundmise hindamiseks korraldatakse üks kord kolme aasta jooksul hindamine.
+(4) [Kehtetu]
 
-(5) Töövaidluskomisjoni juhataja nõuetele vastavuse hindamise korra kehtestab valdkonna eest vastutav minister määrusega.
+(5) [Kehtetu]
 
-(6) Hindamisel ametikohale esitatud nõuetele mittevastavaks tunnistamise korral vabastatakse töövaidluskomisjoni juhataja ametikohalt avaliku teenistuse seaduse § 95 alusel.
+(6) [Kehtetu]
 
 (7) Töövaidluskomisjoni juhatajale ei kohaldata avaliku teenistuse seaduse § 16 lõikeid 2–5, §-e 21 ja 22, § 23 lõike 2 punkte 2–7, §-e 24, 30, 33, 45, 46, 52–54, 57, 61, 63, 67, 91 ja 98.
