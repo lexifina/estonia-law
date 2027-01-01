@@ -52,6 +52,8 @@
 
 (3) Detailplaneeringuga lahendatavate ülesannete otsustamisel lähtutakse kohaliku omavalitsuse üksuse ruumilistest vajadustest ja planeeringu eesmärgist.
 
+(3¹) Detailplaneeringu koostamise korraldaja ei või käesoleva paragrahvi lõikes 1 nimetatud ülesannete lahendamisel nõuda, et detailplaneering või sellega lahendatav ülesanne peab vastama ehitusprojekti täpsusastmele ehitusseadustiku § 13 tähenduses.
+
 (4) Krundi ehitusõigusega määratakse:
 
 - 1) krundi kasutamise sihtotstarve või sihtotstarbed;

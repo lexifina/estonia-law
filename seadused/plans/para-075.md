@@ -66,6 +66,8 @@
 
 - 31) muud käesolevas lõikes nimetatud ülesannetega seonduvad ülesanded.
 
+(1¹) Käesoleva paragrahvi lõike 1 punktis 4 nimetatud olulise ruumilise mõjuga ehitiste nimekirja kehtestab Vabariigi Valitsus määrusega.
+
 (2) Üldplaneeringuga lahendatavate ülesannete otsustamisel lähtutakse kohaliku omavalitsuse üksuse ruumilistest vajadustest ja planeeringu eesmärgist.
 
 (2¹) Kohaliku omavalitsuse üksuste omavahelisel kokkuleppel mitme valla või linna territooriumi kohta koostatud üldplaneeringuga lahendatavate ülesannete otsustamisel lähtutakse muu hulgas maakonna arengustrateegia ruumilistest vajadustest ja planeeringu eesmärgist.
