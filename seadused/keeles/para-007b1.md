@@ -4,7 +4,13 @@
 
 - 1) võimaldada riigiasutusel (edaspidi kasutajaasutus) tõlkida teavet eesti keelest ja eesti keelde ning hallata tõlketöid;
 
-- 2) toetada vajalike andmetega käesoleva lõike punktis 1 nimetatud kasutajaasutuse tõlketööde planeerimist ja korraldamist.
+- 2) toetada vajalike andmetega käesoleva lõike punktis 1 nimetatud kasutajaasutuse tõlketööde planeerimist ja korraldamist;
+
+- 3) võimaldada igaühel tõlkida teavet eesti keelest ja eesti keelde, kasutades avalikke anonüümitud tõlkemälusid;
+
+- 4) avalikustada anonüümitud tõlkemälud ning pakkuda seeläbi tuge terminite ühtluse ja arendamise tagamiseks;
+
+- 5) pakkuda tuge tõlke kvaliteedi tagamiseks.
 
 (2) Tõlkeandmekogus töödeldakse järgmisi andmeid:
 
