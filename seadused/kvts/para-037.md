@@ -2,6 +2,8 @@
 
 (1) Ajateenistusse kutsutakse 18–27-aastane (kaasa arvatud) kutsealune.
 
+(1¹) Ajateenistusse kutsutava isiku eesti keele oskus peab vastama vähemalt B1-tasemele.
+
 (2) Ettepaneku kutsealuste ajateenistusse asumise tähtaegade, ajateenistuse kestuse ja kutsealuste arvulise jagunemise kohta ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks esitab Kaitseväe juhataja valdkonna eest vastutavale ministrile 15. augustiks.
 
 (3) Ajateenistusse asumise tähtajad, ajateenistuse kestuse ja kutsealuste arvulise jagunemise ajateenijate väljaõppega tegelevate struktuuriüksuste vahel ülejärgmiseks aastaks kehtestab hiljemalt 15. oktoobril valdkonna eest vastutav minister määrusega.
@@ -12,7 +14,9 @@
 
 - 1) saanud ajapikendust;
 
-- 2) varem jätnud ajateenistusse ilmumata.
+- 2) varem jätnud ajateenistusse ilmumata;
+
+- 3) läbinud keeleõppe ning sooritanud tasemeeksami.
 
 (6) Käesoleva paragrahvi lõigetes 4, 5 ja 9 sätestatud etteteatamistähtaega ei kohaldata, kui kutsealune on andnud kirjaliku nõusoleku etteteatamistähtaja kohaldamata jätmiseks.
 

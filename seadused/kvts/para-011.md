@@ -6,7 +6,7 @@
 
 - 1) kaitseväekohustuslase, kaitseväekohustust võtta sooviva isiku ja kontaktisiku üldandmed;
 
-- 2) kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku muud andmed: haridusandmed, töökoha ja õppeasutuse andmed, vajaduse korral alaealiste laste arv, arvelduskonto andmed, oskuste, vabatahtliku tegevuse ja usutunnistuse andmed, terviseseisundi hindamise andmed, kutsesobivuse andmed, karistatuse andmed, kaitseväekohustuse täitmise andmed, kaitseväeteenistuse andmed, kaitseväeteenistuse käigu andmed ja kohaldatavate piirangute andmed;
+- 2) kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku muud andmed: haridusandmed, eesti keele oskuse andmed, töökoha ja õppeasutuse andmed, vajaduse korral alaealiste laste arv, arvelduskonto andmed, oskuste, vabatahtliku tegevuse ja usutunnistuse andmed, terviseseisundi hindamise andmed, kutsesobivuse andmed, karistatuse andmed, kaitseväekohustuse täitmise andmed, kaitseväeteenistuse andmed, kaitseväeteenistuse käigu andmed ja kohaldatavate piirangute andmed;
 
 - 3) kaitseväekohustuslase ja kaitseväekohustust võtta sooviva isiku kaitseväekohustuse täitmisega seotud kirjavahetuse ja haldusotsuste andmed ning andmete esitaja üldandmed;
 

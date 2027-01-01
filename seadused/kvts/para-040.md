@@ -12,6 +12,8 @@
 
 - 5) osalema Kaitseressursside Ameti määratud ajal ja kohas terviseseisundi hindamiseks arstlikul läbivaatusel, terviseuuringul või kutsesobivuse hindamisel ning esitama terviseseisundit hindava arsti nõudmisel oma terviseseisundit kajastavad dokumendid;
 
+- 5¹) osalema Kaitseressursside Ameti määratud ajal ja kohas keeleoskuse tasemeeksami sooritamisel ning keeleõppes;
+
 - 6) teavitama viivitamata kirjalikku taasesitamist võimaldavas vormis Kaitseressursside Ametit oma raskest haigusest ja teistest asjaoludest, mis võivad mõjutada tema terviseseisundi vastavust kaitseväeteenistuskohustuslase tervisenõuetele, ning vajaduse korral esitama terviseseisundi muutumist kajastavad dokumendid;
 
 - 7) teavitama 30 päeva jooksul ajapikenduse aluse äralangemisest arvates kirjalikku taasesitamist võimaldavas vormis Kaitseressursside Ametit ajapikenduse aluste äralangemisest;
