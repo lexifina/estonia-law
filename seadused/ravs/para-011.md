@@ -1,5 +1,5 @@
 # § 11. Proviisor ja farmatseut
 
-(1) Proviisor on käesoleva seaduse tähenduses farmaatsiaalase haridusega proviisoriõppe õppekava läbinud isik.
+(1) Proviisor käesoleva seaduse tähenduses on tervishoiuteenuste korraldamise seaduse § 26⁴ lõike 2 alusel loodud tervishoiukorralduse infosüsteemis registreeritud vastava kutsekvalifikatsiooni omandanud isik.
 
-(2) Farmatseut on käesoleva seaduse tähenduses farmaatsiaalase haridusega kutsekeskharidusõppe või rakenduskõrgharidusõppe õppekava läbinud isik.
+(2) Farmatseut käesoleva seaduse tähenduses on tervishoiuteenuste korraldamise seaduse § 26⁴ lõike 2 alusel loodud tervishoiukorralduse infosüsteemis registreeritud vastava kutsekvalifikatsiooni omandanud isik.

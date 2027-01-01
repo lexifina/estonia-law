@@ -1,10 +1,10 @@
 # § 7. Integreeritud bakalaureuse- ja magistriõpe
 
-(1) Arstiõpe, loomaarstiõpe, proviisoriõpe, hambaarstiõpe, arhitektiõpe, ehitusinseneri õpe ning klassiõpetaja õpe korraldatakse integreeritud bakalaureuse- ja magistriõppena.
+(1) Arstiõpe, loomaarstiõpe, hambaarstiõpe, arhitektiõpe, ehitusinseneri õpe ning klassiõpetaja õpe korraldatakse integreeritud bakalaureuse- ja magistriõppena.
 
-(2) Arstiõppe ja loomaarstiõppe õppekava maht on 360 ainepunkti ning õppekava nominaalkestus on kuus õppeaastat. Proviisoriõppe, hambaarstiõppe, arhitektiõppe, ehitusinseneriõppe ja klassiõpetaja õppe maht on 300 ainepunkti ning õppekava nominaalkestus on viis õppeaastat.
+(2) Arstiõppe ja loomaarstiõppe õppekava maht on 360 ainepunkti ning õppekava nominaalkestus on kuus õppeaastat. Hambaarstiõppe, arhitektiõppe, ehitusinseneriõppe ja klassiõpetaja õppe maht on 300 ainepunkti ning õppekava nominaalkestus on viis õppeaastat.
 
-(3) Arstiõppe, loomaarstiõppe, proviisoriõppe, hambaarstiõppe, arhitektiõppe ja ehitusinseneriõppe raamnõuded kehtestab Vabariigi Valitsus määrusega.
+(3) Arstiõppe, loomaarstiõppe, hambaarstiõppe, arhitektiõppe ja ehitusinseneriõppe raamnõuded kehtestab Vabariigi Valitsus määrusega.
 
 (4) Õpetajakoolituse raamnõuded kehtestab valdkonna eest vastutav minister määrusega.
 
