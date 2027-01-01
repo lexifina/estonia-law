@@ -6,6 +6,8 @@
 
 - 2) maksma käesoleva seaduse § 2 lõike 1 punktides 4 ja 6 sätestatud sotsiaalmaksuga maksustatavatelt summadelt sotsiaalmaksu, välja arvatud juhul, kui tasu saav isik on kantud äriregistrisse füüsilisest isikust ettevõtjana ning tasu on saaja ettevõtlustuluks;
 
+- 2¹) maksma käesoleva seaduse § 2 lõike 1 punktis 6 sätestatud sotsiaalmaksuga maksustatavatelt summadelt sotsiaalmaksu, välja arvatud juhul, kui tasu maksja on füüsiline isik, kes ei ole füüsilisest isikust ettevõtja;
+
 - 3) maksma erisoodustustelt ja erisoodustustelt arvestatud tulumaksult sotsiaalmaksu, isikustamata neid summasid;
 
 - 4) üle kandma tasumisele kuuluva sotsiaalmaksu Maksu- ja Tolliameti pangakontole maksustamisperioodile järgneva kuu kümnendaks kuupäevaks ja esitama samaks kuupäevaks Maksu- ja Tolliametile vastava maksudeklaratsiooni;
@@ -40,7 +42,7 @@
 
 - 5) ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel kindlustatud isikuga võrdsustatud isiku staatuse lõppemisele järgnenud päevade arvuga, kui tal on käesoleva paragrahvi lõike 3 punktis 1 nimetatud kvartali kestel lõppenud õigus olla võrdsustatud isik ravikindlustuse seaduse § 5 lõike 4 punkti 5 alusel.
 
-(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar, vandetõlk ja kohtutäitur, kelle kohta on maksukorralduse seaduse § 20¹ kohaselt teatatud Maksu- ja Tolliametile samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise päevade arvuga.
+(5¹) Füüsilisest isikust ettevõtja, kes on äriseadustiku § 3 lõike 3 kohaselt teatanud äriregistri pidajale tegevuse peatamisest või ajutise või hooajalise tegevuse algus- ja lõppkuupäeva, ning notar ja kohtutäitur, kelle kohta on Maksu- ja Tolliametil samad andmed, maksavad avansilisi makseid proportsionaalselt ettevõtlusega tegelemise päevade arvuga.
 
 (6) Maksu- ja Tolliamet on kohustatud:
 
@@ -51,6 +53,8 @@
 (6¹) Maksuteadet ei väljastata elektrooniliselt esitatud deklaratsiooni puhul. Maksuhaldur avaldab maksuarvestuse Maksu- ja Tolliameti e-teenuse keskkonnas „e-maksuamet/e-toll” ning teavitab kohustuste tekkimise tähtpäevast ja võimalusest tutvuda maksuarvestusega keskkonnas „e-maksuamet/e-toll”.
 
 (7) Maksudeklaratsioonide andmekoosseisu ja täitmise korra ning maksu arvestamise korra kehtestab valdkonna eest vastutav minister.
+
+(7¹) Eesti resident ning riigi- ja kohaliku omavalitsuse üksuse asutus esitab käesoleva paragrahvi lõigete 1–1² alusel makstava sotsiaalmaksu deklaratsiooni elektrooniliselt. Sotsiaalmaksu maksja motiveeritud taotluse alusel võib maksuhaldur lubada deklaratsiooni esitada paberil.
 
 (8) Asutuse töötajate, kelle koosseis, koondandmed või konkreetsed tööülesanded on riigisaladus, sotsiaalmaksu arvestust peetakse valdkonna eest vastutava ministri määrusega kehtestatud korras.
 
