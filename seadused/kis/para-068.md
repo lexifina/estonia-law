@@ -2,7 +2,7 @@
 
 (1) Kiirgustegevusluba on vaja väikese, mõõduka ja suure ohuga kiirgustegevuse korral:
 
-- 1) tuumkütusetsükli mis tahes rajatise ekspluateerimiseks, sulgemiseks ja dekomissioneerimiseks;
+- 1) [Kehtetu]
 
 - 2) radioaktiivse aine ja seda sisaldavate toodete tootmiseks, kasutamiseks, hoidmiseks ning veoks, sealhulgas sisse- ja väljaveoks;
 
@@ -22,7 +22,9 @@
 
 - 1) tegevuseks radioaktiivse kiirgusallikaga, kui kasutatavate radionukliidide aktiivsus või aktiivsuskontsentratsioon on väiksem kui väljaarvamistase või sellega võrdne;
 
-- 2) kuni 30-kilovoldise potentsiaalide vahe juures töötava elektrikiirgusseadme hoidmiseks, kasutamiseks, paigaldamiseks, remontimiseks ja hooldamiseks, kui seadme töötamise ajal ei ületa doosikiirus seadme pinnast 0,1 meetri kaugusel ühte mikrosiivertit tunnis.
+- 2) kuni 30-kilovoldise potentsiaalide vahe juures töötava elektrikiirgusseadme hoidmiseks, kasutamiseks, paigaldamiseks, remontimiseks ja hooldamiseks, kui seadme töötamise ajal ei ületa doosikiirus seadme pinnast 0,1 meetri kaugusel ühte mikrosiivertit tunnis;
+
+- 3) tegevuseks, milleks on vaja tuumaohutusluba tuumaenergia ja -ohutuse seaduse kohaselt.
 
 (4¹) Kiirgustegevuse alustamine või tegutsemine kiirgustegevusluba või kiirgustegevuse registreeringut nõudval kiirgustööl ilma kiirgustegevusloata või kiirgustegevuse registreeringuta on keelatud.
 

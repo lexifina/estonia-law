@@ -10,6 +10,6 @@
 
 - 3) tuumakäitise käitamine.
 
-(3) Töötlemine käesoleva seaduse tähenduses on keemilised ja füüsikalised toimingud radioaktiivse materjaliga, sealhulgas kaevandamine, muundamine, lõhustuva või fertiilse tuumamaterjali rikastamine ning kasutatud tuumkütuse ümbertöötamine.
+(3) Töötlemine käesoleva seaduse tähenduses on radioaktiivse materjaliga keemiliste ja füüsikaliste toimingute tegemine, sealhulgas kaevandamine ja muundamine.
 
 (4) Radioaktiivne materjal on radioaktiivseid aineid sisaldav materjal.

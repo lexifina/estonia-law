@@ -8,6 +8,6 @@
 
 - 1) haldusakt, mis annab füüsilisele isikule õiguse kutsetegevuseks;
 
-- 2) keskkonnaluba ja keskkonnakompleksluba.
+- 2) eskkonnaluba, keskkonnakompleksluba, kiirgustegevusluba ja tuumaohutusluba.
 
 (4) Ettevõtja võib loakohustusega majandustegevust alustada arvates tegevusloa andmisest, tegevusloal märgitud tingimuse saabumisest või tegevusloal märgitud ajast, kui viimane on hilisem.

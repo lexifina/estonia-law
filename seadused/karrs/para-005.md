@@ -6,6 +6,8 @@
 
 - 1) käesoleva seaduse § 20 lõike 1 punktis 4 nimetatud seadustes sätestatud menetluste läbiviimisel ja § 20 lõike 1 punktis 5 nimetatud asjaolude kontrollimisel isiku karistatuse ja kuriteo korduvuse arvestamisel;
 
+- 1¹) käesoleva seaduse § 20 lõike 1 punktis 6 nimetatud taustakontrolli tegemisel;
+
 - 2) käesoleva seaduse § 20 lõike 1 punktis 9 nimetatud juhul isiku alaealisega seotud tööle või teenisusse võtmise otsustamisel seaduses sätestatud juhtudel;
 
 - 3) käesoleva seaduse § 20 lõike 1 punktis 10 nimetatud juhul isiku politseiteenistusse võtmise otsustamisel ning isiku Politsei- ja Piirivalveameti ametniku ametikohale nimetamisel ja töötajaga töölepingu sõlmimisel, kui see teenistuskoht ei ole politseiametniku ametikoht, kuid teenistuskohal teenistusülesannete täitmiseks on vajalik juurdepääs andmekogule, mille vastutav töötleja on Siseministeerium või Politsei- ja Piirivalveamet, avaliku teabe seaduse § 35 lõike 1 punktides 5¹ ja 5² sätestatud teabele või Politsei- ja Piirivalveameti ametnike ja töötajate eriliiki isikuandmetele;

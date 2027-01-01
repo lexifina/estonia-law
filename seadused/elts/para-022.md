@@ -30,7 +30,7 @@
 
 - 7) elektrienergia edastamisel otseliini kaudu, kui otseliin on ühendatud kuni 1 MW netovõimsusega tootmisseadmega.
 
-(3) Tuumaenergiat kasutava tootmisseadme abil võib elektrienergiat toota Riigikogu otsuse alusel.
+(3) [Kehtetu]
 
 (4) Võrguteenuse osutamiseks põhivõrgu kaudu antakse tegevusluba ainult ühele ettevõtjale.
 

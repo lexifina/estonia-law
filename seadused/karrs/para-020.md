@@ -12,7 +12,7 @@
 
 - 5) julgeolekuasutusel riigisaladuse ja salastatud välisteabe seaduse § 32 lõike 1 punktis 8 ning lõike 2 punktides 4, 5, 7, 8, 10 ja 15 nimetatud asjaolude kontrollimiseks;
 
-- 6) Kaitsepolitseiametil teabehanke tegemise eesmärgil ja jälitusasutusel kuritegude ennetamise ja tõkestamise kohta jälitustoiminguga teabe kogumise eesmärgil;
+- 6) Kaitsepolitseiametil teabehanke tegemise eesmärgil ja jälitusasutusel kuritegude ennetamise ja tõkestamise kohta jälitustoiminguga teabe kogumise eesmärgil ning tuumaenergia ja -ohutuse seaduses sätestatud taustakontrolli tegemiseks;
 
 - 7) prokuratuuril kriminaalmenetluse läbiviimise ning jälitustoimingu planeerimise eesmärgil;
 
