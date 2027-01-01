@@ -22,7 +22,9 @@
 
 - 6) andmete säilitamise täpsemad tähtajad;
 
-- 7) muud korralduslikud küsimused.
+- 7) muud korralduslikud küsimused;
+
+- 8) andmeandjad ja nendelt saadavad andmed.
 
 (3) Registris töödeldakse järgmisi isikuandmeid:
 
