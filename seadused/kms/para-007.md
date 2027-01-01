@@ -24,7 +24,7 @@
 
 - 6) kauba, sealhulgas pardal tarbitava ja kaasamüüdava kauba toimetamist käesoleva seaduse § 15 lõike 3 punktis 3 või 4 nimetatud vee- või õhusõidukile;
 
-- 7) kauba toimetamist Eestist teise liikmesriiki selle ühendusest väljatoimetamiseks, kui kauba ekspordi tolliprotseduuri alustati Eestis ja kaup toimetatakse ühendusest välja kahe kuu jooksul, arvates kauba teise liikmesriiki toimetamisest;
+- 7) kauba toimetamist Eestist teise liikmesriiki selle ühendusest väljatoimetamiseks;
 
 - 8) kauba võõrandamist soetajale kolmnurktehingus;
 

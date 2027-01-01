@@ -6,9 +6,17 @@
 
 - 1) isiku käesoleva seaduse § 19¹ lõikes 3 sätestatud kalendriaasta käive ühenduses, sealhulgas oma asukohaliikmesriigis, ei ületa kalendriaasta algusest alates ega ületanud ka eelmisel kalendriaastal 100 000 eurot;
 
-- 2) Eestis tekkinud käibe korral ei ole käesoleva paragrahvi lõikes 1 sätestatud registreerimiskohustuse tekkimise tingimused täidetud;
+- 2) Eestis tekkinud käibe korral ei ole käesoleva paragrahvi lõikes 1 sätestatud registreerimiskohustuse tekkimise tingimused täidetud jooksval kalendriaastal ja need ei olnud täidetud ka eelmisel kalendriaastal;
 
-- 3) isik on oma asukohariigi maksuhaldurile esitanud eelteate või varem esitatud eelteate muudatuse Eestis maksuvabastuse rakendamiseks ja saanud oma asukohariigi maksuhaldurilt selleks registreerimisnumbri järelliitega „EX” või eelteate muudatuse korral registreerimisnumbri kinnituse.
+- 3) isik on oma asukohariigi maksuhaldurile esitanud eelteate või varem esitatud eelteate muudatuse Eestis maksuvabastuse rakendamiseks ja saanud maksuhalduri kinnituse alusel oma asukohariigi maksuhaldurilt selleks registreerimisnumbri järelliitega „EX” või eelteate muudatuse korral registreerimisnumbri kinnituse.
+
+(1²) Maksuhaldur keeldub andmast ettevõtlusega tegelevale teise liikmesriigi isikule maksuvabastuse rakendamise õigust või lõpetab tema õiguse rakendada maksuvabastust Eestis järgmistel juhtudel:
+
+- 1) Eestis tekkinud käibe korral on käesoleva paragrahvi lõikes 1 sätestatud registreerimiskohustuse tekkimise tingimused täidetud jooksval kalendriaastal või need olid täidetud ka eelmisel kalendriaastal;
+
+- 2) isik registreeritakse maksukohustuslasena käesoleva seaduse § 20 lõike 2 alusel.
+
+(1³) Maksuhaldur saadab ettevõtlusega tegeleva teise liikmesriigi isiku suhtes maksuvabastuse rakendamise õiguse andmisest keeldumise või maksuvabastuse rakendamise lõpetamise otsuse elektrooniliselt isiku asukohariigi maksuhaldurile isikule kättetoimetamiseks. Käesoleva paragrahvi lõike 1² punktis 1 nimetatud juhul jõustub maksuvabastuse rakendamise õiguse andmisest keeldumise otsus selles otsuses nimetatud kuupäeval ja maksuvabastuse rakendamise lõpetamise otsus maksuvabastuse rakendamise tingimuse äralangemise kuupäeval. Käesoleva paragrahvi lõike 1² punktis 2 nimetatud juhul jõustub otsus isiku maksukohustuslasena registreerimise kuupäeval.
 
 (2) Kui maksukohustuslase andmed on käesoleva seaduse § 22 lõikes 1 nimetatud avalduse alusel registrist kustutatud ja kui registrist kustutamise päevale järgnevast päevast alates isiku § 19¹ lõikes 3 nimetatud käive, mille tekkimise koht on Eesti, ületab veel samal kalendriaastal 40 000 eurot, tekib tal alates nimetatud suuruses käibe tekkimise päevast uuesti registreerimiskohustus, välja arvatud käesoleva paragrahvi lõikes 1 sätestatud erisuste puhul.
 

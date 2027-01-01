@@ -18,7 +18,7 @@
 
 - 4) kauba soetamiselt soetajana kolmnurktehingus;
 
-- 5) käesoleva lõike punktides 3 ja 4 nimetamata kauba soetamiselt ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis;
+- 5) käesoleva lõike punktides 3 ja 4 nimetamata kauba, välja arvatud teises liikmesriigis nõukogu direktiivi 2006/112/EÜ XII jaotise 4. peatüki 2. või 3. jao alusel kehtestatud erikorra (edaspidi kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikord või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikord) alusel maksustatud kauba soetamiselt ettevõtlusega tegelevalt välisriigi isikult, kes ei ole Eestis registreeritud maksukohustuslasena ning kellel puudub Eestis püsiv tegevuskoht, mille kaudu ta tegeleb ettevõtlusega Eestis;
 
 - 6) teiselt maksukohustuslaselt käesoleva seaduse § 41¹ lõikes 2 nimetatud kauba soetamiselt.
 
@@ -36,6 +36,8 @@
 
 - 5) kauba omanik tema poolt kauba maksuladustamise (§ 44¹) lõpetamisel ilma kauba võõrandamiseta. Sätet ei kohaldata, kui isik oli kauba omanik ka kauba maksulattu paigutamisel, välja arvatud kauba riigisisesele käibele, importimisele või kauba ühendusesisesele soetamisele järgnenud kauba maksulattu paigutamisel, ning kaupa ei ole maksuladustamise ajal võõrandatud;
 
-- 6) ajutises aktsiisivabastuses oleva aktsiisikauba omanik tema poolt aktsiisikauba aktsiisilaost väljatoimetamisel ilma aktsiisikauba võõrandamiseta, välja arvatud aktsiisikauba toimetamisel ühest aktsiisilaost teise. Sätet ei kohaldata, kui isik oli aktsiisikauba omanik ka aktsiisikauba aktsiisilattu paigutamisel ning aktsiisikaupa ei ole aktsiisilaos võõrandatud. Kui aktsiisilaost väljatoimetatav ajutises aktsiisivabastuses olev aktsiisikaup on ka maksuladustatud, kohaldatakse käesoleva lõike punkti 5.
+- 6) ajutises aktsiisivabastuses oleva aktsiisikauba omanik tema poolt aktsiisikauba aktsiisilaost väljatoimetamisel ilma aktsiisikauba võõrandamiseta, välja arvatud aktsiisikauba toimetamisel ühest aktsiisilaost teise. Sätet ei kohaldata, kui isik oli aktsiisikauba omanik ka aktsiisikauba aktsiisilattu paigutamisel ning aktsiisikaupa ei ole aktsiisilaos võõrandatud. Kui aktsiisilaost väljatoimetatav ajutises aktsiisivabastuses olev aktsiisikaup on ka maksuladustatud, kohaldatakse käesoleva lõike punkti 5;
+
+- 7) käesoleva seaduse §-de 43 ja 43¹ alusel erikorda rakendav isik erikorras sätestatud tingimustel ja korras, samuti teises liikmesriigis nõukogu direktiivi 2006/112/EÜ XII jaotise 6. peatüki 2. või 3. jaos kehtestatud erikorra (edaspidi teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu kauba võõrandamise käibemaksuga maksustamise erikord) rakendajana või 4. jaos kehtestatud erikorra (edaspidi ühendusevälisest riigist imporditud kauba kaugmüügi käibemaksuga maksustamise erikord) rakendajana ja tema vahendajana registreeritud isik tehingutelt, mille maksukohustus tekib Eestis.
 
 (7) Maksukohustuslane ja piiratud maksukohustuslane ei pea käesoleva paragrahvi lõigete 4 ja 5 alusel maksma käibemaksu ettevõtlusega tegelevalt teise liikmesriigi isikult soetatud kaupadelt või saadud teenustelt, kui selle teise liikmesriigi isik rakendab maksuvabastust käesoleva seaduse § 19 lõikes 1¹ sätestatud korra alusel ja tema registreerimisnumber sisaldab järelliidet „EX”.

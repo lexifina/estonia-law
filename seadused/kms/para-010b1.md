@@ -8,7 +8,7 @@
 
 - 1) kauba võõrandab või teenust osutab ainult ühes liikmesriigis, välja arvatud Eestis, asukohta või püsivat tegevuskohta omav välisriigi isik;
 
-- 2) kaup võõrandatakse ja toimetatakse mujale liikmesriiki kui kauba võõrandaja asukoha või püsiva tegevuskoha liikmesriik või teenust osutatakse muus liikmesriigis kui teenuse osutaja asukoha või püsiva tegevuskoha liikmesriik asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 2) kaup võõrandatakse ja toimetatakse kauba võõrandaja asukoha või püsiva tegevuskoha liikmesriigist mujale liikmesriiki või teenust osutatakse muus liikmesriigis kui teenuse osutaja asukoha või püsiva tegevuskoha liikmesriik asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
 - 3) käesolevas lõikes nimetatud tingimustele vastava kauba ja teenuse käive kokku ei ületanud eelmisel kalendriaastal ega ületa jooksval kalendriaastal 10 000 eurot;
 
@@ -24,7 +24,7 @@
 
 - 1) kauba võõrandajal või teenuse osutajal ei ole asukohta või püsivat tegevuskohta mujal liikmesriigis peale Eesti;
 
-- 2) kaup võõrandatakse ja toimetatakse teise liikmesriiki või teenust osutatakse teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 2) kaup võõrandatakse ja toimetatakse Eestist teise liikmesriiki või teenust osutatakse teises liikmesriigis asu- või elukohta omavale isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
 - 3) käesolevas lõikes nimetatud tingimustele vastava kauba ja teenuse käive kokku ei ületanud eelmisel kalendriaastal ega ületa jooksval kalendriaastal 10 000 eurot.
 
@@ -33,3 +33,5 @@
 (9) Kui isiku käesoleva paragrahvi lõikes 7 nimetatud kauba ja teenuse käive kokku ületab jooksval kalendriaastal 10 000 eurot, kohaldatakse lõiget 5 ja 6 nimetatud suuruses käibe tekkimise päevast alates.
 
 (10) Käesolevat paragrahvi ei kohaldata kasutatud kauba, originaalkunstiteose ning kollektsiooni- ja antiikeseme edasimüügi käibemaksuga maksustamise erikorra või avalikul enampakkumisel müüdud kasutatud kauba, originaalkunstiteose, kollektsiooni- ja antiikeseme müügi käibemaksuga maksustamise erikorra alusel maksustatud kauba ühendusesisesel kaugmüügil.
+
+(11) Erandina käesoleva paragrahvi lõikest 3 on käibe tekkimise koht vastavalt sama paragrahvi lõigetele 1 ja 2 Eesti, kui teise liikmesriigi maksukohustuslane rakendab Eestis tekkiva käibe maksustamisel teises liikmesriigis teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu kauba võõrandamise käibemaksuga maksustamise erikorda. Erandina käesoleva paragrahvi lõigetest 7 ja 8 on käibe tekkimise koht vastavalt sama paragrahvi lõigetele 5 ja 6 teine liikmesriik, kui maksukohustuslane rakendab teises liikmesriigis tekkiva käibe maksustamisel käesoleva seaduse §-s 43 sätestatud teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu kauba võõrandamise käibemaksuga maksustamise erikorda.

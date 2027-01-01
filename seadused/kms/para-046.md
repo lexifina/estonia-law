@@ -59,3 +59,7 @@
 (27) Maksukohustuslane, kes käibemaksu arvestamisel lähtub käesoleva seaduse §-s 44 sätestatud erikorrast, võib kuni 2026. aasta 31. detsembrini nii füüsilisel kandjal kui ka elektroonilise ajakirjandusväljaande pärast 2024. aasta 31. detsembrit toimunud käibelt, välja arvatud peamiselt reklaami või erakuulutusi avaldav või peamiselt erootilise või pornograafilise sisuga või video- või muusikasisuga väljaande käive, maksta käibemaksu 5-protsendise määraga, juhul kui ostjale väljastati arve ning kaup lähetati või tehti kättesaadavaks või teenus osutati enne 2025. aasta 1. jaanuari.
 
 (28) Rahandusministeerium analüüsib hiljemalt 2027. aastal 2024. aasta 1. jaanuaril jõustunud käesoleva seaduse § 15 lõike 1 muudatusega ning 2028. aastal § 15 lõike 2 punkti 4 ja lõike 2¹ kehtetuks tunnistamisega ning lõike 1¹ ja lõike 2 punkti 5 kehtestamisega kaasnevaid mõjusid ning esitab vajaduse korral Vabariigi Valitsusele ettepaneku regulatsiooni muutmiseks.
+
+(29) Kalendrikuust pikema maksustamisperioodi otsused, mis on tehtud enne 2026. aasta 31. detsembrit, kaotavad kehtivuse 2027. aasta 1. jaanuaril.
+
+(30) Kuni 2028. aasta 30. juunini loetakse käesoleva seaduse § 43 lõike 1 punktides 13–15 nimetatud käive §-s 43 sätestatud erikorra rakendamisel ühendusesiseseks kaugmüügiks.

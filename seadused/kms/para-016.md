@@ -8,6 +8,8 @@
 
 - 2¹) hambatehniku poolt kutsealases tegevuses osutatav teenus ning hambaarsti või hambatehniku poolt võõrandatav hambaprotees;
 
+- 2²) käesoleva lõike punktis 2 nimetamata teenus, mida osutab isik, kellel on asjakohane kõrgharidus või erialane kutse, haiguse, vigastuse või mürgistuse ennetamiseks, diagnoosimiseks ja ravimiseks eesmärgiga leevendada inimese vaevusi, hoida ära tema tervise seisundi halvenemine või haiguse ägenemine ning taastada tervis;
+
 - 3) teenus, mida mittetulundusühing tasuta või liikmemaksu eest osutab oma liikmetele, ning spordirajatise või spordivahendite kasutamise teenus, mida mittetulundusühing või sihtasutus osutab füüsilisele isikule;
 
 - 4) sotsiaalhoolekande seaduse §-des 8, 17, 20, 23, 26, 27, 30, 33, 41, 44, 45⁵, 45¹⁵, 56, 87, 91, 94, 97, 99¹, 100, 130¹ ja § 156 lõikes 3⁹ nimetatud sotsiaalteenus ning §-s 45¹ nimetatud riigi- või kohaliku omavalitsuse üksuse eelarvest rahastatav sotsiaalteenus;
@@ -32,7 +34,7 @@
 
 - 5) [Kehtetu]
 
-- 6) väärtpaber, välja arvatud kasvuhoonegaaside heitkoguse ühik atmosfääriõhu kaitse seaduse § 137 lõike 1 tähenduses ja selline väärtpaber või osalus, mis annab selle omanikule käesoleva paragrahvi lõike 2 punkti 3 teises lauses nimetatud kinnisasja või selle osa omandiõiguse või selle omanikuna kasutamise ja käsutamise õiguse;
+- 6) osalus või väärtpaber, mis annab kinnisasja või selle osa omandiõiguse või selle omanikuna kasutamise ja käsutamise õiguse, välja arvatud selline osalus või väärtpaber, mis annab eelnimetatud õiguse käesoleva lõike punkti 3 teises lauses nimetatud kinnisasja või selle osa puhul;
 
 - 7) loteriipilet ja hasartmängu korraldamine, välja arvatud kaubandusliku loterii korraldamine, ning sellise osavusmängu korraldamine, mille ainus võimalik võit on võimalus uuesti osaleda samas mängus;
 

@@ -28,8 +28,12 @@
 
 - 3) teise liikmesriigi maksukohustuslasele või piiratud maksukohustuslasele käesoleva seaduse § 10 lõike 4 punktis 9 nimetatud sellise teenuse osutamine, mille käibe tekkimise koht ei ole Eesti;
 
-- 4) ettevõtlusega tegelevalt välisriigi isikult sellise teenuse saamine, mille käibe tekkimise koht on Eesti.
+- 4) ettevõtlusega tegelevalt välisriigi isikult sellise teenuse saamine, mille käibe tekkimise koht on Eesti;
 
 - 5) [Kehtetu]
 
+- 6) käesoleva seaduse §-s 43 sätestatud teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu kauba võõrandamise käibemaksuga maksustamise erikorra rakendamisel erikorraga hõlmatud kauba võõrandamine või teenuse osutamine.
+
 (12) [Kehtetu]
+
+(13) Maksuhaldur lõpetab maksukohustuslase õiguse rakendada erikorda selle rakendamise tingimuste äralangemise päevast arvates, kui maksukohustuslane ei ole vastavalt käesoleva paragrahvi lõikele 8 teavitanud maksuhaldurit, et ta on loobunud erikorra rakendamisest.

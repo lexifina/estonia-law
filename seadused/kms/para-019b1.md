@@ -1,12 +1,14 @@
 # § 19¹. Väikeettevõtete erikord
 
-(1) Ettevõtlusega tegeleval Eestis asukohta omaval isikul ei teki teises liikmesriigis käibe tekkimise korral kohustust ennast selles teises liikmesriigis maksukohustuslasena registreerida, kui ta rakendab käesolevas paragrahvis sätestatud väikeettevõtete erikorda (edaspidi käesolevas paragrahvis erikord). Erikorra rakendamiseks esitab isik maksuhalduri veebilehel elektroonilise portaali kaudu eelteate.
+(1) Ettevõtlusega tegeleval Eestis asukohta omaval isikul, välja arvatud käesoleva seaduse §-s 43¹ sätestatud ühendusevälisest riigist imporditud kauba kaugmüügi käibemaksuga maksustamise erikorda rakendaval isikul, ei teki teises liikmesriigis käibe tekkimise korral kohustust ennast selles teises liikmesriigis maksukohustuslasena registreerida, kui ta rakendab käesolevas paragrahvis sätestatud väikeettevõtete erikorda (edaspidi käesolevas paragrahvis erikord). Erikorra rakendamiseks esitab isik maksuhalduri veebilehel elektroonilise portaali kaudu eelteate.
 
 (2) Erikorda rakendatakse juhul, kui isiku:
 
 - 1) kalendriaasta käive ühenduses, sealhulgas Eestis, ei ületa jooksval ega ületanud eelmisel kalendriaastal 100 000 eurot;
 
 - 2) kalendriaasta käive teises liikmesriigis, kus isik soovib maksuvabastust rakendada, ei ületa jooksval ega ületanud eelmisel kalendriaastal või kahel eelmisel kalendriaastal, kui see on asjaomases liikmesriigis ette nähtud, selles liikmesriigis kehtestatud piirmäära, mis on ette nähtud seal asuvatele ettevõtlusega tegelevatele isikutele maksuvabastuse saamiseks.
+
+(2¹) Maksuvabastust rakendatakse kogu käibe suhtes, mis tekib liikmesriigis, kus rakendatakse erikorda.
 
 (3) Kalendriaasta käive ühenduses või liikmesriigis, sealhulgas Eestis, vastavalt käibe tekkimise kohale moodustub järgmistest käivetest:
 

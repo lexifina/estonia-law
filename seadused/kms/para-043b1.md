@@ -2,7 +2,7 @@
 
 (1) Ühendusevälisest riigist imporditud kauba kaugmüügi käibemaksuga maksustamise erikorda (edaspidi käesolevas paragrahvis erikord) kohaldatakse ühendusevälisest riigist imporditud kauba kaugmüügi korral kaubasaadetisele, mille tegelik väärtus ei ületa 150 eurot. Erikorda ei kohaldata aktsiisikaupadele.
 
-(2) Erikorda võivad rakendada järgmised isikud (edaspidi käesolevas paragrahvis erikorda rakendav isik):
+(2) Erikorda võivad rakendada järgmised isikud (edaspidi käesolevas paragrahvis erikorda rakendav isik), välja arvatud käesoleva seaduse §-s 19¹ sätestatud väikeettevõtete erikorda rakendav isik:
 
 - 1) maksukohustuslane, kelle ettevõtte asukoht on Eestis ja kes teostab ühendusevälisest riigist imporditud kauba kaugmüüki;
 

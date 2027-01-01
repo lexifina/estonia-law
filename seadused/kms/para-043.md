@@ -2,11 +2,11 @@
 
 (1) Teenuse, ühendusesisese kaugmüügi ja internetipõhise kauplemiskoha kaudu võõrandatava kauba (edaspidi käesolevas paragrahvis erikorraga hõlmatud kaubad ja teenused) käibemaksuga maksustamisel võivad maksukohustuslane ja ettevõtlusega tegelev ühendusevälise riigi isik (edaspidi käesolevas paragrahvis erikorda rakendav isik) rakendada käesolevas paragrahvis sätestatud käibemaksuga maksustamise erikorda (edaspidi käesolevas paragrahvis erikord) tingimusel, et:
 
-- 1) maksukohustuslane, kelle ettevõtte asukoht on Eestis, osutab teenust, mille käibe tekkimise koht on teises liikmesriigis, isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 1) maksukohustuslane, kelle ettevõtte asukoht on Eestis, osutab teenust, mille käibe tekkimise koht on teises liikmesriigis, isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
-- 2) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust, kuid kelle püsiv tegevuskoht asub Eestis, osutab teenust, mille käibe tekkimise koht on teises liikmesriigis, isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 2) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust, kuid kelle püsiv tegevuskoht asub Eestis, osutab teenust, mille käibe tekkimise koht on teises liikmesriigis, isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
-- 3) ettevõtlusega tegelev ühendusevälise riigi isik, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, osutab teenust liikmesriigi isikule, kes ei ole registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
+- 3) ettevõtlusega tegelev ühendusevälise riigi isik, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, osutab teenust, mille käibe tekkimise koht on ühenduses, isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena;
 
 - 4) maksukohustuslane, kelle ettevõtte asukoht on Eestis, teostab ühendusesisest kaugmüüki;
 
@@ -20,11 +20,17 @@
 
 - 9) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslasel, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, teostada ühendusesisest kaugmüüki Eestist;
 
-- 10) maksukohustuslane, kelle ettevõtte asukoht on Eestis, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslasel, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, kaupa võõrandada maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, kui võõrandatava kauba toimetamine soetajale algab ja lõpeb samas liikmesriigis, sealhulgas Eestis;
+- 10) maksukohustuslane, kelle ettevõtte asukoht on Eestis, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslasel, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, kaupa võõrandada käibe tekkimise liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, kui võõrandatava kauba toimetamine soetajale algab ja lõpeb samas liikmesriigis, sealhulgas Eestis;
 
-- 11) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust, kuid kelle püsiv tegevuskoht asub Eestis, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslasel, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, ühenduses asuvat kaupa võõrandada maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, kui võõrandatava kauba toimetamine soetajale algab ja lõpeb samas liikmesriigis, sealhulgas Eestis;
+- 11) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust, kuid kelle püsiv tegevuskoht asub Eestis, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslasel, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, ühenduses asuvat kaupa võõrandada käibe tekkimise liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, kui võõrandatava kauba toimetamine soetajale algab ja lõpeb samas liikmesriigis, sealhulgas Eestis;
 
-- 12) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslase, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, Eestis asuvat kaupa võõrandada Eestis maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule.
+- 12) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslase, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, Eestis asuvat kaupa võõrandada Eestis maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule;
+
+- 13) maksukohustuslane, kelle ettevõtte asukoht on Eestis, võõrandab võrgu kaudu edastatavat maagaasi või elektri-, soojus- või jahutusenergiat teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, kes kasutab seda kaupa selles teises liikmesriigis;
+
+- 14) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust, kuid kelle püsiv tegevuskoht on Eestis, võõrandab võrgu kaudu edastatavat maagaasi või elektri-, soojus- või jahutusenergiat teise liikmesriiki seal maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, kes kasutab seda kaupa selles teises liikmesriigis;
+
+- 15) maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, võõrandab võrgu kaudu edastatavat maagaasi või elektri-, soojus- või jahutusenergiat ühenduses, sealhulgas Eestis, isikule, kes ei ole käibe tekkimise liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena.
 
 (2) Erikorda tuleb kohaldada kõigi erikorraga hõlmatud kaupade ja teenuste maksustamisel.
 
@@ -32,7 +38,7 @@
 
 (4) Kui maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kelle püsiv tegevuskoht on Eestis ja teises liikmesriigis, on valinud erikorra rakendamise Eestis, siis on selline otsus maksukohustuslase jaoks siduv erikorra rakendamise alustamise kalendriaastal ja kahel sellele järgneval kalendriaastal.
 
-(5) Kui maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, teostab ühendusesisest kaugmüüki Eestist ja teisest liikmesriigist või võimaldab internetipõhise kauplemiskoha kaudu maksukohustuslasel, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, Eestis asuvat kaupa võõrandada Eestis ja teises liikmesriigis maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule, ning on valinud erikorra rakendamise Eestis, siis selline otsus on maksukohustuslase jaoks siduv erikorra rakendamise alustamise kalendriaastal ja kahel sellele järgneval kalendriaastal.
+(5) Kui maksukohustuslane, kelle ettevõtte asukoht on väljaspool ühendust ja kellel puudub ühenduses püsiv tegevuskoht, on valinud erikorra rakendamise Eestis, on selline otsus maksukohustuslase jaoks siduv erikorra rakendamise alustamise kalendriaastal ja kahel sellele järgneval kalendriaastal.
 
 (6) Maksukohustuslane, kes soovib erikorda rakendada, või käesoleva paragrahvi lõike 1 punktis 3 nimetatud ettevõtlusega tegelev ühendusevälise riigi isik, kes soovib end erikorra alusel Eestis registreerida, esitab maksuhalduri veebilehel elektroonilise portaali kaudu selleks avalduse.
 
@@ -44,7 +50,7 @@
 
 (10) Erikorda rakendav isik esitab maksuhalduri veebilehel elektroonilise portaali kaudu iga kvartali kohta erikorraga hõlmatud kaupade ja teenuste käibedeklaratsiooni. Erikorraga hõlmatud kaupade ja teenuste käibedeklaratsioon esitatakse järgmise kvartali esimese kuu lõpuks. Erikorda rakendav isik tasub tasumisele kuuluva käibemaksusumma nimetatud käibedeklaratsiooni esitamise kuupäevaks.
 
-(11) Kui erikorda rakendaval maksukohustuslasel on püsiv tegevuskoht teises liikmesriigis, kust ta osutab maksukohustuslasena või piiratud maksukohustuslasena registreerimata isikule teenust, mille käibe tekkimise koht on mujal liikmesriigis, kus maksukohustuslasel puudub püsiv tegevuskoht, siis selliste teenuste käive deklareeritakse erikorraga hõlmatud kaupade ja teenuste käibedeklaratsioonil.
+(11) Kui erikorda rakendaval maksukohustuslasel on püsiv tegevuskoht teises liikmesriigis, kust ta osutab isikule, kes ei ole üheski liikmesriigis registreeritud maksukohustuslasena ega piiratud maksukohustuslasena, teenust, mille käibe tekkimise koht on mujal liikmesriigis, kus maksukohustuslasel puudub püsiv tegevuskoht, siis selliste teenuste käive deklareeritakse erikorraga hõlmatud kaupade ja teenuste käibedeklaratsioonil.
 
 (12) Kui erikorraga hõlmatud kaupade ja teenuste eest on tasutud muus valuutas kui euro, siis erikorraga hõlmatud kaupade ja teenuste käibedeklaratsioonil vajalike andmete väljendamiseks eurodes kohaldatakse Euroopa Keskpanga määratud euro vahetuskurssi, mis kehtis käibedeklaratsiooni esitamise kvartalile eelnenud kvartali viimasel päeval, või kui selle päeva kurssi ei ole avaldatud, siis järgmise avaldamispäeva vahetuskurssi.
 
@@ -92,7 +98,7 @@
 
 - 4) erikorda rakendav isik on korduvalt jätnud erikorra rakendamiseks kehtestatud nõuded täitmata.
 
-(19) Maksuhaldur saadab erikorda rakendavale isikule tema suhtes erikorra rakendamise lõpetamise või tema kustutamise otsuse elektrooniliselt. Otsus jõustub otsuse saatmise kvartalile järgneva kvartali esimesel päeval. Kui erikorra rakendamise lõpetamine on seotud isiku asukoha või püsiva tegevuskoha muutumisega, jõustub otsus selle muutuse kuupäeval. Kui erikorra rakendamise lõpetamine või erikorda rakendava isiku registrist kustutamine on seotud selle isiku poolt korduvalt erikorra rakendamiseks kehtestatud nõuete täitmata jätmisega, jõustub otsus selle elektroonilisele edastamisele järgneval päeval.
+(19) Maksuhaldur saadab erikorda rakendavale isikule tema suhtes erikorra rakendamise lõpetamise või tema kustutamise otsuse elektrooniliselt. Otsus jõustub otsuse saatmise kvartalile järgneva kvartali esimesel päeval. Kui erikorra rakendamise lõpetamine on seotud isiku asukoha või püsiva tegevuskoha muutumisega, jõustub otsus selle muutuse kuupäeval.
 
 (20) Kui maksuhaldur lõpetab maksukohustuslase suhtes erikorra rakendamise või kustutab ettevõtlusega tegeleva ühendusevälise riigi isiku registrist, kuna isik on korduvalt jätnud erikorra rakendamiseks kehtestatud nõuded täitmata, ei ole isikul õigust erikorda ja käesoleva seaduse §-s 43¹ sätestatud erikorda rakendada kahe aasta jooksul erikorra rakendamise lõpetamise otsuse jõustumise kvartalile järgnevast kvartalist arvates.
 

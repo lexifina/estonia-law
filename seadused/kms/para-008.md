@@ -26,7 +26,7 @@
 
 - 10) võrgu kaudu edastatava maagaasi või elektri-, soojus- või jahutusenergia toimetamist teisest liikmesriigist Eestisse;
 
-- 11) kauba toimetamist teisest liikmesriigist Eestisse selle ühendusest väljatoimetamiseks, kui kauba ekspordi tolliprotseduuri alustatakse teises liikmesriigis ja kaup toimetatakse ühendusest välja kahe kuu jooksul, arvates kauba Eestisse toimetamisest;
+- 11) kauba toimetamist teisest liikmesriigist Eestisse selle ühendusest väljatoimetamiseks;
 
 - 12) kauba toimetamist Eestisse, kui see kaup oli toimetatud teise liikmesriiki ajutiselt kuni 24 kuuks eesmärgil, mis vastab imporditollimaksudest täieliku vabastusega ajutise impordi tolliprotseduuri rakendamise eesmärkidele;
 
