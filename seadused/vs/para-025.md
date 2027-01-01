@@ -12,7 +12,7 @@
 
 - 2) loomade pidamine Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 95 kohases ettevõttes;
 
-- 3) komisjoni delegeeritud määruse (EL) 2019/2035 artiklis 9 nimetatud tegevusala;
+- 3) komisjoni delegeeritud määruse (EL) 2019/2035 artikli 9 punktides a ja c–e nimetatud tegevusala;
 
 - 4) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 176 lõikes 1 nimetatud tegevusala;
 

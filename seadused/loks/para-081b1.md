@@ -27,3 +27,11 @@
 (13) Käesoleva seaduse alusel enne 2023. aasta 1. jaanuari loomkatseprojekti läbiviimiseks antud luba kehtib kuni selle loa tähtaja möödumiseni, kehtivuse kaotamiseni või kehtetuks tunnistamiseni käesolevas seaduses sätestatud korras.
 
 (14) Loaomanik, kellele on järelhindamise vajadusega loomkatseprojekti läbiviimiseks antud luba enne 2023. aasta 1. jaanuari, ja nimetatud loomkatseprojekti ei ole järelhinnatud enne sama tähtpäeva, koostab loomkatse järelhindamise vormikohase protokolli ning esitab selle Põllumajandus- ja Toiduametile kuue kuu jooksul loomkatseprojekti lõpetamisest arvates.
+
+(15) Enne 2027. aasta 1. jaanuari sündinud koera, välja arvatud Euroopa Parlamendi ja nõukogu määruse (EL) 2026/1818 artikli 4 punkti t tähenduses ettevõtja peetavat koera, keda peetakse 2027. aasta 1. jaanuari seisuga käesoleva seaduse § 3 lõike 5 alusel kehtestatud nõuete kohaselt ketis ning kes võib teistsuguse pidamisviisi korral olla agressiivne või ohtlik iseendale, teisele loomale või inimesele, võib pidada ketis kuni 2032. aasta 1. jaanuarini.
+
+(16) Euroopa Parlamendi ja nõukogu määruse (EL) 2026/1818 artikli 4 punkti t tähenduses ettevõtja peetavat koera, kes on sündinud enne 2027. aasta 1. jaanuari ning keda peetakse 2027. aasta 1. jaanuari seisuga käesoleva seaduse § 3 lõike 5 alusel kehtestatud nõuete kohaselt ketis ning kes võib teistsuguse pidamisviisi korral olla agressiivne või ohtlik iseendale, teisele loomale või inimesele, võib pidada ketis kuni 2028. aasta 30. augustini.
+
+(17) 2027. aasta 1. jaanuari seisuga tegutseval varjupaiga pidajal ja hulkuvate loomade hoiukodudesse paigutamisega tegeleval varjupaiga pidajal peab olema varjupaiga pidaja tegevusluba või hulkuvate loomade hoiukodudesse paigutamisega tegeleva varjupaiga pidaja tegevusluba alates 2028. aasta 1. jaanuarist.
+
+(18) Veterinaarseaduse enne 2027. aasta 1. jaanuari kehtinud redaktsiooni § 25 lõike 2 punkti 3 kohaselt loakohustuse täitnud varjupaiga pidaja puhul loetakse käesoleva seaduse § 5⁴ lõike 1 kohane loakohustus täidetuks.

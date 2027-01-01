@@ -4,7 +4,7 @@
 
 (2) Majandustegevusteade esitatakse Põllumajanduse Registrite ja Informatsiooni Ametile järgmistel tegevusaladel tegutsemiseks:
 
-- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 84 lõikes 1, artikli 87 lõikes 1, artikli 90 lõikes 1, artikli 172 lõikes 1 ja artikli 176 lõikes 2 nimetatud tegevusalad;
+- 1) Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 84 lõikes 1, artikli 87 lõikes 1, artikli 90 lõikes 1, artikli 172 lõikes 1 ja artikli 176 lõikes 2 nimetatud tegevusalad, välja arvatud loomakaitseseaduse § 5⁴ lõikes 1 nimetatud tegevusalad;
 
 - 2) komisjoni delegeeritud määruse (EL) 2019/2035, millega täiendatakse Euroopa Parlamendi ja nõukogu määrust (EL) 2016/429 seoses maismaaloomade pidamise ettevõtteid ja haudejaamu ning teatavate peetavate maismaaloomade ja haudemunade jälgitavust käsitlevate eeskirjadega (ELT L 314, 05.12.2019, lk 115–169), artikli 3 lõikes 1 nimetatud tegevusalad;
 

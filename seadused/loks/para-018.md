@@ -1,6 +1,10 @@
 # § 18. Eutanaasia
 
-(1) Eutanaasia on looma hukkamine looma omaniku algatusel või kaastundest, kui ellujäämine tekitaks loomale kestvaid kannatusi või kui tema liigiomane eluviis osutub võimatuks.
+(1) Eutanaasia on looma hukkamine looma omaniku algatusel, veterinaararsti soovitusel või kaastundest, kui ellujäämine tekitaks loomale kestvaid kannatusi või kui tema liigiomane eluviis osutub võimatuks.
+
+(1¹) Veterinaararst tagab, et looma eutanaasia viiakse läbi üksnes käesoleva paragrahvi lõikes 1 sätestatud põhjusel.
+
+(1²) Õnnetusjuhtumi korral või hädaolukorra tõttu abitusse seisukorda sattunud hulkuva looma eutanaasia võib läbi viia käesoleva seaduse § 5 lõikes 2 sätestatud tähtaega järgimata üksnes käesoleva paragrahvi lõikes 1 sätestatud põhjusel.
 
 (2) Looma eutanaasia viib läbi veterinaararst.
 

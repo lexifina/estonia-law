@@ -6,7 +6,7 @@
 
 - 1) käesoleva seaduse alusel tegevusloa saanud või majandustegevusteate esitanud isik ja käesoleva seaduse § 24 lõikes 4 nimetatud isik;
 
-- 2) loomakaitseseaduse alusel loomade vedamiseks ja loomade pikaajaliseks vedamiseks tegevusloa saanud isik ning katseloomadega varustamiseks, nende kasvatamiseks või kasutamiseks tegevusloa saanud isik;
+- 2) loomakaitseseaduse alusel loomade vedamiseks ja loomade pikaajaliseks vedamiseks tegevusloa saanud isik, varjupaiga pidaja tegevusloa saanud isik, hulkuvate loomade hoiukodudesse paigutamisega tegeleva varjupaiga pidaja tegevusloa saanud isik, koerte, kasside ja valgetuhkrute teise liikmesriiki viimisega tegeleva varjupaiga pidaja tegevusloa saanud isik ning katseloomadega varustamiseks, nende kasvatamiseks või kasutamiseks tegevusloa saanud isik;
 
 - 3) põllumajandusloomade aretuse seaduse alusel tegevusloa saanud isik.
 
