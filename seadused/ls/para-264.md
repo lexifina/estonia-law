@@ -66,7 +66,7 @@
 
 (16¹) Käesoleva seaduse § 77 lõikes 6¹ nimetatud alusel saab mootorsõiduki registrist kustutamist taotleda kuni 2026. aasta 31. detsembrini juhul, kui sõiduki registrikanne on peatatud või sõiduk on registrist ajutiselt kustutatud ja on möödunud vähemalt kaks aastat viimase § 73 lõikes 6 nimetatud tehnonõuetele vastavuse kontrolli kehtivusest.
 
-(16²) Kui mootorsõiduki registrikanne on 2026. aasta 1. juuli seisuga olnud peatatud kauem kui seitse aastat, loetakse sõiduk käesoleva seaduse § 77 lõike 6¹ tähenduses kadunud sõidukiks ja 2026. aasta 1. novembril kustutab Transpordiamet selle registrist.
+(16²) Kui mootorsõiduki registrikanne on jooksva aasta 1. juuli seisuga olnud peatatud kauem kui seitse aastat, loetakse sõiduk käesoleva seaduse § 77 lõike 6¹ tähenduses kadunud sõidukiks ja sama aasta 1. novembril kustutab Transpordiamet selle registrist.
 
 (17) Alates 2015. aasta 1. aprillist võib mootorsõidukijuhi ja mootorsõiduki juhtimisõiguse taotleja esitada Transpordiametile § 102 lõikes 4 nimetatud paberil tervisetõendi ainult juhul, kui objektiivsetel põhjustel ei olnud tervisetõendit võimalik koostada või väljastada elektrooniliselt tervise infosüsteemi vahendusel.
 

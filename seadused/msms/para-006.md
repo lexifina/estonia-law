@@ -6,7 +6,7 @@
 
 - 2) on kantud maksustamisperioodi kestel mootorsõiduki Eesti liiklusregistris esmakordsel registreerimisel mootorsõiduki omanikuks või käesoleva seaduse § 5 punktis 2 nimetatud vastutavaks kasutajaks;
 
-- 3) on maksustamisperioodi kestel mootorsõiduki ajutise kustutamise lõpetamisel, ajutise kustutamise tähtaja saabumisel või registrikande taastumisel liiklusregistri andmete kohaselt mootorsõiduki omanik või käesoleva seaduse § 5 punktis 2 nimetatud vastutav kasutaja.
+- 3) on maksustamisperioodi kestel mootorsõiduki ajutise kustutamise lõpetamisel või ajutise kustutamise tähtaja saabumisel liiklusregistri andmete kohaselt mootorsõiduki omanik või käesoleva seaduse § 5 punktis 2 nimetatud vastutav kasutaja.
 
 (2) Kui käesoleva paragrahvi lõikes 1 nimetatud ajal on liiklusregistri andmetel sõidukil käesoleva seaduse § 5 punktis 2 nimetatud vastutav kasutaja, siis on maksukohustus temal.
 
