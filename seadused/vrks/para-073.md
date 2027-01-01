@@ -10,4 +10,4 @@
 
 (5) Hädaolukorra lahendamist juhtiv asutus määrab erakorraliste meetmete kohaldamise alguse ja lõpu kuupäeva ning teavitab sellest viivitamata Euroopa Komisjoni.
 
-(6) Massilisest sisserändest põhjustatud hädaolukorras alustatud kohtumenetluse võib kohus pärast hädaolukorra lõppemist lõpule viia käesoleva seaduse § 72 lõigetes 2 ja 3 sätestatu kohaselt.
+(6) Massilisest sisserändest põhjustatud hädaolukorras alustatud kohtumenetluse võib kohus pärast hädaolukorra lõppemist lõpule viia halduskohtumenetluse seadustiku 27. peatükis sätestatud korras.

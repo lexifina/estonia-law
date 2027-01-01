@@ -6,6 +6,6 @@
 
 (3) Aukohus võib asja lahendada kirjalikus menetluses, kui notar ei ole taotlenud asja arutamist suulises menetluses.
 
-(4) Aukohus nõuab asja arutamisel asjaosalistelt selgitusi. Aukohus on kohustatud välja selgitama menetletavas asjas olulised asjaolud ja vajaduse korral koguma selleks tõendeid omal algatusel. Aukohtu nõudel on notar kohustatud esitama aukohtule enda käsutuses olevad tõendid. Aukohus võib taotleda halduskohtult abi tõendite kogumiseks või nende tagamiseks. Halduskohus lahendab aukohtu taotluse halduskohtumenetluse seadustiku haldustoiminguks loa andmise sätete järgi määrusega.
+(4) Aukohus nõuab asja arutamisel asjaosalistelt selgitusi. Aukohus on kohustatud välja selgitama menetletavas asjas olulised asjaolud ja vajaduse korral koguma selleks tõendeid omal algatusel. Aukohtu nõudel on notar kohustatud esitama aukohtule enda käsutuses olevad tõendid.
 
 (5) Aukohtu täpsem töökord sätestatakse Notarite Koja põhikirjas. Aukohtumenetlusele kohaldatakse haldusmenetluse seaduses sätestatut ulatuses, mida käesolev seadus ja Notarite Koja põhikiri ei reguleeri.

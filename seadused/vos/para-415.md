@@ -12,6 +12,8 @@
 
 - 4) neljandas järjekorras muude kohustuste katteks.
 
+(2¹) Käesoleva paragrahvi lõikes 2 ettenähtud korda ei kohaldata tsiviilkohtumenetluse seadustiku § 481 lõikes 2⁵ sätestatud juhul.
+
 (3) Käesoleva paragrahvi lõikes 2 sätestatut ei kohaldata, kui tarbija teeb makse täitedokumendi alusel, mis on koostatud põhinõudena intressi väljanõudmiseks.
 
 (4) Krediidiandja ei või keelduda ebapiisavate maksete vastuvõtmisest.

@@ -1,8 +1,10 @@
 # § 109. Menetluskulude väljamõistmine
 
-(1) Menetluskulude väljamõistmiseks esitatakse kohtule enne kohtuvaidlusi menetluskulude nimekiri ja kuludokumendid. Kuludokumendid, mis seonduvad osalemisega kohtuistungil, kus lõpetati asja arutamine, samuti selliste kulude nimekiri, esitatakse kohtule hiljemalt kolme tööpäeva jooksul pärast istungi lõppu. Kirjalikus menetluses esitatakse menetluskulude nimekiri ja kuludokumendid kohtu poolt määratud tähtaja jooksul. Kuludokumentide ja menetluskulude nimekirja esitamata jätmise korral menetluskulusid välja ei mõisteta.
+(1) Menetluskulude väljamõistmiseks esitab menetlusosaline kohtule menetluskulude nimekirja ja kuludokumendid kolme tööpäeva jooksul arvates kohtuistungist, kus lõpetati asja arutamine, või haldusasja kirjalikus menetluses läbivaatamise korral kohtu määratud tähtpäevaks. Menetluskulude nimekirja ja kuludokumentide esitamata jätmise korral menetluskulu välja ei mõisteta. Teistel menetlusosalistel on võimalik kolme tööpäeva jooksul menetluskulude nimekirja ja kuludokumentide neile kättetoimetamisest arvates esitada nende kohta oma seisukoht, kui kohus ei määra teistsugust tähtaega.
 
 (1¹) Käesoleva seadustiku § 103 lõike 1 punktis 1 nimetatud kulud on väljamõistetavad, kui menetlusosalisel on tekkinud kulude kandmise kohustus.
+
+(1²) Kui kohus tegi otsuse käesoleva seadustiku § 122 lõike 5 alusel, andmata menetlusosalistele võimalust menetluskulude nimekirja ja kuludokumente esitada, on menetlusosalistel õigus esitada menetluskulude kohta täiendava otsuse tegemise taotlus § 170 lõike 5 kohaselt. Taotlusele tuleb lisada menetluskulude nimekiri ja kuludokumendid.
 
 (2) Asja menetlenud kohus esitab menetluskulude jaotuse menetlusosaliste vahel ja mõistab menetluskulud välja kohtuotsuses või menetlust lõpetavas määruses. Asja järgmisena menetleva kohtu lahendis esitatakse kogu seni kantud menetluskulude jaotus.
 

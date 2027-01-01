@@ -8,7 +8,7 @@
 
 - 3) dokumenti ei õnnestu kätte toimetada seetõttu, et kättetoimetamise kohaks on eksterritoriaalse isiku eluruum.
 
-(1¹) Olenemata käesoleva paragrahvi lõikes 1 sätestatust, võib juriidilisest isikust menetlusosalisele kohtu määruse alusel toimetada menetlusdokumendi kätte avalikult, kui elektrooniline kättetoimetamine ja juriidilise isiku kohta peetavasse registrisse kantud postiaadressil tähitud kirjaga kättetoimetamine ei ole tulemust andnud. Kui juriidiline isik on esitanud registripidajale äriregistri seaduse §-s 24 sätestatud isiku Eesti aadressi, tuleb enne menetlusdokumendi avalikult kättetoimetamist üritada dokumenti kätte toimetada ka sellel aadressil.
+(1¹) Olenemata käesoleva paragrahvi lõikes 1 sätestatust, võib juriidilisest isikust menetlusosalisele kohtu määruse alusel toimetada menetlusdokumendi kätte avalikult, kui elektrooniline kättetoimetamine, muu hulgas esindajatele kättetoimetamine, ja juriidilise isiku kohta peetavasse registrisse kantud postiaadressil tähitud kirjaga kättetoimetamine ei ole tulemust andnud. Kui juriidiline isik on esitanud registripidajale äriregistri seaduse §-s 24 sätestatud isiku Eesti aadressi, tuleb enne menetlusdokumendi avalikult kättetoimetamist üritada dokumenti kätte toimetada ka sellel aadressil.
 
 (1²) Olenemata käesoleva paragrahvi lõikes 1 sätestatust, võib maksekäsu kiirmenetluse üleminekul hagimenetluseks käesoleva seadustiku § 486 lõike 1 punktis 2 sätestatu kohaselt kohtu määruse alusel toimetada hagiavalduse kätte avalikult, kui makseettepaneku koostanud kohus on makseettepanekut võlgnikule kätte toimetades täitnud käesoleva paragrahvi lõike 1 punktis 1 sätestatud avaliku kättetoimetamise eeldused.
 

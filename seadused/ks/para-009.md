@@ -12,8 +12,16 @@
 
 - 4) Tartu Maakohus.
 
-(2¹) Maakohtul on üks või mitu kohtumaja.
+(2¹) Maakohtul on üks või mitu kohtumaja:
 
-(3) Kohtumajad asuvad maakohtu tööpiirkonnas. Kohtumajade täpsed asukohad määrab valdkonna eest vastutav minister. Iga kohtumaja asukoht on ka maakohtu asukohaks.
+- 1) Harju Maakohtu kohtumaja asub Tallinnas;
 
-(4) Maakohtu struktuuri ja kohtuteenistujate koosseisu kinnitab kohtudirektor, välja arvatud õigusemõistmise funktsiooni teostamisega seotud osas. Selles osas kinnitab struktuuri ja kohtuteenistujate koosseisu kohtu esimees. Struktuuri ja kohtuteenistujate koosseisu kinnitamisel lähtutakse käesoleva seaduse §-s 43 sätestatust.
+- 2) Viru Maakohtu kohtumajad asuvad Jõhvis, Narvas ja Rakveres;
+
+- 3) Pärnu Maakohtu kohtumajad asuvad Haapsalus, Kuressaares, Kärdlas, Paides, Pärnus ja Raplas;
+
+- 4) Tartu Maakohtu kohtumajad asuvad Jõgeval, Tartus, Valgas, Viljandis ja Võrus.
+
+(3) Kohtumajad asuvad maakohtu tööpiirkonnas. Kohtumajade täpsed asukohad kehtestab kohtute nõukogu. Iga kohtumaja asukoht on ka maakohtu asukohaks.
+
+(4) [Kehtetu]

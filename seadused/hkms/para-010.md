@@ -2,7 +2,7 @@
 
 (1) Kui kohus teeb pärast kaebuse esitamist kindlaks, et haldusasi ei allu sellele kohtule, teeb kohus määruse asja üleandmiseks kohtualluvuse järgi. Kui asi võiks alluda mitmele kohtule, annab kohus asja üle ühele neist kaebaja valikul. Sellise määruse peale võib esitada määruskaebuse ringkonnakohtule. Määruskaebuse kohta tehtud ringkonnakohtu määrus ei ole edasi kaevatav.
 
-(2) Kohus annab asja üle pärast määruse jõustumist. Üleandev kohus võib teha edasilükkamatud menetlustoimingud, eelkõige esialgse õiguskaitse määruse.
+(2) Käesoleva paragrahvi lõikes 1 nimetatud määrus kuulub viivitamata täitmisele. Üleandev kohus võib enne üleandmise määruse tegemist või sellega koos teha edasilükkamatuid menetlustoiminguid, eelkõige esialgse õiguskaitse määruse.
 
 (3) Ühest kohtust teise antud asja peab lahendama kohus, kellele asi üle anti. Alluvusvaidlused kohtute vahel ei ole lubatud.
 

@@ -23,3 +23,5 @@
 (4) Eelmenetluses kontrollib kohus ka hagi menetlusse võtmise õigsust ja menetluse lubatavuse eeldusi.
 
 (5) Eelmenetluses võib asja lahendada seaduses ettenähtud juhul.
+
+(6) Eelmenetluses selgitab kohus asja lahendamisel kohalduvaid õigusnorme ja poolte tõendamiskoormist, selgitab välja asjas tähendust omavad vaidlusalused asjaolud ning annab pooltele tähtaja nende kohta tõendite esitamiseks. Kohus selgitab pooltele üheselt arusaadavalt, millal eelmenetlus lõpeb ja uusi väiteid ega tõendeid enam esitada ei saa.

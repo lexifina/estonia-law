@@ -12,6 +12,8 @@
 
 (3) Ringkonnakohus lahendab asja kolmeliikmelises koosseisus.
 
+(3¹) Ringkonnakohtu esimehel on õigus apellatsiooni korras asja arutamisele kaasata kohtukoosseisu sama kohturingkonna halduskohtunik tema nõusolekul. Kaasatud kohtunik ei või olla asjas eesistuja ega ettekandja.
+
 (4) Riigikohtus lahendab asja halduskolleegium vähemalt kolmeliikmelises koosseisus, erikogu või üldkogu.
 
 (5) Kui asja menetluse käigus kohtukoosseis muutub, alustatakse asja läbivaatamist algusest peale. Eelmise kohtukoosseisu poolt tehtud menetlustoiminguid ei pea uus koosseis kordama, kui pool või kolmas isik seda ei taotle.

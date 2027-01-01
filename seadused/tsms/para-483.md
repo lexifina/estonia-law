@@ -1,6 +1,6 @@
 # § 483. Avalduse lahendamine
 
-(1) Kohus lahendab maksekäsu kiirmenetluse avalduse selle saamisest alates kümne tööpäeva jooksul.
+(1) Kohus lahendab maksekäsu kiirmenetluse avalduse selle saamisest alates kümne tööpäeva jooksul. Kui avalduses nõutakse tarbijakrediidilepingust tulenevat nõuet, lahendab kohus maksekäsu kiirmenetluse avalduse selle saamisest alates kahekümne tööpäeva jooksul.
 
 (1¹) Maksekäsu kiirmenetlusele ei kohaldata käesolevas seadustikus menetluse peatamise kohta sätestatut.
 

@@ -6,7 +6,7 @@
 
 (2) Menetlusosalist esindava töötajaga seotud kuludest hüvitatakse üksnes sõidukulud. Nõustaja kulusid ei hüvitata.
 
-(3) Mitmele lepingulisele esindajale tehtud kulutused hüvitatakse, kui need on tingitud asja keerukusest või esindaja vahetamise vajadusest.
+(3) [Kehtetu]
 
 (3¹) [Kehtetu]
 

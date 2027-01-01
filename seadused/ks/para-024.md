@@ -12,15 +12,15 @@
 
 (3³) Ringkonnakohtute esimehed korraldavad kohtujuristide osalemist kohtunike järelkasvu kavas.
 
-(4) Kohtu esimehe võib valdkonna eest vastutav minister kooskõlastatult Riigikohtu üldkoguga teenistusest enne tähtaja lõppemist vabastada:
+(4) Kohtute nõukogu võib kohtu esimehe enne tähtaja lõppemist kohtu esimehe ülesannetest vabastada:
 
 - 1) tema enda soovil;
 
-- 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata;
+- 2) kui ta on süüliselt jätnud oma ülesanded olulisel määral täitmata või tema töös esinevad tõsised organisatsioonilised puudujäägid;
 
 - 3) tema valimisel või nimetamisel rahvusvahelise kohtuinstitutsiooni kohtunikuks (§ 58⁴) või Euroopa Prokuratuuri peaprokuröriks, Euroopa prokuröriks või Euroopa delegaatprokuröriks.
 
-(5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab valdkonna eest vastutav minister ära kohtu üldkogu arvamuse.
+(5) Käesoleva paragrahvi lõike 4 punktis 2 nimetatud juhul kuulab kohtute nõukogu ära kohtu üldkogu arvamuse.
 
 (6) [Kehtetu]
 

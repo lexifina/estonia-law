@@ -20,7 +20,7 @@
 
 - 7) apellatsioonkaebus ei vasta käesoleva seadustiku §-s 182 sätestatud nõuetele.
 
-(3¹) Ringkonnakohus võib apellatsioonkaebuse tagastada, kui seadus võimaldab asja läbi vaadata lihtmenetluses ning asjaoludest tulenevalt on apellatsioonkaebuse rahuldamine ebatõenäoline.
+(3¹) Ringkonnakohus võib apellatsioonkaebuse kokkuvõtlikult põhjendatud määrusega tagastada, kui asjaoludest tulenevalt on apellatsioonkaebuse rahuldamine ebatõenäoline või kui selle menetlemisega ei ole võimalik saavutada apellatsioonkaebuse eesmärki. Ringkonnakohus ei pea määrust põhjendama lihtmenetluses, kui ringkonnakohus järgib halduskohtu otsuse põhjendusi, need põhjendused on ammendavad ja ringkonnakohus märgib oma määruses, et ta nõustub halduskohtu otsuse põhjendustega.
 
 (4) Kui apellatsioonkaebuse menetlusse võtmist takistava puuduse saab ilmselt kõrvaldada, jätab kohus määrusega apellatsioonkaebuse käiguta ja annab apellandile mõistliku tähtaja puuduse kõrvaldamiseks. Kui apellant jätab kohtu nõudmise tähtpäevaks täitmata, tagastab kohus apellatsioonkaebuse määrusega apellandile.
 

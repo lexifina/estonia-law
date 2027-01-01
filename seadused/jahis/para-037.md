@@ -10,4 +10,4 @@
 
 (3) Isiku jahitunnistuse kehtivus peatub tähtajatult, kui tunnistuse saanud isiku suhtes on jõustunud täitemenetluse seadustiku § 177² lõike 1 punkti 1 alusel tehtud jahipidamisõiguse peatamise kohtumäärus.
 
-(4) Isiku jahitunnistuse kehtivus peatatakse tähtajatult, kui halduskohus on andnud kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 sätestatud taotluse alusel selleks loa ja halduskohtu määrusest ei tulene teisiti. Jahitunnistuse peatamise otsuse tegemisel lähtub Keskkonnaamet Kaitseressursside Ameti, Kaitseväe või halduskohtu poolt isiku ärakuulamisel kogutud andmetest, kui lisaandmete saamine ei ole vajalik.
+(4) Jahitunnistuse kehtivus peatatakse isikul, kelle suhtes on Kaitseressursside Amet või Kaitsevägi teinud kaitseväeteenistuse seaduse § 33¹ lõike 5 või § 71¹ lõike 5 alusel otsuse jahitunnistuse peatamise kohta.

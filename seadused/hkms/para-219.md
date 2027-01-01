@@ -1,6 +1,6 @@
 # § 219. Kassatsioonkaebuse menetlusse võtmise otsustamine
 
-(1) Pärast kassatsioonimenetluse vastaspoolele ja kolmandale isikule kassatsioonkaebusele vastamiseks antud tähtaja möödumist otsustab Riigikohus kolmeliikmelises koosseisus kassatsioonkaebuse menetlusse võtmise, menetlusosalisi välja kutsumata.
+(1) Riigikohus otsustab kassatsioonkaebuse menetlusse võtmise kolmeliikmelises koosseisus ja menetlusosalisi välja kutsumata.
 
 (2) Kui Riigikohtule on selge kassatsioonkaebuse menetlusse võtmise põhjendatus või põhjendamatus, võib Riigikohus kassatsioonkaebuse menetlusse võtmise otsustada ka kassatsioonkaebust teistele menetlusosalistele saatmata või enne kassatsioonkaebusele vastamiseks antud tähtaja möödumist.
 

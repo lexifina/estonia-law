@@ -1,6 +1,6 @@
 # § 266. Kohtuistungi juhtimine ja kohtuistungi kord
 
-(1) Kohtuistungit juhib kohtunik, käesoleva seadustiku § 18 lõikes 1 nimetatud kriminaalasjades eesistuja. Kohus tagab ausa kohtumenetluse põhimõtete järgimise ja menetlusosaliste õiguste kaitse ning ei luba menetlusosalistel kohut eksitada ega menetlusõigusi kuritarvitada. Muu hulgas võib kohtunik:
+(1) Kohtuistungit juhib kohtunik. Kohus tagab ausa kohtumenetluse põhimõtete järgimise ja menetlusosaliste õiguste kaitse ning ei luba menetlusosalistel kohut eksitada ega menetlusõigusi kuritarvitada. Muu hulgas võib kohtunik:
 
 - 1) nõuda pooltelt kohtulikul arutamisel tekkinud küsimustes kirjalikke seisukohti, andes nende esitamiseks vajaduse korral tähtaja ja kehtestades vajaduse korral mahupiirangu;
 

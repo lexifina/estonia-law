@@ -20,6 +20,6 @@
 
 (10) Arestialusele ei avata vanglasisest isikuarvet ega kohaldata käesoleva seaduse §-s 48 sätestatud sisseostude tegemise võimalust. Kainenema toimetatud joobeseisundis isikule ei võimaldata interneti kasutamist.
 
-(11) Arestialuse tervishoiu korraldamisel ja talle tervishoiuteenuste osutamisel lähtutakse käesoleva seaduse §-dest 49 ja 52 ning nende alusel kehtestatud õigusaktidest.
+(11) Arestialuse tervishoiu korraldamisel ja talle tervishoiuteenuste osutamisel lähtutakse käesoleva seaduse §-dest 49 ja 52 ning nende alusel kehtestatud õigusaktidest. Arestialusele tervishoiuteenuse osutamisega seotud vaidluse lahendamisel lähtutakse käesoleva seaduse §-st 53¹.
 
 (12) Arestimajas aresti kandvale arestialusele avatakse isiklik toimik, kui seda ei ole varem tehtud.

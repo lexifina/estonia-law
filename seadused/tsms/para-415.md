@@ -8,4 +8,4 @@
 
 - 3) tagaseljaotsust ei võinud seaduse kohaselt teha.
 
-(2) Kaja võib esitada tagaseljaotsuse kättetoimetamisest alates 30 päeva jooksul. Kui tagaseljaotsus toimetatakse kätte avalikult, võib kaja esitada 30 päeva jooksul alates päevast, kui kostja sai tagaseljaotsusest või selle täitmiseks algatatud täitemenetlusest teada.
+(2) Kaja võib esitada tagaseljaotsuse kättetoimetamisest alates 30 päeva jooksul.

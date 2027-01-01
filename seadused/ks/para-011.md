@@ -1,3 +1,5 @@
 # § 11. Maakohtu kohtunike arv
 
-Maakohtu kohtunike arvu ja jagunemise kohtumajade vahel määrab valdkonna eest vastutav minister, kuulanud ära maakohtu esimehe ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda kohus kuulub.
+(1) Maakohtutes kokku on 164 kohtuniku ametikohta.
+
+(2) Maakohtu kohtunike arvulise jagunemise maakohtute ja kohtumajade vahel otsustab kohtute nõukogu, arvestades korrakohase õigusemõistmise vajadust ja tagades isikutele õigusemõistmise kättesaadavuse ning kuulanud ära maa- ja ringkonnakohtute esimeeste arvamuse.

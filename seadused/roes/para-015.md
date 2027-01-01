@@ -10,9 +10,9 @@
 
 (4) Vajaduse korral määrab kohus, prokuratuur või uurimisasutus riigi õigusabi osutamiseks tähtaja.
 
-(5) Riigi õigusabi andmise määruses määratakse kindlaks käesoleva seaduse § 8 kohane riigi õigusabi andmise viis ja riigi õigusabi saaja hüvitamiskohustus vastavalt §-le 16. Määruse ärakiri saadetakse Eesti Advokatuurile (edaspidi ka advokatuur).
+(5) Riigi õigusabi andmise määruses määratakse kindlaks käesoleva seaduse § 8 kohane riigi õigusabi andmise viis ja §-s 16 sätestatud riigi õigusabi saaja hüvitamiskohustus. Määrus saadetakse Eesti Advokatuurile (edaspidi advokatuur) riigi õigusabi infosüsteemi e-toimiku menetlemise infosüsteemi (edaspidi e-toimiku süsteem) kaudu. Määrus loetakse kättetoimetatuks, kui advokatuur kinnitab riigi õigusabi infosüsteemis selle vastuvõtmist. Määruse võib advokatuurile muul viisil saata üksnes mõjuval põhjusel. Mõjuvad põhjused on sätestatud käesoleva paragrahvi lõike 5¹ alusel kehtestatud määruses.
 
-(5¹) Advokatuurile riigi õigusabi andmise määruse e-toimiku menetlemise infosüsteemi (edaspidi e-toimiku süsteem) kaudu saatmise korra kehtestab valdkonna eest vastutav minister määrusega.
+(5¹) Advokatuurile riigi õigusabi andmise määruse e-toimiku süsteemi kaudu saatmise korra kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Uurimisasutus ja prokuratuur esitavad iga aasta 1. aprilliks valdkonna eest vastutavale ministrile aruande eelmisel kalendriaastal riigi õigusabi andmise kohta. Aruande vormi kinnitab valdkonna eest vastutav minister määrusega.
 

@@ -42,7 +42,7 @@
 
 - 1¹) alaealine või tema riigi õigusabi korras määratud advokaat määruskaebuse esitamisel asjas, milles alaealisele on antud riigi õigusabi;
 
-- 2) pensioni või toetuse taotleja pensioni- või toetussummade ebaõige maksmise ja maksmata jätmise asjas;
+- 2) sotsiaalkaitsehüvitise taotleja hüvitissumma ebaõige maksmise või maksmata jätmise asjas või mitterahalise hüvitise andmise või andmata jätmise asjas;
 
 - 3) füüsiline isik valimiskomisjoni otsuse peale kaebuse esitamisel;
 
@@ -50,10 +50,12 @@
 
 - 5) maksuhaldur pankrotiavalduse või maksejõuetusavalduse või muu pankrotimenetlusega seotud avalduse esitamisel ja maksusumma määramise asjas;
 
-- 5¹) pankrotihaldur tagasivõitmise hagi esitamisel;
+- 5¹) pankrotihaldur tagasivõitmise hagi ja sellega seotud hagi tagamise avalduse esitamisel ning pankrotihaldur pankrotivõlgniku eest ja nimel hagi ja sellega seotud hagi tagamise avalduse esitamisel pankrotimenetluses, mida viiakse läbi pankrotiseaduse § 192¹² alusel;
 
 - 6) Riigi Tugiteenuste Keskus maareformi seadusest tulenevate hüpoteegipidaja ülesannete täitmise korras hagi esitamisel riigi kasuks seatud hüpoteegi asjas;
 
 - 7) kohtutäitur kohtule täitemenetluse seadustiku alusel täitemenetluse läbiviimisega seotud avalduse ning tsiviilkohtumenetluse seadustiku § 599 alusel täitemenetlusega seotud määruskaebuse esitamisel;
 
-- 8) Eesti Vabariik kui kannatanu tsiviilhagi või avalik-õigusliku nõudeavalduse esitamisel kohtumenetluses.
+- 8) Eesti Vabariik kui kannatanu tsiviilhagi või avalik-õigusliku nõudeavalduse esitamisel kohtumenetluses;
+
+- 9) rahvusvahelise kaitse taotleja rahvusvahelise kaitse menetluses tehtud otsuse peale kaebuse esitamisel.

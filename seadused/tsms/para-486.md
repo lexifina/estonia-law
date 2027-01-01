@@ -10,7 +10,7 @@
 
 (2) Hagi loetakse hagimenetluse tähenduses esitatuks alates maksekäsu kiirmenetluse avalduse esitamisest.
 
-(3) Korteriomandi ja kaasomandi asjas jätkatakse hagita menetlust, kui avaldaja ei ole taotlenud menetluse lõpetamist.
+(3) [Kehtetu]
 
 (4) Kohus menetleb kompromissilepingut käesoleva seadustiku §-des 430 ja 431 sätestatu kohaselt enne asja hagimenetluses menetlemise alustamist. Kui kohus kompromissi ei kinnita, jätkab ta asja menetlemist hagimenetluses käesoleva seadustiku §-s 487 sätestatu kohaselt.
 

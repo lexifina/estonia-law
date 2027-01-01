@@ -4,7 +4,7 @@
 
 (1¹) Valdkonna eest vastutav minister võib määrusega kehtestada kohtukordnikele erivahendi ja relva väljastamise ja tagastamise ning relva kandmise korra.
 
-(2) Kutsete ja teadete kättetoimetamise eest makstakse kordnikule lisatasu. Lisatasu määrad kehtestab valdkonna eest vastutav minister.
+(2) [Kehtetu]
 
 (3) Kohtukordnikule hüvitatakse ametiülesannete täitmisel ühissõiduki kasutamisest tekkivad sõidukulud.
 

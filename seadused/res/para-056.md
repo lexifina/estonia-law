@@ -16,7 +16,7 @@
 
 (2²) Ministril on õigus muuta riigieelarvega kindlaks määratud ministeeriumi valitsemisala piirmääraga vahendite riigiasutuste või nende gruppide eelarve liigendust ja programmi tegevuse majandusliku sisu detailset liigendust, ületamata valitsemisala programmi tegevuse piirmääraga vahendite muutmiseks riigieelarves sätestatud ulatust ja tingimusi.
 
-(2³) Põhiseaduslikul institutsioonil on õigus muuta riigieelarvega kindlaks määratud piirmääraga vahendite käesoleva seaduse § 26 lõike 5¹ kohaselt esitatud majandusliku sisu liigendust selle kogumahtu muutmata.
+(2³) Põhiseaduslikul institutsioonil on õigus muuta riigieelarvega kindlaks määratud piirmääraga vahendite käesoleva seaduse § 26 lõike 5¹ kohaselt esitatud administratiivset ja majandusliku sisu liigendust selle kogumahtu muutmata.
 
 (2⁴) Ministeerium ja põhiseaduslik institutsioon teavitavad viivitamata Riigikogu rahanduskomisjoni käesoleva paragrahvi lõigete 2² ja 2³ kohaselt tehtud eelarvemuudatustest ning nende põhjendustest.
 

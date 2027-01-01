@@ -1,6 +1,6 @@
 # § 86. Muud sotsiaaltagatised
 
-(1) Kohtu likvideerimise või kohtumaja sulgemise või kohtunike arvu vähendamise tõttu ametist vabastatud kohtunikule makstakse hüvitisena viimase ametikoha kuue kuu ametipalk.
+(1) Kohtu likvideerimise või kohtumaja sulgemise tõttu ametist vabastatud kohtunikule makstakse hüvitisena viimase ametikoha kuue kuu ametipalk.
 
 (2) Hüvitist ei maksta kohtu esimehele, kes pärast kohtu esimehe ametikohalt vabastamist jätkab töötamist kohtunikuna.
 

@@ -20,7 +20,7 @@
 
 - 7) juriidilise isiku aktsionäri või osaniku, nõukogu või juhatuse liikme või juriidilise isiku juhtimise üle valitsevat mõju omava muu isiku suhtes esineb käesoleva seaduse § 40 lõike 1 punktides 5‒9 nimetatud asjaolu;
 
-- 8) loa omaja ei osale kutsealusena Kaitseressursside Ametis terviseseisundi hindamisel, ei asu ajateenistusse või eirab reservteenistusse ilmumise kohustust;
+- 8) [Kehtetu]
 
 - 9) loa omaja ei vasta käesoleva seaduse § 29 lõikes 2–3 või § 31 lõike 1 punktis 2, 2¹ või 7 sätestatud nõudele.
 
@@ -34,13 +34,13 @@
 
 (1⁵) Politsei- ja Piirivalveamet võib peatada juriidilise isiku soetamisloa või relvaloa kehtivuse käesoleva seaduse § 40 lõike 1¹ punktides 1‒4 sätestatud juhul.
 
-(1⁶) Käesoleva paragrahvi lõike 1 punktis 8 nimetatud juhtudel soetamisloa ja relvaloa kehtivus peatatakse, kui halduskohus on kaitseväeteenistuse seaduse § 33¹ lõikes 5 või § 71¹ lõikes 5 sätestatud taotluse alusel andnud loa peatada soetamisloa ja relvaloa kehtivus.
+(1⁶) [Kehtetu]
 
 (2) Soetamisloa või relvaloa kehtivuse peatatus lõpetatakse peatamise aluseks olnud asjaolude äralangemisel või loa kehtetuks tunnistamisel käesoleva paragrahvi lõikes 3 sätestatud korras.
 
 (2¹) Täitemenetluse seadustiku § 177² lõike 1 punktis 3 sätestatud relvaloa kehtivuse peatatus lõpeb, kui isiku suhtes on jõustunud täitemenetluse seadustiku § 177⁵ lõike 1 alusel tehtud kohtumäärus.
 
-(2²) Politsei- ja Piirivalveamet lõpetab käesoleva paragrahvi lõikes 1⁶ nimetatud soetamisloa ja relvaloa kehtivuse peatamise, kui peatamise alused on ära langenud ja Kaitseressursside Amet või Kaitsevägi on sellest Politsei- ja Piirivalveametit teavitanud ning halduskohtu määrusest ei tulene teisiti.
+(2²) [Kehtetu]
 
 (3) Politsei- ja Piirivalveamet tunnistab soetamisloa või relvaloa kehtetuks, kui:
 

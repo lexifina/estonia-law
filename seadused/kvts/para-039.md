@@ -14,7 +14,7 @@
 
 - 6) on kantud tervishoiukorralduse infosüsteemi arsti või õena ja on läbi teinud Kaitseväe nõuetele vastava väljaõppe;
 
-- 7) on nimetatud kohtunikuks ning kelle vabastamise ettepaneku on teinud kohtute haldamise nõukoda.
+- 7) on nimetatud kohtunikuks ning kelle vabastamise ettepaneku on teinud kohtute nõukogu.
 
 (2) Käesoleva paragrahvi lõike 1 punktides 2–4 ja 6 sätestatud asjaolude ilmnemisel loetakse kutsealune ajateenistusse asumisest vabastatuks ja Kaitseressursside Amet märgib tema andmed kaitseväekohustuslaste registris reservis oleva isiku andmetena.
 

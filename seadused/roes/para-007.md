@@ -8,7 +8,7 @@
 
 - 3) taotlejal on võimalik kulud õigusteenusele kanda oma olemasoleva ja suuremate raskusteta müüdava vara arvel, välja arvatud käesoleva seaduse § 14 lõikes 2 nimetatud vara;
 
-- 4) kulud õigusteenusele ei ületa eeldatavasti taotleja kahekordset keskmist ühe kuu sissetulekut, mis on arvutatud taotluse esitamisele eelnenud nelja kuu keskmise kuusissetuleku alusel ning millest on maha arvatud maksud ja sundkindlustuse maksed ning seadusest tulenevate ülalpidamiskohustuste täitmiseks ettenähtud summa, samuti mõistlikud eluaseme- ja transpordikulud;
+- 4) kulud õigusteenusele ei ületa eeldatavasti taotleja kolmekordset keskmist ühe kuu sissetulekut, mis on arvutatud taotluse esitamisele eelnenud nelja kuu keskmise kuusissetuleku alusel ning millest on maha arvatud maksud ja sundkindlustuse maksed ning seadusest tulenevate ülalpidamiskohustuste täitmiseks ettenähtud summa, samuti mõistlikud eluaseme- ja transpordikulud;
 
 - 5) asjaoludest tulenevalt on taotleja võimalus oma õiguse kaitseks ilmselt vähene;
 

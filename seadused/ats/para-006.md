@@ -14,7 +14,7 @@
 
 - 5) Õiguskantsleri Kantselei;
 
-- 6) kohus;
+- 6) kohtuasutus;
 
 - 7) soolise võrdõiguslikkuse ja võrdse kohtlemise voliniku kantselei.
 

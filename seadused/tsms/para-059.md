@@ -16,6 +16,6 @@
 
 (5¹) Menetlusosalise või tema esindaja poolt toimikuga tutvumise kohta tehakse toimikusse märge.
 
-(5²) Riigisaladust ja salastatud välisteavet hoitakse asja menetlevas kohtus toimikust eraldi ümbrikus või köites riigisaladuse ja salastatud välisteabe ning salastatud teabekandja töötlemisele esitatavate nõuete kohaselt. Menetlusosalise või tema esindaja taotlusel esitatakse talle riigisaladuse ja salastatud välisteabe seaduse ning riigisaladuse ja salastatud välisteabe kaitse korra kohaselt tutvumiseks asjas tõendina kasutatav riigisaladust või salastatud välisteavet sisaldav teabekandja. Sellise teabekandja tutvustamise kohta tehakse märge kohtuasja andmete juurde kohtute infosüsteemi.
+(5²) Riigisaladust ja salastatud välisteavet töödeldakse riigisaladuse ja salastatud välisteabe seaduses ning selle alusel kehtestatud õigusaktides sätestatud korras. Menetlusosalise või tema esindaja taotlusel esitatakse talle riigisaladuse ja salastatud välisteabe seaduse ning riigisaladuse ja salastatud välisteabe kaitse korra kohaselt tutvumiseks asjas tõendina kasutatav riigisaladust või salastatud välisteavet sisaldav teabekandja. Sellise teabekandja tutvustamise kohta tehakse märge kohtuasja andmete juurde kohtute infosüsteemi. Riigisaladust ja salastatud välisteavet hoitakse asja menetlevas kohtus, kui kohus ei määra teisiti.
 
 (6) Tutvumisloa andmisest keeldumise kohta teeb määruse kohtunik või kohtunikuabi. Määruse peale võib esitada määruskaebuse. Määruskaebuse kohta tehtud ringkonnakohtu määruse peale ei saa Riigikohtule edasi kaevata.

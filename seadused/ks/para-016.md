@@ -8,4 +8,4 @@
 
 (3) [Kehtetu]
 
-(4) Registriosakonna koosseisu kuuluvad kohtunikuabid, registrisekretärid ja muud kohtuteenistujad. Kohtudirektor määrab registriosakonna kohtunikuabide seast registriosakonna juhataja.
+(4) Registriosakonna koosseisu kuuluvad kohtunikuabid, registrisekretärid ja muud kohtuteenistujad. Kohtu esimees määrab kohtunikuabide seast registriosakonna juhataja.

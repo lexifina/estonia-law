@@ -1,3 +1,5 @@
 # § 114¹. Kohtunikuabide arv
 
-Kohtunikuabide arvu määrab valdkonna eest vastutav minister, kuulanud ära maakohtu esimehe arvamuse.
+(1) Kohtunikuabide koguarvu kehtestab valdkonna eest vastutav minister määrusega kohtute nõukogu ettepanekul.
+
+(2) Kohtunikuabide jagunemise kohtute vahel otsustab kohtute nõukogu, kuulanud ära maakohtute esimeeste arvamuse.

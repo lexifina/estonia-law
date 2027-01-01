@@ -8,7 +8,9 @@
 
 (4) Kui ringkonnakohus jätab halduskohtu otsuse muutmata ja järgib halduskohtu otsuse põhjendusi, ei pea ringkonnakohus oma otsust põhjendama. Ringkonnakohus peab sel juhul märkima, et nõustub halduskohtu otsuse põhjendusega.
 
-(5) Ringkonnakohus võib lihtmenetluses teha otsuse ilma kirjeldava ja põhjendava osata, kui on täidetud kõik järgmised tingimused:
+(4¹) Ringkonnakohus võib otsuse teha ilma kirjeldava osata.
+
+(5) Ringkonnakohus võib lihtmenetluses teha otsuse ilma põhjendava osata, kui on täidetud kõik järgmised tingimused:
 
 - 1) apellatsioonkaebus jääb rahuldamata;
 

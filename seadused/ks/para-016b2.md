@@ -4,6 +4,6 @@
 
 (2) Pärnu Maakohtus on eestkoste järelevalve osakond.
 
-(3) Pärnu Maakohtu esimees nimetab Pärnu Maakohtu tsiviilosakonna koosseisu kuuluvate kohtunike seast neljaks aastaks eestkoste järelevalve osakonna juhataja. Osakonnajuhatajale kohaldatakse käesoleva seaduse § 12² lõigetes 3 ja 4 sätestatut.
+(3) Pärnu Maakohtu esimees nimetab Pärnu Maakohtu tsiviilvaldkonna koosseisu kuuluvate kohtunike seast neljaks aastaks eestkoste järelevalve osakonna juhataja. Osakonnajuhatajale kohaldatakse käesoleva seaduse § 12² lõigetes 3 ja 4 sätestatut.
 
-(4) Eestkoste järelevalve osakonna kodukorra kinnitab Pärnu Maakohtu esimees, kuulanud ära maakohtute esimeeste arvamuse.
+(4) Eestkoste järelevalve osakonna kodukorra kinnitab Pärnu Maakohtu eestseisus, kuulanud ära maakohtute esimeeste arvamuse.

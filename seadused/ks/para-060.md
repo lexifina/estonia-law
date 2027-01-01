@@ -10,12 +10,14 @@
 
 - 4) kohtunikuks nimetamise otsus;
 
+- 4¹) tagasisidevestluse kokkuvõte koos kohtuniku arvamusega tagasiside kohta;
+
 - 5) distsiplinaarkolleegiumi otsused;
 
 - 6) kohtunikuametist vabastamise või tagandamise otsus.
 
 (2) Isikutoimikusse võib lisada muid kohtuniku kutsetegevust kajastavaid dokumente.
 
-(3) Kohtuniku isikutoimiku pidamist korraldab Riigikohtu esimees.
+(3) Kohtuniku isikutoimiku pidamist korraldab Riigikohus.
 
 (4) [Kehtetu]

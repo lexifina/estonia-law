@@ -1,9 +1,11 @@
-# § 9¹. Maakohtu tsiviilosakond ja süüteoosakond
+# § 9¹. Maakohtu süüteovaldkond ja tsiviilvaldkond
 
-(1) Maakohtus on tsiviilosakond ja süüteoosakond. Osakonda kuulub vähemalt kuus kohtunikku. Kohtunike arvulise jaotuse osakondade vahel otsustab kohtu esimees.
+(1) Maakohtus on süüteovaldkond ja tsiviilvaldkond. Kohtunike arvulise jaotuse valdkondade vahel otsustab kohtu eestseisus.
 
-(2) Kohtunike spetsialiseerumise tagamiseks võib kohtu üldkogu otsustada, et kohtus on mitu tsiviil- või süüteoosakonda. Sellisel juhul nimetatakse osakond spetsialiseerumise järgi.
+(1¹) Süüteovaldkonnas on süüteoasjade osakond. Tsiviilvaldkonnas on tsiviilasjade osakond. Osakonda kuulub vähemalt kuus kohtunikku. Kohtunike arvulise jaotuse osakondade vahel otsustab kohtu eestseisus.
 
-(3) Iga kohtunik kuulub ühte osakonda. Kohtu üldkogu otsustab, millisesse osakonda kohtunik kuulub.
+(2) Kohtunike spetsialiseerumise tagamiseks võib kohtu eestseisus otsustada, et kohtus on mitu tsiviil- või süüteoasjade osakonda. Sellisel juhul nimetatakse osakond spetsialiseerumissuuna järgi.
 
-(4) Kohtuniku üleviimise ühest osakonnast teise otsustab kohtu esimees kohtuniku avalduse alusel, kuulanud ära kohtu üldkogu arvamuse.
+(3) Iga kohtunik kuulub ühte osakonda. Kohtu eestseisus otsustab, millisesse osakonda kohtunik kuulub.
+
+(4) Kohtuniku üleviimise ühest valdkonnast teise otsustab kohtu eestseisus kohtuniku avalduse alusel.

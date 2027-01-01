@@ -24,4 +24,4 @@
 
 (6) Võlausaldaja, kes on esitanud pankrotiavalduse, kuigi ta teadis või pidi teadma, et pankrotiavalduse esitamiseks puudub alus, peab hüvitama võlgnikule sellega tekitatud kahju.
 
-(7) Kui võlausaldaja soovib pankrotiavalduse läbivaatamist kohtuistungil, peab ta seda pankrotiavalduses märkima. Vastasel juhul loetakse, et ta on nõus asja lahendamisega kirjalikus menetluses.
+(7) Kui võlausaldaja soovib pankrotiavalduse läbivaatamist kohtuistungil, peab ta seda pankrotiavalduses taotlema. Vastasel juhul loetakse, et ta on nõus asja lahendamisega kirjalikus menetluses.

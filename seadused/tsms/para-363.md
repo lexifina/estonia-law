@@ -22,4 +22,6 @@
 
 (5) Abielulahutuse hagiavalduses märgitakse lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele ka abikaasade ühiste alaealiste laste nimed, sünniajad, kes lapsi ülal peab ja kasvatab, kelle juures lapsed elavad ning ettepanek vanemaõiguste ja laste kasvatamise edasiseks korraldamiseks.
 
+(5¹) Tõendeid tuleb hagiavaldusele lisada üksnes niivõrd, kuivõrd need on vajalikud hagiavalduse mõistmiseks, või üksnes juhul, kui võib eeldada mingi olulise asjaolu kostjapoolset vaidlustamist. Muus osas tuleb hagis nimetada tõendid, mida hageja oma väidete kinnitamiseks saab esitada, kui kostja neile väidetele vastu vaidleb.
+
 (6) Kui hageja või kostja on avalikku registrisse kantud juriidiline isik, lisatakse hagile registrikaardi ärakiri, registri väljavõte või registreerimistunnistus, kui kohtul ei ole võimalik registrist seda ise kontrollida. Muu juriidilise isiku kohta esitakse muud tõendid isiku olemasolu ja õigusvõime kohta.

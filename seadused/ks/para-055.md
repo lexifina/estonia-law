@@ -8,6 +8,6 @@
 
 (3¹) Esimese astme kohtu teenistuses olev kohtunik viiakse üle teise astme kohtu kohtunikuks Riigikohtu üldkogu otsusega. Kohtuniku volitused teise astme kohtus algavad Riigikohtu üldkogu otsuses märgitud kuupäevast.
 
-(4) Riigikohtu kohtuniku nimetab ametisse Riigikogu Riigikohtu esimehe ettepanekul. Riigikohtu esimees kuulab enne ära Riigikohtu üldkogu ja kohtute haldamise nõukoja arvamuse kandideerija kohta.
+(4) Riigikohtu kohtuniku nimetab ametisse Riigikogu Riigikohtu esimehe ettepanekul. Riigikohtu esimees kuulab enne ära Riigikohtu üldkogu ja kohtute nõukogu arvamuse kandideerija kohta.
 
 (5) Esimese astme kohtuniku nimetamisel teise astme kohtunikuks ei maksta talle tema kasutamata jäänud aegumata põhipuhkuse eest hüvitist ning puhkuse arvestus jätkub teise astme kohtus.

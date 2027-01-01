@@ -6,7 +6,7 @@
 
 (3) Riik korraldab oma raamatupidamist ja finantsaruandlust riigiraamatupidamiskohustuslaste kaudu.
 
-(4) Riigiraamatupidamiskohustuslaseks on iga ministeerium ja Riigikantselei oma valitsemis- ja haldusala ulatuses ning põhiseaduslikud institutsioonid – Riigikogu, Vabariigi President, Riigikontroll, õiguskantsler ja Riigikohus.
+(4) Riigiraamatupidamiskohustuslaseks on iga ministeerium ja Riigikantselei oma valitsemis- ja haldusala ulatuses ning põhiseaduslikud institutsioonid: Riigikogu, Vabariigi President, Riigikontroll, õiguskantsler ja Riigikohus ning esimese ja teise astme kohtute ning Kohtuhaldusteenistuse esindajana Kohtuhaldusteenistus kohtute grupi ulatuses.
 
 (5) Riigiraamatupidamiskohustuslase suhtes kohaldatakse käesolevas seaduses raamatupidamiskohustuslase kohta sätestatut, kui seaduses ei ole sätestatud teisiti.
 

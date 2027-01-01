@@ -1,6 +1,6 @@
 # § 315. Kohtuotsuse kuulutamine ja apellatsiooniõiguse selgitamine
 
-(1) Kohtuotsuse kuulutab kohtunik või käesoleva seadustiku § 18 lõigetes 1 ja 3 nimetatud juhul eesistuja käesoleva seadustiku § 304 kohaselt teatavaks tehtud ajal.
+(1) Kohtuotsuse kuulutab kohtunik käesoleva seadustiku § 304 kohaselt teatavaks tehtud ajal.
 
 (2) Kui süüdistatav ei valda kriminaalmenetluse keelt, tõlgitakse kohtuotsus talle pärast selle kuulutamist.
 
@@ -8,7 +8,7 @@
 
 (4) Kohus võib kohtuotsuse kuulutamisel kuulutada üksnes selle resolutiivosa, selgitades selle kuulutamisel suuliselt kohtuotsuse olulisemaid põhjendusi.
 
-(5) Pärast kohtuotsuse või selle resolutiivosa kuulutamist kohtunik või eesistuja:
+(5) Pärast kohtuotsuse või selle resolutiivosa kuulutamist kohtunik:
 
 - 1) teatab kohtuotsuse resolutiivosa kuulutades päeva, millal kohtuotsus on kohtumenetluse pooltele kohtus tutvumiseks kättesaadav, tehes sellekohase märke kohtuistungi protokolli;
 

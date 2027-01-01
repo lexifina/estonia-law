@@ -4,9 +4,9 @@
 
 (2) Menetlusosalisel on õigus tutvuda protokolliga ja esitada taotlus protokolli parandamiseks kolme tööpäeva jooksul, alates protokolli allkirjastamisest. Kohus teavitab menetlusosalisi protokolli allkirjastamise ajast ja edastab protokolli neile elektrooniliselt viivitamata pärast allkirjastamist, kui menetlusosalised on kohtule teatavaks teinud oma elektronposti aadressi.
 
-(3) Kui menetlusosaline esitab käesoleva paragrahvi lõikes 2 nimetatud juhul protokolli sisulise parandamise taotluse, küsib kohus selle kohta teiste menetlusosaliste seisukoha. Vajaduse korral korraldab kohus taotluse lahendamiseks kohtuistungi. Menetlusosalise istungilt puudumine ei takista taotluse lahendamist.
+(3) Kui menetlusosaline esitab käesoleva paragrahvi lõikes 2 nimetatud juhul protokolli sisulise parandamise taotluse, küsib kohus parandamise taotluse kohta teiste menetlusosaliste seisukoha üksnes juhul, kui protokollitud istungit või menetlustoimingut ei ole salvestatud.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud protokolli parandamise taotlusega nõustumise korral teeb kohus protokollis parandused. Vastuväited, millega kohus ei nõustu, kantakse protokolli või lisatakse protokollile.
+(4) Käesoleva paragrahvi lõikes 2 nimetatud protokolli parandamise taotlusega nõustumise korral teeb kohus protokollis parandused.
 
 (5) Kui protokolli sisu on salvestatud, võib isik, kelle ütlused salvestatakse, viivitamata salvestusega tutvuda ja esitada sellele vastuväiteid. Kui kohus vastuväitega nõustub, salvestatakse seletus, ütlus või vastus uues sõnastuses. Kui kohus vastuväitega ei nõustu, salvestatakse vastuväite sisu.
 

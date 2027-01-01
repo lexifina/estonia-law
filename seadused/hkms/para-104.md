@@ -16,11 +16,13 @@
 
 - 3) kui kohus jätab kaebuse läbi vaatamata, välja arvatud juhul, kui see toimub käesoleva seadustiku § 151 lõike 1 punkti 2 või 3 või lõike 2 alusel;
 
-- 4) kui kohus lõpetab menetluse käesoleva seadustiku § 152 lõike 1 punkti 2 või 4 alusel.
+- 4) kui kohus lõpetab menetluse käesoleva seadustiku § 152 lõike 1 punkti 2 või 4 alusel;
+
+- 5) kui pooled sõlmivad kompromissi.
 
 (6) Kui tasutud riigilõivu suurus ületab 50 eurot, tagastatakse pool asjas tasutud riigilõivust, kui:
 
-- 1) pooled sõlmivad kompromissi;
+- 1) [Kehtetu]
 
 - 2) kaebaja loobub kaebusest.
 

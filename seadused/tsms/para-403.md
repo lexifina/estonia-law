@@ -4,4 +4,4 @@
 
 (2) Pooled võivad käesoleva paragrahvi lõikes 1 nimetatud nõusoleku tagasi võtta üksnes menetlusliku olukorra olulisel muutumisel.
 
-(3) Kui pool ei ole kohtule teatanud, kas ta on nõus kirjaliku menetlusega, eeldatakse, et ta soovib asja läbivaatamist kohtuistungil.
+(3) Kui pool ei ole kohtule teatanud, kas ta on nõus kirjaliku menetlusega või soovib asja läbivaatamist kohtuistungil, eeldatakse, et ta on nõus ka kirjaliku menetlusega.

@@ -18,6 +18,8 @@
 
 - 7) kas tema arvates on võimalik asi lahendada kompromissiga või muul viisil kokkuleppel.
 
+(2¹) Tõendeid tuleb vastusele lisada üksnes niivõrd, kuivõrd need on vajalikud vastuse mõistmiseks või hageja väidete ümberlükkamiseks. Muus osas tuleb vastuses nimetada tõendid, mida kostja oma väidete kinnitamiseks võib esitada, kui hageja neile väidetele vastu vaidleb.
+
 (3) Kui kostjat esindab menetluses esindaja, tuleb vastuses märkida ka esindaja andmed. Kui kostja soovib menetluses kasutada tõlki, tuleb seda vastuses märkida ja võimaluse korral esitada tõlgi andmed.
 
 (4) Kui hagiavalduses märgitud kostja andmed on ebaõiged, peab kostja kohtule teatama õiged andmed.

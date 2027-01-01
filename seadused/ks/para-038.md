@@ -20,7 +20,7 @@
 
 - 6) [Kehtetu]
 
-- 7) valib koolitusnõukogu kohtunikest liikmed ja asendusliikmed;
+- 7) valib koolitusnõukogu kohtunikest liikmed;
 
 - 8) valib Eesti Advokatuuri aukohtu ja kutsesobivuskomisjoni, prokuröride konkursi- ja distsiplinaarkomisjoni, Notarite Koja aukohtu ning Kohtutäiturite ja Pankrotihaldurite Koja metoodikakomisjoni kohtunikest liikmed ja asendusliikmed;
 

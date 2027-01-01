@@ -18,6 +18,10 @@
 
 - 7) kohtu, kes võib kohtualluvuse järgi maksekäsu esemeks oleva nõude lahendada hagimenetluses, korteriomandist või kaasomandist tulenevas asjas aga hagita menetluses, andmed.
 
+(1¹) Kui maksekäsu kiirmenetluse avaldus on esitatud tarbijakrediidilepingust tulenevas nõudes, märgitakse see avalduses. Tarbijakrediidilepingust tuleneva nõude puhul esitatakse üksikasjalik ülevaade krediidi kasutusse võtmisest ja lepingujärgsetest maksetest ning võrdlev arvutus kõigi tarbija maksete kohta põhivõla, intressi ja viivise katteks. Avaldusele lisatakse nõude aluseks olev leping, sealhulgas maksegraafik. Avalduses märgitakse krediidi kulukuse määr.
+
+(1²) Kohus võib teha avaldajale ettepaneku esitada täiendavaid tõendeid.
+
 (2) Kui avaldaja soovib, et makseettepanekule vastuväite esitamise korral menetlus lõpetataks, peab ta seda avalduses märkima.
 
 (3) Kui maksekäsu kiirmenetluse avalduse esitab esindaja, peab ta avalduses kinnitama oma esindusõiguse olemasolu ja viitama esindusõiguse alusele.

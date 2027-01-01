@@ -4,13 +4,13 @@
 
 - 1) kohtuniku enda soovil;
 
-- 2) vanuse tõttu;
+- 2) kui kohtunik on saanud 72-aastaseks;
 
 - 3) ametisse sobimatuse tõttu – kolme aasta jooksul pärast ametissenimetamist;
 
 - 4) tervise tõttu, mis takistab kohtunikuna töötada;
 
-- 5) kohtu likvideerimise või kohtumaja sulgemise või kohtunike arvu vähendamise korral;
+- 5) kohtu likvideerimise või kohtumaja sulgemise korral, kui kohtunik ei ole nõus jätkama teenistust sama astme ja valdkonna kohtunikuna teises talle pakutavas alalises teenistuskohas;
 
 - 6) kui on lõppenud väljaspool kohut töötamise tähtaeg ja kohtunik ei ole esitanud käesoleva seaduse § 58⁴ lõikes 5 nimetatud tagasipöördumise teadet;
 

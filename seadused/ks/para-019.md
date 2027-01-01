@@ -1,3 +1,5 @@
 # § 19. Halduskohtunike arv
 
-Halduskohtu kohtunike arvu ja jagunemise kohtumajade vahel määrab valdkonna eest vastutav minister, kuulanud ära halduskohtu esimehe ja selle ringkonnakohtu esimehe arvamuse, kelle tööpiirkonda kohus kuulub.
+(1) Halduskohtutes kokku on 25 kohtuniku ametikohta.
+
+(2) Halduskohtu kohtunike arvulise jagunemise halduskohtute ja kohtumajade vahel otsustab kohtute nõukogu, arvestades korrakohase õigusemõistmise vajadust ja tagades isikutele õigusemõistmise kättesaadavuse ning kuulanud ära halduskohtute esimeeste ja ringkonnakohtute esimeeste arvamuse.

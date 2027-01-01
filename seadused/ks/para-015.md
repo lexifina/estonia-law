@@ -6,4 +6,4 @@
 
 (3) [Kehtetu]
 
-(4) Kinnistusosakonna koosseisu kuuluvad kohtunikuabid ja muud kohtuteenistujad. Kohtudirektor määrab kinnistusosakonna kohtunikuabide seast kinnistusosakonna juhataja.
+(4) Kinnistusosakonna koosseisu kuuluvad kohtunikuabid, kinnistussekretärid ja muud kohtuteenistujad. Kohtu esimees määrab kohtunikuabide seast kinnistusosakonna juhataja.

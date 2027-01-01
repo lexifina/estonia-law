@@ -4,7 +4,7 @@
 
 (2) Füüsilisele isikule ei anta menetlusabi, kui:
 
-- 1) menetluskulud ei ületa menetlusabi taotleja kahekordset keskmist ühe kuu sissetulekut, mis on arvutatud taotluse esitamisele eelnenud nelja kuu keskmise kuusissetuleku alusel ning millest on maha arvatud maksud, sundkindlustuse maksed, ülalpidamiskohustuse täitmiseks ettenähtud summa, mõistlikud kulutused eluasemele ja transpordile ning muud vältimatud kulutused, kusjuures muud vältimatud kulutused võib maha arvata igakuiselt kuni 75 protsendi ulatuses töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuutasu alammäärast;
+- 1) menetluskulud ei ületa menetlusabi taotleja kolmekordset keskmist ühe kuu sissetulekut, mis on arvutatud taotluse esitamisele eelnenud nelja kuu keskmise kuusissetuleku alusel ning millest on maha arvatud maksud, sundkindlustuse maksed, ülalpidamiskohustuse täitmiseks ettenähtud summa, mõistlikud kulutused eluasemele ja transpordile ning muud vältimatud kulutused, kusjuures muud vältimatud kulutused võib maha arvata igakuiselt kuni 75 protsendi ulatuses töölepingu seaduse § 29 lõike 5 alusel kehtestatud kuutasu alammäärast;
 
 - 2) menetlusabi taotleja saab menetluskulud kanda oma olemasoleva ja suuremate raskusteta müüdava vara arvel, millele saab seaduse kohaselt pöörata sissenõude;
 

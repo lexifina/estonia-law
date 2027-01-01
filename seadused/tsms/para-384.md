@@ -1,6 +1,6 @@
 # § 384. Hagi tagamise avalduse lahendamine
 
-(1) Kohus lahendab hagi tagamise avalduse põhjendatud määrusega hiljemalt avalduse esitamise päevale järgneval tööpäeval. Kohus võib hagi tagamise avalduse lahendada hiljem, kui ta soovib kostja eelnevalt ära kuulata.
+(1) Kohus lahendab hagi tagamise avalduse põhjendatud määrusega hiljemalt kolmandal tööpäeval avalduse esitamise päevast arvates. Kohus võib hagi tagamise avalduse lahendada hiljem, kui ta soovib kostja eelnevalt ära kuulata.
 
 (2) Kui hagi tagamise avaldus ei vasta seaduse nõuetele ja puuduse saab ilmselt kõrvaldada, annab kohus avaldajale tähtaja puuduse kõrvaldamiseks. Puuduse õigeaegse kõrvaldamata jätmise puhul jätab kohus hagi tagamise avalduse rahuldamata.
 

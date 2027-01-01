@@ -2,7 +2,7 @@
 
 (1) Riigieelarve on riigi aastane rahastamiskava, milles kajastatakse vahendid, mida riik eelarveaastal plaanib koguda, saada toetusena, vahendada ja kasutada.
 
-(2) Riigieelarves liigendatakse vahendid eelarveklassifikaatori alusel administratiivselt Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontrolli, Õiguskantsleri Kantselei, Riigikohtu ja ministeeriumide valitsemisalade vahel.
+(2) Riigieelarves liigendatakse vahendid eelarveklassifikaatori alusel administratiivselt Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontrolli, Õiguskantsleri Kantselei, Riigikohtu, kohtute grupi ning ministeeriumide valitsemisalade vahel.
 
 (3) Administratiivne liigendus näitab, millised ministeeriumide valitsemisalad riigieelarve vahendeid koguvad, toetusena saavad, vahendavad või kasutavad. Administratiivses liigenduses võib tema kasutatavate vahendite osas märkida ka Vabariigi Valitsuse.
 
@@ -18,7 +18,7 @@
 
 (5) Riigieelarves liigendatakse kulud tulemusvaldkondade ja programmi tegevuste kaupa.
 
-(5¹) Riigieelarves liigendatakse ministeeriumi valitsemisala kulud administratiivselt riigiasutuste või nende gruppide kaupa. Ministeeriumi valitsemisala programmi tegevuse ja põhiseadusliku institutsiooni kulud liigendatakse majandusliku sisu põhjal tööjõu- ja majandamiskuludeks, sotsiaaltoetusteks, muudeks toetusteks ning muudeks kuludeks, eristades riigivõla intressikulu, edasiantava maksu kulud ja alates ühest miljonist eurost seadusest tulenevad arvestuslikud kulud.
+(5¹) Riigieelarves liigendatakse ministeeriumi valitsemisala kulud administratiivselt riigiasutuste või nende gruppide kaupa. Ministeeriumi valitsemisala programmi tegevuse ja põhiseadusliku institutsiooni kulud liigendatakse majandusliku sisu põhjal tööjõu- ja majandamiskuludeks, sotsiaaltoetusteks, muudeks toetusteks ning muudeks kuludeks, eristades riigivõla intressikulu, edasiantava maksu kulud ja alates ühest miljonist eurost seadusest tulenevad arvestuslikud kulud. Kohtute grupi kulud liigendatakse täiendavalt riigieelarves administratiivselt asutuste kaupa.
 
 (5²) [Kehtetu]
 

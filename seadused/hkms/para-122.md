@@ -27,3 +27,7 @@
 - 11) teeb menetlusosalistele teatavaks asja kohtus läbivaatamise aja ja koha või asja kirjalikus menetluses läbivaatamise üksikasjad vastavalt käesoleva seadustiku §-le 132.
 
 (3) Eelmenetluse ülesannete täitmiseks võib kohus korraldada eelistungi, nõuda menetlusosalistelt selgitusi ja neid küsitleda.
+
+(4) Kohtuasjas, mis puudutab tootmist taastuvatest energiaallikatest elektrituruseaduse § 57 tähenduses, korraldab kohus eelistungi või teeb menetlusosalistele teatavaks asja kohtus läbivaatamise aja ja koha või asja kirjalikus menetluses läbivaatamise üksikasjad kolme kuu jooksul puudusteta kaebuse esitamisest arvates. Kohus võib nimetatud tähtaega pikendada kuni kolme kuu võrra, kui eelmenetluse käigus selgub, et kaebust on vaja põhjalikumalt uurida.
+
+(5) Kui kohus jõuab eelmenetluse käigus järeldusele, et kaebus tuleb rahuldada vaidlustatud haldusakti või toimingu ilmselge õigusvastasuse tõttu, võib ta teha otsuse kaebuse ja vastuste põhjal, korraldamata kohtuistungit ja määramata tähtaega täiendavate menetlusdokumentide esitamiseks.

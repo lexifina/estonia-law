@@ -16,7 +16,7 @@
 
 (3¹) [Kehtetu]
 
-(3²) Kohtu esimees määrab maakohtu tsiviilosakonna, süüteoosakonna ja eestkoste järelevalve osakonna juhatajale lisatasu 15% tema ametipalgast.
+(3²) Kohtu esimees määrab maakohtu tsiviilvaldkonna osakonna, süüteovaldkonna osakonna ja eestkoste järelevalve osakonna juhatajale ning halduskohtu aseesimehele lisatasu 15% tema ametipalgast.
 
 (4) Kohtunikku ja katseajal kohtunikuabi juhendavale kohtunikule makstakse juhendamise ajal iga juhendatava eest lisatasu 5% ametipalgast.
 
@@ -26,4 +26,4 @@
 
 (7) Esimese astme kohtunikule makstakse lisatasu riigipühal ja nädalavahetusel valves oldud aja eest. Valveaja kestuseks loetakse kogu valveaja pikkus tundides. Lisatasu suurus ühe valveaja tunni eest on 10% kohtuniku töötunni tasust.
 
-(8) Valveaja eest makstava lisatasu arvestamise korra ja valveaja eest lisatasu maksmiseks ettenähtud kohtunike arvu kehtestab kooskõlastatult kohtute haldamise nõukojaga valdkonna eest vastutav minister määrusega.
+(8) Valveaja eest makstava lisatasu arvestamise korra ja valveks ettenähtud kohtunike arvu kehtestab kohtute nõukogu.

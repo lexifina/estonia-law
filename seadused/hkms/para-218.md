@@ -1,6 +1,12 @@
 # § 218. Vastus kassatsioonkaebusele
 
-(1) Pärast seaduse nõuetele vastava kassatsioonkaebuse vastuvõtmist toimetab Riigikohus kassatsioonkaebuse ärakirja koos lisadega teistele menetlusosalistele kätte. Koos kassatsioonkaebuse kättetoimetamisega teeb Riigikohus menetlusosalistele teatavaks tähtaja, mille jooksul nad võivad esitada kirjaliku vastuse kassatsioonkaebusele. Riigikohus võib kohustada menetlusosalist kassatsioonkaebusele vastama.
+(1) Pärast seaduse nõuetele vastava kassatsioonkaebuse vastuvõtmist toimetab Riigikohus kassatsioonkaebuse ärakirja koos lisadega teistele menetlusosalistele kätte.
+
+(1¹) Riigikohus võib enne kassatsioonkaebuse menetlusse võtmise otsustamist või pärast kassatsioonkaebuse menetlusse võtmist kohustada menetlusosalist kassatsioonkaebusele vastama ja anda selleks tähtaja.
+
+(1²) Kui menetlusosaline, keda ei ole kohustatud kassatsioonkaebusele vastama, on omal soovil kassatsioonkaebusele vastanud, ei loeta kassatsioonkaebuse menetlusse võtmata jätmise korral tema vastamisega seotud menetluskulusid üldjuhul vajalikuks ega põhjendatuks käesoleva seadustiku § 109 lõike 6 tähenduses.
+
+(1³) Pärast kassatsioonkaebuse menetlusse võtmist määrab Riigikohus tähtaja, mille jooksul menetlusosalised, keda ei kohustatud kassatsioonkaebusele vastama, võivad kassatsioonkaebusele vastata.
 
 (2) Vastuses kassatsioonkaebusele tuleb muu hulgas märkida:
 

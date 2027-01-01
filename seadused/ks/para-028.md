@@ -9,3 +9,5 @@
 (4) Kolleegiumi esimehe nimetab Riigikohtu üldkogu kolleegiumi liikmete seast viieks aastaks.
 
 (5) Kolleegiumi esimees täidab Riigikohtu kodukorrast tulenevaid ülesandeid.
+
+(6) Kolleegiumi esimees korraldab tagasiside andmise teise astme kohtuniku tööle.

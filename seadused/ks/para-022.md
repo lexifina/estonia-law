@@ -10,6 +10,6 @@
 
 (5) [Kehtetu]
 
-(6) Tallinna Ringkonnakohus asub Tallinnas ja Tartu Ringkonnakohus Tartus. Ringkonnakohtu täpse asukoha määrab valdkonna eest vastutav minister.
+(6) Tallinna Ringkonnakohus asub Tallinnas ja Tartu Ringkonnakohus Tartus. Kohtumajade täpsed asukohad otsustab kohtute nõukogu.
 
-(7) Ringkonnakohtu struktuuri ja kohtuteenistujate koosseisu kinnitab kohtudirektor, välja arvatud õigusemõistmise funktsiooni teostamisega seotud osas. Selles osas kinnitab struktuuri ja kohtuteenistujate koosseisu kohtu esimees. Struktuuri ja kohtuteenistujate koosseisu kinnitamisel lähtutakse käesoleva seaduse §-s 43 sätestatust.
+(7) [Kehtetu]

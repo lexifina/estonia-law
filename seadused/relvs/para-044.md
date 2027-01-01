@@ -16,6 +16,12 @@
 
 (7) Juhul kui soetamisloa või relvaloa kehtetuks tunnistamise või kehtivuse peatamise otsuse peale esitati kaebus kohtule või vaie Politsei- ja Piirivalveametile ning kohus või Politsei- ja Piirivalveamet on tunnistanud loa kehtetuks tunnistamise või kehtivuse peatamise seadusega vastuolus olevaks, on Politsei- ja Piirivalveamet kohustatud taastama soetamisloa või relvaloa kehtivuse ning tegema sellekohase kande teenistus- ja tsiviilrelvade registrisse. Soetamisloa või relvaloa kehtetuks tunnistamise otsuse jõussejäämise korral on relva- ja laskemoonaomanikul või -valdajal kohustus need võõrandada käesoleva paragrahvi lõikes 6 kehtestatud korras alates otsuse jõustumise päevast.
 
+(7¹) Juhul kui soetamisloa või relvaloa kehtivuse peatab Kaitseressursside Amet või Kaitsevägi kaitseväeteenistuse seaduse § 33¹ lõike 5 või § 71¹ lõike 5 alusel ja Kaitseressursside Amet või Kaitsevägi on sellest Politsei- ja Piirivalveametit teavitanud, on Politsei- ja Piirivalveamet kohustatud tegema sellekohase kande teenistus- ja tsiviilrelvade registrisse.
+
+(7²) Juhul kui Kaitseressursside Ameti või Kaitseväe kaitseväeteenistuse seaduse § 33¹ lõike 5 või § 71¹ lõike 5 alusel soetamisloa või relvaloa kehtivuse peatamise alus on ära langenud ja Kaitseressursside Amet või Kaitsevägi on sellest Politsei- ja Piirivalveametit teavitanud, on Politsei- ja Piirivalveamet kohustatud taastama soetamisloa või relvaloa kehtivuse ning tegema sellekohase kande teenistus- ja tsiviilrelvade registrisse.
+
+(7³) Juhul kui Kaitseressursside Ameti või Kaitseväe kaitseväeteenistuse seaduse § 33¹ lõike 5 või § 71¹ lõike 5 alusel soetamisloa või relvaloa kehtivuse peatamise otsuse peale esitati kaebus kohtule või vaie Kaitseressursside Ametile või Kaitseväele ning kohus on loa kehtivuse peatamise otsuse tühistanud või Kaitseressursside Amet või Kaitsevägi on loa kehtivuse peatamise otsuse kehtetuks tunnistanud või peatamise alus on ära langenud ning Kaitseressursside Amet või Kaitsevägi on sellest Politsei- ja Piirivalveametit teavitanud, on Politsei- ja Piirivalveamet kohustatud taastama soetamisloa või relvaloa kehtivuse ning tegema sellekohase kande teenistus- ja tsiviilrelvade registrisse.
+
 (8) Juhul kui võõrandamisele kuuluvat relva ja laskemoona ei ole nende omanik või valdaja käesoleva paragrahvi lõikes 6 ettenähtud tingimustel võõrandanud, kuulub hoiule antud relv või laskemoon sundvõõrandamisele.
 
 (9) Laskekõlbmatuna üleantud relv ja laskemoon hävitatakse käesoleva seaduse §-s 83 kehtestatud korras.

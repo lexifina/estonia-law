@@ -8,7 +8,7 @@
 
 - 3) kaks kohtunikuabi;
 
-- 4) kohtudirektor;
+- 4) [Kehtetu]
 
 - 5) Justiits- ja Digiministeeriumi esindaja;
 

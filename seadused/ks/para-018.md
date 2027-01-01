@@ -8,8 +8,12 @@
 
 - 2) Tartu Halduskohus.
 
-(2¹) Halduskohtul on üks või mitu kohtumaja.
+(2¹) Halduskohtul on üks või mitu kohtumaja:
 
-(3) Kohtumajad asuvad halduskohtu tööpiirkonnas, mille määrab valdkonna eest vastutav minister. Kohtumajade täpsed asukohad määrab valdkonna eest vastutav minister. Iga kohtumaja asukoht on ka halduskohtu asukoht.
+- 1) Tallinna Halduskohtu kohtumaja asub Tallinnas;
 
-(4) Halduskohtu struktuuri ja kohtuteenistujate koosseisu kinnitab kohtudirektor, välja arvatud õigusemõistmise funktsiooni teostamisega seotud osas. Selles osas kinnitab struktuuri ja kohtuteenistujate koosseisu kohtu esimees. Struktuuri ja kohtuteenistujate koosseisu kinnitamisel lähtutakse käesoleva seaduse §-s 43 sätestatust.
+- 2) Tartu Halduskohtu kohtumajad asuvad Jõhvis ja Tartus.
+
+(3) Kohtumajad asuvad halduskohtu tööpiirkonnas, mille määrab valdkonna eest vastutav minister kohtute nõukogu ettepanekul. Kohtumajade täpsed asukohad otsustab kohtute nõukogu. Iga kohtumaja asukoht on ka halduskohtu asukoht.
+
+(4) [Kehtetu]

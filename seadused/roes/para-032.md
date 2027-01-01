@@ -4,7 +4,7 @@
 
 (2) Valdkonna eest vastutav minister võib oma määrusega kehtestada riigi õigusabi osutamiseks eraldatud vahendite kasutamise aruandluse täpsema korra.
 
-(3) Rahandusministeerium või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsemisala asutus esitab Justiits- ja Digiministeeriumile hiljemalt iga aasta 1. aprilliks ülevaate eelmisel kalendriaastal riigi õigusabi tasu ja riigi õigusabi kulude hüvitamiskohustusega isikutelt sissenõudmise kohta. Ülevaate esitamise korra kinnitab valdkonna eest vastutav minister määrusega.
+(3) [Kehtetu]
 
 (4) Justiits- ja Digiministeeriumil on advokatuuri poolt käesoleva seaduse alusel täidetavate ülesannete nõuetekohase täitmise järele valvamisel õigus:
 

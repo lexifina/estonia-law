@@ -4,9 +4,9 @@
 
 (2) Valitsussektor jaguneb keskvalitsuse, kohaliku omavalitsuse ja sotsiaalkindlustusfondide allsektoriks. Keskvalitsuse allsektorisse (edaspidi keskvalitsus) kuuluvad üksused on:
 
-- 1) valitsusasutus, valitsusasutuse hallatav riigiasutus, maakohus, halduskohus ja ringkonnakohus (edaspidi riigiasutused);
+- 1) valitsusasutus ja valitsusasutuse hallatav riigiasutus (edaspidi riigiasutused);
 
-- 2) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontroll, Õiguskantsleri Kantselei ja Riigikohus (edaspidi põhiseaduslikud institutsioonid) ning nende haldusala asutused;
+- 2) Riigikogu Kantselei, Vabariigi Presidendi Kantselei, Riigikontroll, Õiguskantsleri Kantselei, Riigikohus ning ühe institutsioonina käesoleva seaduse tähenduses Harju Maakohus, Pärnu Maakohus, Tartu Maakohus, Viru Maakohus, Tallinna Halduskohus, Tartu Halduskohus, Tallinna Ringkonnakohus, Tartu Ringkonnakohus ja Kohtuhaldusteenistus (edaspidi kohtute grupp) (käesolevas punktis nimetatud üksused edaspidi põhiseaduslikud institutsioonid) ja nende haldusala asutused;
 
 - 3) Euroopa Parlamendi ja nõukogu määruse (EL) nr 549/2013 kohaselt keskvalitsuse üksusena määratletud avalik-õiguslik juriidiline isik, riigi asutatud sihtasutus ja riigi osalusega äriühing (edaspidi keskvalitsuse juriidilised isikud).
 

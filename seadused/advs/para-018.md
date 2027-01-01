@@ -1,6 +1,6 @@
 # § 18. Aukohtu otsuse vaidlustamine
 
-(1) Aukohtu otsuse peale võib huvitatud isik esitada kaebuse halduskohtule.
+(1) Advokaat, kelle suhtes on tehtud aukohtu otsus, võib selle peale esitada kaebuse halduskohtule.
 
 (2) Justiits- ja Digiministeerium võib esitada aukohtu otsuse peale halduskohtule protesti, kui distsiplinaarsüüteoasi on seotud:
 

@@ -6,4 +6,4 @@
 
 (3) Kohus ei või määrata andmete esitamiseks lühemat tähtaega kui kuus nädalat, alates viimase teate väljaandes Ametlikud Teadaanded ilmumisest.
 
-(4) Kui menetlust ei algatatud valdkonna eest vastutava ministri avalduse alusel, teatab kohus valdkonna eest vastutavale ministrile menetluse algatamisest ning küsib temalt riigile teadaolevaid andmeid teadmata kadunud isiku kohta ning seisukohta isiku surnuks tunnistamise võimalikkuse kohta. Kohus võib koguda teadmata kadunud isiku kohta andmeid ka omal algatusel, sõltumata sellest, kes esitas surnuks tunnistamise avalduse.
+(4) Kui menetlust ei algatatud valdkonna eest vastutava ministri volitatud Siseministeeriumi valitsemisala asutuse avalduse alusel, teatab kohus valdkonna eest vastutava ministri volitatud Siseministeeriumi valitsemisala asutusele menetluse algatamisest ning küsib riigile teadaolevaid andmeid teadmata kadunud isiku kohta ja seisukohta isiku surnuks tunnistamise võimalikkuse kohta. Kohus võib koguda teadmata kadunud isiku kohta andmeid ka omal algatusel, sõltumata sellest, kes esitas surnuks tunnistamise avalduse.

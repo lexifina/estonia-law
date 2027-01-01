@@ -8,7 +8,7 @@
 
 (4) [Kehtetu]
 
-(5) Kohus võib menetlusabi taotlejalt nõuda esitatud andmete põhistamist või täiendavate dokumentide ja andmete esitamist või nõuda teistelt isikutelt või asutustelt, sealhulgas krediidiasutustelt, teavet taotleja ja temaga koos elavate perekonnaliikmete majandusliku seisundi või maksevõime kohta. Järelepärimisele tuleb vastata kohtu määratud tähtaja jooksul.
+(5) Kohus kontrollib menetlusabi taotleja majanduslikku seisundit esmajoones taotluse alusel. Kui kohtul on kahtlusi esitatud andmete õigsuses või täielikkuses, võib ta nõuda esitatud andmete põhistamist või täiendavate dokumentide ja andmete esitamist või nõuda teistelt isikutelt või asutustelt, sealhulgas krediidiasutustelt, teavet taotleja ja temaga koos elavate perekonnaliikmete majandusliku seisundi või maksevõime kohta. Järelepärimisele tuleb vastata kohtu määratud tähtaja jooksul.
 
 (6) Kui taotluse esitaja ei ole kohtu määratud tähtaja jooksul esitanud põhistatud andmeid oma isikliku ja majandusliku seisundi kohta või vastanud esitatud küsimustele või on seda teinud ebapiisavalt, ei määra kohus menetlusabi andmist ulatuses, mida ei ole põhistatud.
 

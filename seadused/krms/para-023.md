@@ -2,7 +2,7 @@
 
 (1) Kollegiaalne kohtukoosseis lahendab kriminaalasja puutuvad küsimused hääletamisega.
 
-(2) Maakohtus esitab viimasena oma arvamuse eesistuja.
+(2) [Kehtetu]
 
 (3) Ringkonnakohtus ja Riigikohtus esitab esimesena oma arvamuse kohtumenetlust ettevalmistanud kohtunik, kui ta ei ole eesistuja. Hääletamist jätkatakse kohtunike ametialase vanemuse järjekorras, alates noorimast. Eesistuja hääletab viimasena.
 

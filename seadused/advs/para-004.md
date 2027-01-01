@@ -14,6 +14,6 @@
 
 (4) Justiits- ja Digiministeeriumil on õigus vaidlustada aukohtu otsuseid käesoleva seaduse § 18 lõigetes 2, 3 ja 4 sätestatud korras ja ulatuses.
 
-(5) Huvitatud isik võib advokatuuri organi õigusakti või toimingu peale esitada kaebuse halduskohtule.
+(5) Huvitatud isik võib advokatuuri organi õigusakti või toimingu peale esitada kaebuse halduskohtule, kui õigusakt või toiming rikub huvitatud isiku õigusi, arvestades käesoleva seadusega sätestatud erisusi.
 
 (6) Advokatuuri üldkogu otsuse ja protokolli ärakiri saadetakse Justiits- ja Digiministeeriumile. Justiits- ja Digiministeeriumil on õigus nõuda tutvumiseks ka muid advokatuuri organite dokumente ning saada advokatuuri tegevusega seotud andmeid. Justiits- ja Digiministeeriumile edastatavast dokumendist jäetakse välja advokaadi kutsesaladust puudutavad andmed ulatuses, mis on mõistlikult vajalik kutsesaladuse tagamiseks, kui käesolevas seaduses ei ole sätestatud teisiti. Dokumendis sisalduva saladuse üle otsustab advokatuuri juhatus.

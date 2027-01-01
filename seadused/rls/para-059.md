@@ -2,11 +2,11 @@
 
 (1) Hagiavalduse esitamisel tasutakse riigilõivu lähtuvalt hagihinnast käesoleva seaduse lisa 1 järgi või kindla summana.
 
-(2) Hagiavalduse esitamisel abielu lahutamiseks või kooselulepingu lõpetamiseks tasutakse riigilõivu 100 eurot.
+(2) Hagiavalduse esitamisel abielu lahutamiseks või kooselulepingu lõpetamiseks tasutakse riigilõivu 310 eurot.
 
 (3) Hagiavalduse esitamisel põlvnemise tuvastamiseks, kui hagiavaldust ei esitata koos elatisnõudega, tasutakse riigilõivu 40 eurot.
 
-(4) Tsiviilkohtumenetluse seadustiku § 132 lõikes 4 sätestatud mittevaralise nõudega hagiavalduse esitamisel tasutakse riigilõivu 420 eurot.
+(4) Tsiviilkohtumenetluse seadustiku § 132 lõikes 4 sätestatud mittevaralise nõudega hagiavalduse esitamisel tasutakse riigilõivu 630 eurot.
 
 (5) Avalduse või kaebuse esitamisel hagita menetluse korras läbivaadatavas asjas, samuti enne hagi esitamist esitatud kohtualluvuse kindlaksmääramise avalduse esitamisel tasutakse riigilõivu 50 eurot.
 
@@ -40,7 +40,7 @@
 
 (16) Menetluskulude rahalise suuruse kindlaksmääramise peale apellatsioonkaebuse esitamisel tasutakse riigilõivu 70 eurot.
 
-(17) Hagi tagamise või eeltõendamismenetluse taotluse esitamisel tasutakse riigilõivu 70 eurot.
+(17) Hagi tagamise avalduse või eeltõendamismenetluse taotluse esitamisel tasutakse riigilõivu 150 eurot. Esialgse õiguskaitse taotluse esitamisel tasutakse riigilõivu 70 eurot.
 
 (18) Euroopa Parlamendi ja nõukogu määruse (EL) nr 655/2014, millega luuakse pangakontode Euroopa arestimismääruse menetlus, et hõlbustada võlgade piiriülest sissenõudmist tsiviil- ja kaubandusasjades (ELT L 189, 27.06.2014, lk 59–92), alusel Euroopa arestimismääruse taotluse ja nimetatud määrusest tulenevate muude kohtule esitatavate taotluste esitamisel tasutakse riigilõivu 70 eurot.
 

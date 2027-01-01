@@ -2,7 +2,7 @@
 
 (1) Kohus lahendab hagita menetluses:
 
-- 1) korteriomaniku või korteriühistu avalduse alusel asja, mis tuleneb korteriomandist ja korteriomandi eseme valitsemisest ning puudutab korteriomanike omavahelisi õigusi ja kohustusi ning korteriomanike ja korteriühistu vahelisi õigusi ja kohustusi, välja arvatud nõude, mis korteriomandi- ja korteriühistuseaduse § 33 järgi on esitatud korteriomandi võõrandamise kohustamiseks;
+- 1) korteriomaniku või korteriühistu avalduse alusel asja, mis tuleneb korteriomandist ja korteriomandi eseme valitsemisest ning puudutab korteriomanike omavahelisi õigusi ja kohustusi ning korteriomanike ja korteriühistu vahelisi õigusi ja kohustusi, välja arvatud rahalised nõuded korteriomanike või korteriühistu vastu ja nõue, mis korteriomandi- ja korteriühistuseaduse § 33 järgi on esitatud korteriomandi võõrandamise kohustamiseks;
 
 - 2) [Kehtetu]
 

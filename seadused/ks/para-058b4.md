@@ -8,6 +8,6 @@
 
 (4) Kohtuniku üleviimisel käesoleva paragrahvi lõikes 1 nimetatud tööle säilib kohtuniku ametipalk. Kui palk käesoleva paragrahvi lõikes 1 nimetatud töö eest on kõrgem kohtuniku ametipalgast, makstakse kohtunikule kõrgemat palka.
 
-(5) Kohtunik võib väljaspool kohut töötamise tähtaja jooksul või selle lõppedes pöörduda tagasi maakohtu tsiviil- või süüteoosakonda, halduskohtusse või ringkonnakohtu või Riigikohtu kolleegiumi, teatades sellest vastava kohtu esimehele vähemalt kaks kuud ette.
+(5) Kohtunik võib väljaspool kohut töötamise tähtaja jooksul või selle lõppedes pöörduda tagasi maakohtu tsiviil- või süüteovaldkonda, halduskohtusse või ringkonnakohtu või Riigikohtu kolleegiumi, teatades sellest vastava kohtu esimehele vähemalt kaks kuud ette.
 
-(6) Kohtuniku tagasipöördumise järel võib kohtunike arv vastavas kohtus olla ajutiselt, kuni halduskohtus või käesoleva paragrahvi lõikes 5 nimetatud osakonnas või kolleegiumis kohtunikukoha vabanemiseni, suurem käesoleva seaduse §-de 11, 19 ja 23 alusel ning § 25 lõikes 3 nimetatud arvust.
+(6) Kohtuniku tagasipöördumise järel võib kohtunike arv olla ajutiselt, kuni halduskohtus või käesoleva paragrahvi lõikes 5 nimetatud valdkonnas või kolleegiumis kohtunikukoha vabanemiseni, suurem käesoleva seaduse § 11 lõikes 1, § 19 lõikes 1, § 23 lõikes 1 ja § 25 lõikes 3 nimetatud kohtunike arvust.

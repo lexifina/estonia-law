@@ -1,6 +1,6 @@
 # § 7. Kohtuasutus
 
-(1) Kohtuasutused on maakohus, halduskohus, ringkonnakohus ja Riigikohus.
+(1) Kohtuasutused on maakohus, halduskohus, ringkonnakohus, Riigikohus ja Kohtuhaldusteenistus.
 
 (2) Kohtuasutusel on oma eelarve ja väikese riigivapi kujutisega pitsat.
 

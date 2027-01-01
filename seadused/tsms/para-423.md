@@ -28,7 +28,7 @@
 
 - 12) hageja ei anna kohtu määratud tähtaja jooksul tagatist kostja eeldatavate menetluskulude katteks;
 
-- 13) kohus ei ole pädev asja lahendama.
+- 13) asi ei allu kohtule või kohus ei ole muul põhjusel pädev asja lahendama.
 
 (2) Kohus võib jätta hagi läbi vaatamata ka juhul, kui ilmneb, et:
 

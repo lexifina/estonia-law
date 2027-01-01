@@ -14,6 +14,6 @@
 
 (4) Kohus võib isiku, kelle kinnisesse asutusse paigutamist taotletakse, või muud isikud ära kuulata ka pärast esialgse õiguskaitse rakendamist.
 
-(5) Esialgset õiguskaitset võib rakendada kuni neli päeva alates isiku kinnisesse asutusse paigutamisest. Pärast isiku enda ärakuulamist võib tähtaega pikendada kuni 40 päevani, kui see on ilmselgelt vajalik ka psühhiaatri või muu pädeva arsti arvates. Esialgset õiguskaitset võib kohaldada ka käesoleva seadustiku § 537 lõikes 4 nimetatud eesmärgil ja tähtaja jooksul.
+(5) Esialgset õiguskaitset võib rakendada kuni kümme päeva alates isiku kinnisesse asutusse paigutamisest. Pärast isiku enda ärakuulamist võib tähtaega pikendada kuni 40 päevani, kui see on ilmselgelt vajalik ka psühhiaatri või muu pädeva arsti arvates. Esialgset õiguskaitset võib kohaldada ka käesoleva seadustiku § 537 lõikes 4 nimetatud eesmärgil ja tähtaja jooksul.
 
 (6) Seaduses sätestatud juhtudel ja korras võib isiku kinnisesse asutusse paigutada ka kohtu määruseta, kui see on vältimatu isiku enda või avalikkuse kaitseks ja kohtu määruse saamine ei ole piisavalt kiiresti võimalik. Sel juhul tuleb esitada avaldus kohtu määruse saamiseks sellise arvestusega, et kohtul oleks võimalik avaldus lahendada hiljemalt 48 tunni jooksul alates isiku kinnisesse asutusse paigutamisest.

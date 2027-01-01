@@ -20,7 +20,7 @@
 
 - 9) riigi osalusel asutatud sihtasutus – sihtasutus, mille mitmest asutajast üks on riik;
 
-- 10) põhiseaduslikud institutsioonid – Riigikogu, Vabariigi President, Riigikontroll, õiguskantsler ja Riigikohus;
+- 10) põhiseaduslikud institutsioonid – Riigikogu, Vabariigi President, Riigikontroll, õiguskantsler, Riigikohus ning esimese ja teise astme kohtute ning Kohtuhaldusteenistuse esindajana Kohtuhaldusteenistus;
 
 - 11) volitatud asutus – riigiasutus, kelle valdusesse riigivara valitseja oma valitsemisel oleva vara on andnud;
 

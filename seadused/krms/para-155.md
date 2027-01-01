@@ -36,4 +36,4 @@
 
 (2²) Kui kohtuistung heli- või videosalvestati, on heli- või videosalvestis kohtuistungi protokolli lahutamatuks lisaks. Kui protokollis kajastatu on vastuolus salvestisega, siis tuginetakse salvestisele.
 
-(3) Protokollile kirjutavad alla ning selle kuupäevastavad eesistuja ja kohtuistungi sekretär.
+(3) Protokollile kirjutavad alla ning selle kuupäevastavad kohtunik või eesistuja ja kohtuistungi sekretär.

@@ -2,7 +2,7 @@
 
 (1) Menetlusabi taotlus lahendatakse määrusega. Vajaduse korral võib kohus küsida enne taotluse lahendamist teiste menetlusosaliste seisukohta.
 
-(2) Kohus saadab menetlusabi andmise määruse ärakirja viivitamata Rahandusministeeriumile või valdkonna eest vastutava ministri määratud Rahandusministeeriumi valitsemisala asutusele.
+(2) [Kehtetu]
 
 (3) Kui menetlusabi taotluse edastas kohtule mõne muu Euroopa Liidu liikmesriigi menetlusabi taotluste edastamiseks pädev asutus, saadab kohus menetlusabi taotluse kohta tehtud määruse ärakirja ka sellele asutusele.
 

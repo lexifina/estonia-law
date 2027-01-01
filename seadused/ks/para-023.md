@@ -1,3 +1,5 @@
 # § 23. Ringkonnakohtunike arv
 
-Ringkonnakohtu kohtunike arvu määrab valdkonna eest vastutav minister, kuulanud ära ringkonnakohtu esimehe arvamuse.
+(1) Ringkonnakohtutes kokku on 47 kohtuniku ametikohta.
+
+(2) Kohtunike arvulise jagunemise ringkonnakohtute vahel otsustab kohtute nõukogu, kuulanud ära ringkonnakohtute esimeeste arvamuse.

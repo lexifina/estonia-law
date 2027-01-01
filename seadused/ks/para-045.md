@@ -12,6 +12,6 @@
 
 - 4) erandjuhul kalduda töö jaotamisel kõrvale ka tööjaotusplaanist, eelkõige arvestades kohtuasja eripära, kohtuniku spetsialiseerumist ja kohtunike erinevat tööga koormatust.
 
-(2) Esimese ja teise astme kohtu esimehe kohustuste täitmise üle teostab järelevalvet valdkonna eest vastutav minister. Valdkonna eest vastutav minister võib nõuda kohtu esimehelt seletusi õigusemõistmise korrakohase toimimise kohta kohtus.
+(2) Esimese ja teise astme kohtu esimehe kohustuste täitmise üle teostab järelevalvet kohtute nõukogu. Kohtute nõukogu võib nõuda kohtu esimehelt seletusi õigusemõistmise korrakohase toimimise, kohtu eelarve ja planeeritud tegevuste ning arengueesmärkide täitmise kohta kohtus.
 
-(3) Kinnistusosakonna, registriosakonna ja maksekäsuosakonna tegevusvaldkonnas teostab järelevalvet kohtudirektor. Tsiviilosakonna, süüteoosakonna ja eestkoste järelevalve osakonna kohtunikuabi üle teostab järelevalvet kohtu esimees.
+(3) [Kehtetu]

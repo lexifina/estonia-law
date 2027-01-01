@@ -16,7 +16,9 @@
 
 - 6) Riigikantselei;
 
-- 7) ministeerium.
+- 7) ministeerium;
+
+- 8) Kohtuhaldusteenistus.
 
 (3) Seaduses või Vabariigi Valitsuse määruses sätestatud juhtudel täidab riigivara valitseja ülesandeid riigitulundusasutus, maareformi seaduses ja selle alusel antud määrustes sätestatud juhtudel Maa- ja Ruumiamet ning looduskaitseseaduses ja selle alusel antud määrustes sätestatud juhtudel Keskkonnaamet.
 

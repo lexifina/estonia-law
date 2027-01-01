@@ -12,7 +12,7 @@
 
 - 5) mõlemad pooled on apellatsioonkaebuse esitamise õigusest loobunud;
 
-- 6) apellatsioonkaebuses toodud väidete õigsust eeldades ei saaks kaebust ilmselt rahuldada.
+- 6) apellatsioonkaebus on esitatud väidete alusel ilmselgelt edulootuseta.
 
 (2) Kohus ei võta apellatsioonkaebust menetlusse ka siis, kui asja läbivaatamist takistab apellatsioonkaebusele seaduses sätestatud vormi ja sisu nõuete rikkumine, muu hulgas pädeva isiku allkirja puudumine kaebusel.
 

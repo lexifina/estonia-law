@@ -1,6 +1,6 @@
 # § 231. Tõendamisest vabastamise alused
 
-(1) Tõendada ei ole vaja asjaolu, mida kohus loeb üldtuntuks. Üldtuntuks võib kohus lugeda asjaolu, mille kohta saab usaldusväärset teavet menetlusvälistest allikatest.
+(1) Tõendada ei ole vaja asjaolu, mida kohus loeb üldtuntuks. Üldtuntuks võib kohus lugeda faktilist asjaolu, mille suhtes pole mõistlikul inimesel kahtlusi ja mille kohta saab usaldusväärset teavet menetlusvälistest avalikult kättesaadavatest allikatest.
 
 (2) Poole faktilise asjaolu kohta esitatud väide ei vaja tõendamist, kui vastaspool võtab selle omaks. Omaksvõtt on faktilise väitega tingimusteta ja selgesõnaline nõustumine kohtule adresseeritud kirjalikus avalduses või kohtuistungil, kus nõustumine protokollitakse. Abieluasjas ja põlvnemisasjas hindab kohus omaksvõttu koos muude tõenditega.
 

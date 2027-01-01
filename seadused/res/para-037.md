@@ -4,4 +4,4 @@
 
 (2) [Kehtetu]
 
-(3) Maakohtutele, halduskohtutele või ringkonnakohtutele riigieelarve eelnõus ettenähtud vahendite mahtude muutmisel või vahendite väljajätmisel esitab Vabariigi Valitsus tehtud muudatused koos kohtute haldamise nõukoja arvamusega riigieelarve eelnõu seletuskirjas.
+(3) [Kehtetu]

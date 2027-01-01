@@ -15,3 +15,5 @@
 (6) Väljasaadetava ravikulud käesoleva paragrahvi lõikes 3 nimetatud isiku poolt osutatud hädavajalike teenuste ja ravi eest tasutakse riigieelarvest Tervisekassa kaudu.
 
 (7) Väljasaadetava tervisekontrolli ja talle osutatavate vajalike tervishoiuteenuste riigieelarvest rahastamise ulatuse ja korra kehtestab valdkonna eest vastutav minister määrusega.
+
+(8) Väljasaadetavale tervishoiuteenuse osutamisel eraõiguslikus suhtes tekkinud vaidlus lahendatakse maakohtus.

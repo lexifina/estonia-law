@@ -8,7 +8,7 @@
 
 - 3) märke kustutamine, kui sellega kaasneb märkega tagatud õiguse kandmine kinnistusraamatusse või laevakinnistusraamatusse;
 
-- 4) kinnisasja, laeva või ehitatava laeva avalikes huvides omandamise, sealhulgas sundvõõrandamise teel riigile ülemineku kohta kande tegemine;
+- 4) kinnisasja, laeva või ehitatava laeva avalikes huvides omandamise, sealhulgas sundvõõrandamise teel riigile ülemineku kohta, samuti sundvõõrandamise käigus kinnistu jagamise kohta kande tegemine;
 
 - 5) kinnisasjast, laevast või ehitatavast laevast loobumise kande tegemine;
 
@@ -52,4 +52,4 @@
 
 - 4) valla- või linnavalitsus kinnistamisavalduse esitamisel tagastatud maa või munitsipaalmaa kinnistusraamatusse kandmiseks;
 
-- 5) pankrotihaldur pankrotiotsuse alusel märke kinnistusraamatusse või laevakinnistusraamatusse kandmise või märke kustutamise avalduse esitamisel.
+- 5) pankrotihaldur pankrotimääruse alusel märke kinnistusraamatusse või laevakinnistusraamatusse kandmise või märke kustutamise avalduse esitamisel.
