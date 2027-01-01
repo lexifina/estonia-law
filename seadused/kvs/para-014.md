@@ -6,7 +6,7 @@
 
 - 2) riiklikusse registrisse kantud sõiduk. Deklaratsioonis märgitakse sõiduki liik, mark ja esmase registreerimise aasta;
 
-- 3) väärtpaber väärtpaberituru seaduse tähenduses, välja arvatud kogumispensioni osak, osalus äriühingus, samuti osalus äriühingus, milles vähemalt 1/10 osalusest kuulub ametiisikuga seotud äriühingule. Deklaratsioonis märgitakse väärtpaberi kohta emitendi nimi, väärtpaberite liik ja arv, osaluse kohta äriühingu nimi ja osaluse nimiväärtus;
+- 3) väärtpaber väärtpaberituru seaduse tähenduses, välja arvatud kogumispensioni osak ja pensioni investeerimiskonto, osalus äriühingus, samuti osalus äriühingus, milles vähemalt 1/10 osalusest kuulub ametiisikuga seotud äriühingule, ja osalus ühisrahastusprojektis või nõue ühisrahastusprojekti vastu, välja arvatud finantstulu mittepakkuv ühisrahastus. Deklaratsioonis märgitakse väärtpaberi kohta emitendi nimi, väärtpaberite liik ja arv, osaluse kohta äriühingu nimi ja osaluse suurus, ühisrahastuse kohta teenuseosutaja ja osaluse või nõude väärtus;
 
 - 4) varaline nõue teise isiku vastu, välja arvatud krediidiasutus, mille väärtus ületab neljakordset kuu töötasu alammäära, mille Vabariigi Valitsus on kehtestanud töölepingu seaduse alusel, kusjuures nõuded ühe isiku vastu liidetakse. Deklaratsioonis märgitakse nõude väärtus, võlgniku nimi ja nõude alus;
 
@@ -17,6 +17,8 @@
 (3) Deklaratsioon peab sisaldama andmeid deklarandi poolt deklaratsiooni esitamisele eelnenud kalendriaasta jooksul saadud tuludeklaratsioonis deklareeritava tulu ning samal perioodil deklarandile Eestis ja välisriigis väljamakstud dividenditulu kohta.
 
 (4) Deklaratsioon peab sisaldama käesoleva paragrahvi lõikes 1 nimetatud andmeid eelnenud aastal kokku vähemalt kahe kuu jooksul deklarandi valduses olnud kinnisasja ja riiklikusse registrisse kantud sõiduki kohta. Deklaratsioon ei pea sisaldama töökoha poolt deklarandi valdusesse antud kinnisasja ja riiklikusse registrisse kantud sõiduki andmeid.
+
+(4¹) Deklaratsioon peab sisaldama deklareerimise päeva seisuga andmeid selle kohta, milliste äriühingute tegeliku kasusaajana rahapesu ja terrorismi rahastamise tõkestamise seaduse § 9 tähenduses on ametiisik kantud tegelike kasusaajate andmekogusse. Deklaratsioonis märgitakse iga äriühingu nimi, mille tegelik kasusaaja deklarant on.
 
 (5) Käesoleva paragrahvi lõigetes 1 ja 4 sätestatut kohaldatakse ka välisriigis asuva krediidiasutuse kontole ja äriühingu osalusele, samuti välisriigis asuvale maatükile, ehitisele ja sõidukile.
 
