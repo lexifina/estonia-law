@@ -16,7 +16,7 @@
 
 - 7) esitama Põllumajandus- ja Toiduametile selleks ettenähtud kliendiportaali kaudu andmeid välja kirjutatud ravimite ning veterinaarteenuse osutamise käigus väljastatud ja kasutatud ravimite kohta;
 
-- 8) lisama lemmiklooma identifitseerimisdokumendi ja lemmikloomale tehtud veterinaarse menetluse kohta tõendi väljastamisel oma allkirjale ametinimetuse ja kutsetegevuse loa numbri;
+- 8) lisama loomale tehtud veterinaarse menetluse kohta tõendi väljastamisel oma allkirjale ees- ja perekonnanime ning kutsetegevuse loa numbri;
 
 - 9) täitma Põllumajandus- ja Toiduameti antud ülesandeid seoses eriti ohtliku või esilekerkiva loomataudi ennetamise ja tõrjega;
 

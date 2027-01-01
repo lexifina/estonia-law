@@ -10,10 +10,12 @@
 
 (5) Põllumajandus- ja Toiduamet avaldab heakskiidetud elektroonsete identifitseerimisvahendite loetelu tootjate kaupa oma veebilehel.
 
-(6) Veterinaararst väljastab nõuetekohaselt täidetud Euroopa Parlamendi ja nõukogu määruse (EL) nr 576/2013 artikli 6 punktis d osutatud identifitseerimisdokumendi (edaspidi lemmikloomapass) lemmikloomapidajale sama määruse artikli 22 kohaselt.
+(6) Veterinaararst väljastab nõuetekohaselt täidetud komisjoni delegeeritud määruse (EL) 2026/131 artikli 11 lõikes 1 ja komisjoni delegeeritud määruse (EL) 2019/2035 artikli 71 lõikes 1 nimetatud identifitseerimisdokumendi (edaspidi lemmikloomapass) koera, kassi või valgetuhkru pidajale komisjoni delegeeritud määruse (EL) 2019/2035 artikli 71a kohaselt.
 
-(7) Lemmikloomapassi väljastav veterinaararst säilitab Euroopa Parlamendi ja nõukogu määruse (EL) nr 576/2013 artikli 21 lõike 1 punktides a–c ja artikli 21 lõikes 3 nimetatud andmeid vähemalt kümme aastat lemmikloomapassi väljastamisest arvates.
+(6¹) Käesoleva paragrahvi lõikes 6 nimetatud veterinaararst on lemmikloomapassi väljastamise ülesande täitmisel volitatud veterinaararst komisjoni delegeeritud määruse (EL) 2026/131 artikli 2 punkti 1 alapunkti a tähenduses. Veterinaararstil on õigus lemmikloomapassi väljastada tema kutsetegevuse loa kehtivuse ajal.
 
-(8) Lemmikloomapassi blankettide trükkimist ja veterinaararstile väljastamist ning lemmikloomapasside veterinaararstile väljastamise kohta arvestuse pidamist korraldab Põllumajandus- ja Toiduametiga halduslepingu sõlminud isik.
+(7) Lemmikloomapassi väljastav veterinaararst säilitab komisjoni delegeeritud määruse (EL) 2019/2035 artikli 71 lõikes 3 ning V lisa punktides a–f ja i nimetatud andmeid vähemalt kümme aastat lemmikloomapassi väljastamisest arvates.
+
+(8) Lemmikloomapassi blankettide trükkimist ja veterinaararstile väljastamist ning lemmikloomapasside veterinaararstile väljastamise kohta arvestuse pidamist korraldab Põllumajandus- ja Toiduamet või temaga halduslepingu sõlminud isik.
 
 (9) Käesoleva paragrahvi lõikes 8 nimetatud halduslepingu sõlmimiseks kuulutab Põllumajandus- ja Toiduamet välja konkursi. Konkursi kuulutus avaldatakse Põllumajandus- ja Toiduameti veebilehel.

@@ -1,4 +1,4 @@
-# § 31. Põllumajandus- ja vesiviljeluslooma kohta arvestuse pidamine
+# § 31. Peetava maismaa- ja vesiviljeluslooma kohta arvestuse pidamine
 
 (1) Loomapidaja peab oma tegevuse kohta arvestust järgmiste õigusaktide sätete kohaselt:
 
@@ -14,4 +14,4 @@
 
 (3) Põllumajanduslooma märgistamise ja registreerimise ning veisepassi väljastamise korra, põllumajanduslooma tapmisest, hukkumisest ja kõrvaldamisest teavitamise korra ning põllumajanduslooma identifitseerimisvahendi eemaldamise ja asendamise nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
-(4) Valdkonna eest vastutav minister võib määrusega kehtestada komisjoni delegeeritud määruse (EL) 2019/2035 artiklites 39–41, 47, 48, 53, 54 ja 59–62 nimetatud erandite kohaldamise ning erandi kohaldamise taotlemise ja taotluse lahendamise korra.
+(4) Valdkonna eest vastutav minister võib määrusega kehtestada komisjoni delegeeritud määruse (EL) 2019/2035 artiklites 41, 48, 59, 60 ja 62 nimetatud erandite kohaldamise ning erandi kohaldamise taotlemise ja taotluse lahendamise korra.

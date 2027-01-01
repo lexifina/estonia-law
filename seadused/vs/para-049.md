@@ -4,11 +4,11 @@
 
 (2) Muu kui eriti ohtliku teatamiskohustusliku loomataudi kahtlusest ning Euroopa Parlamendi ja nõukogu määruse (EL) 2016/429 artikli 24 kohase jälgimise käigus leitud kõrvalekaldest looma tervises teavitab loomapidaja, lemmikloomapidaja või muu asjakohane isik veterinaararsti.
 
-(3) Veterinaararst teavitab käesoleva paragrahvi lõikes 2 nimetatud teatamiskohustusliku loomataudi diagnoosimisest Põllumajandus- ja Toiduametit, loomapidajat ja lemmikloomapidajat.
+(3) Veterinaararst teavitab käesoleva paragrahvi lõikes 2 nimetatud teatamiskohustusliku loomataudi või muu loomataudi, mis kuulub Maailma Loomatervise Organisatsioonile kohustuslikult teatatavate loomataudide loetellu (edaspidi WOAH-i loomataudide loetellu kuuluv loomataud), või zoonoosse haigusetekitaja diagnoosimisest Põllumajandus- ja Toiduametit, loomapidajat ja lemmikloomapidajat.
 
-(4) Labor teavitab käesoleva paragrahvi lõikes 2 nimetatud teatamiskohustusliku loomataudi või zoonoosse haigusetekitaja laboratoorsest leiust Põllumajandus- ja Toiduametit, peab teatamiskohustusliku ja muu loomataudi ning zoonoosse haigusetekitaja laboratoorsete leidude kohta arvestust ning esitab leidude kohta aruande Põllumajandus- ja Toiduametile.
+(4) Labor teavitab käesoleva paragrahvi lõikes 2 nimetatud teatamiskohustusliku loomataudi, WOAH-i loomataudide loetellu kuuluva loomataudi või zoonoosse haigusetekitaja laboratoorsest leiust Põllumajandus- ja Toiduametit, peab nimetatud loomataudide ja haigusetekitajate laboratoorsete leidude kohta arvestust ning esitab leidude kohta aruande Põllumajandus- ja Toiduametile.
 
-(5) Zoonooside loetelu, mille haigusetekitajate leiust tuleb Põllumajandus- ja Toiduametit teavitada, ning muude loomataudide ja zoonoossete haigusetekitajate loetelu, mille leiu kohta peab labor arvestust pidama, kehtestab valdkonna eest vastutav minister määrusega.
+(5) Nende zoonooside loetelu, mille haigusetekitajate leiust tuleb Põllumajandus- ja Toiduametit teavitada, ning nende zoonoossete haigusetekitajate loetelu, mille leiu kohta peab labor arvestust pidama, kehtestab valdkonna eest vastutav minister määrusega.
 
 (6) Põllumajandus- ja Toiduametile esitatava teatise sisu nõuded ning esitamise korra, laboris loomataudide ja zoonoossete haigusetekitajate laboratoorsete leidude kohta arvestuse pidamise ning selle kohta aruannete esitamise täpsema korra ja aruande sisu nõuded kehtestab valdkonna eest vastutav minister määrusega.
 
