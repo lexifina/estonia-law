@@ -10,6 +10,8 @@
 
 - 4) rahvastikuregistritoiming;
 
+- 4¹) perekonnaseisutoiming;
+
 - 5) [Kehtetu]
 
 - 6) [Kehtetu]
@@ -20,7 +22,7 @@
 
 - 9) viisa andmine;
 
-- 10) põrmu välisriiki saatmine;
+- 10) [Kehtetu]
 
 - 11) Euroopa Liidu tagasipöördumistunnistuse andmine;
 

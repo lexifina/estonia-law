@@ -22,9 +22,9 @@
 
 - 7) tähtajaline avalik dokument on kehtetu;
 
-- 8) on alust arvata, et avaliku dokumendi kinnitanud isikul puudus sellekohane pädevus;
+- 8) on alust arvata, et avaliku dokumendi kinnitanud isikul puudus sellekohane pädevus, või
 
-- 9) avalik dokument on legaliseeritud kasutamiseks teises riigis või
+- 9) [Kehtetu]
 
 - 10) avaliku dokumendi on legaliseerinud teine Eesti konsulaarametnik.
 

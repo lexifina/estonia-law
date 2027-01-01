@@ -6,4 +6,4 @@
 
 (3) Aukonsul esitab Välisministeeriumile konsulaarteenuse ja konsulaarabi osutamisel tehtud toimingute ning muude konsulaarülesannete täitmise kohta aruande Välisministeeriumi juhiste kohaselt.
 
-(4) Aukonsuli konsulaarülesannete täitmise käigus loodud või saadud arhivaale säilitatakse arhiiviseaduse kohaselt.
+(4) [Kehtetu]

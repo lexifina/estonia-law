@@ -1,8 +1,8 @@
 # § 12. Konsulaarteenuste ja konsulaarabi registreerimine
 
-(1) Konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogu asutab ja selle põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogu põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
-(2) Konsulaarametniku konsulaarteenuse ja konsulaarabi osutamise toimingud registreeritakse ametitoimingute raamatus. Konsulaarametniku ametitoimingute raamatut peetakse digitaalse andmekoguna.
+(2) Konsulaarametniku konsulaarteenuse ja konsulaarabi osutamise toimingud registreeritakse konsulaarametniku ametitoimingute ja diplomaatiliste passide andmekogus.
 
 (3) Käesoleva paragrahvi lõike 1 alusel loodud andmekogu eesmärk on võimaldada konsulaarametnikul osutada konsulaarteenust (edaspidi teenus), teha konsulaarabitoimingut (edaspidi toiming), registreerida teenus ja toiming ning pidada koondarvestust. Sellel eesmärgil võib töödelda järgmisi isikuandmeid:
 

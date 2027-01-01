@@ -36,7 +36,7 @@
 
 - 1¹) annab välja, väljastab ja tunnistab kehtetuks diplomaatilise isikutunnistuse;
 
-- 2) väljastab Eesti kodaniku passi, isikutunnistuse ja digitaalse isikutunnistuse välisriigis viibivale Eesti kodanikule;
+- 2) väljastab Eesti kodaniku passi ja isikutunnistuse välisriigis viibivale Eesti kodanikule;
 
 - 3) väljastab digitaalse isikutunnistuse välisriigis viibivale välismaalasele;
 

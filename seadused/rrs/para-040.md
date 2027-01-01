@@ -18,11 +18,13 @@
 
 - 3) Politsei- ja Piirivalveamet isikut tõendava dokumendi väljaandmisel, elamisloa või elamisõiguse taotluse või muu seaduses sätestatud menetluse käigus;
 
-- 4) maakonnakeskuse kohaliku omavalitsuse üksus või konsulaarametniku allkirjaga kinnitatud taotluse alusel volitatud töötleja isikukoodi riigi andmekogusse kandmiseks seaduse või andmekogu põhimääruse alusel;
+- 4) maakonnakeskuse kohaliku omavalitsuse üksus või Eesti välisesinduse konsulaarametniku või välisriigi notari poolt notariaalselt kinnitatud taotluse alusel volitatud töötleja isikukoodi riigi andmekogusse kandmiseks seaduse või andmekogu põhimääruse alusel;
 
 - 5) kohaliku omavalitsuse üksus Euroopa Liidu kodaniku elukoha rahvastikuregistrisse kandmisel;
 
 - 6) muu avalikku ülesannet täitev asutus või isik oma ülesande täitmisel isikukoodi riigi andmekogusse kandmiseks seaduse või andmekogu põhimääruse alusel.
+
+(3¹) Käesoleva paragrahvi lõike 3 punktis 4 nimetatud välisriigi notari poolt notariaalselt kinnitatud taotlus peab olema legaliseeritud või kinnitatud tunnistusega (apostille’ga), välja arvatud juhul, kui õigusakt näeb ette teisiti.
 
 (4) Volitatud töötleja peab välistama sama isikukoodi moodustamise mitmele isikule, mitme isikukoodi moodustamise samale isikule ja juba kasutuses olnud isikukoodi moodustamise teisele isikule.
 

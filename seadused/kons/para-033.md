@@ -14,4 +14,4 @@
 
 - 4) teeb andmehõivekandeid välisriigis koostatud perekonnaseisudokumentide alusel.
 
-(2) Abieluvõimetõendi, perekonnasündmuse korduva tõendi ja käesoleva paragrahvi lõike 1 punktis 2¹ nimetatud mitmekeelse standardvormi ja sellele lisatava perekonnasündmuse korduva tõendi või abieluvõimetõendi väljastamise eest ning käesoleva paragrahvi lõike 1 punktis 2² nimetatud väljavõtte väljastamise eest tasutakse riigilõivu riigilõivuseaduses sätestatud määras.
+(2) Abieluvõimetõendi, perekonnasündmuse korduva tõendi ning käesoleva paragrahvi lõike 1 punktis 2¹ nimetatud mitmekeelse standardvormi ja sellele lisatava perekonnasündmuse korduva tõendi või abieluvõimetõendi väljastamise eest, käesoleva paragrahvi lõike 1 punktis 2² nimetatud väljavõtte väljastamise eest ning välisriigis koostatud perekonnaseisudokumentide alusel andmehõivekande tegemise eest tasutakse riigilõivu.

@@ -10,4 +10,4 @@
 
 (5) Eesti loovutab Euroopa Liidu liikmesriigi esindamata kodaniku konsulaarabi juhtumi tema kodakondsusjärgsele riigile niipea, kui kodakondsusjärgne riik on teinud asjakohase taotluse ning kinnitanud, et pakub oma kodanikule konsulaarabi.
 
-(6) Konsulaarametnik annab Euroopa Liidu liikmesriigi esindamata kodanikule Euroopa Liidu tagasipöördumistunnistuse isikut tõendavate dokumentide seaduse kohaselt.
+(6) [Kehtetu]

@@ -12,21 +12,21 @@
 
 (5) [Kehtetu]
 
-(6) E-residendi digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 150 eurot.
+(6) E-residendi digitaalse isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 165 eurot.
 
-(7) Alla 18-aastasele isikule, keskmise, raske või sügava puudega isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 20 eurot. Nimetatud isikule elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu vastavalt 15 või 25 eurot.
+(7) Alla 18-aastasele isikule, keskmise, raske või sügava puudega isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule isikutunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 20 eurot ja välisesinduses 50 eurot. Nimetatud isikule elamisloakaardi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 30 eurot ja välisesinduses 60 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu vastavalt 15 või 25 eurot.
 
 (8) Reisidokumendi, välja arvatud diplomaatilise passi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 60 eurot ja välisesinduses 90 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu 50 eurot.
 
 (9) [Kehtetu]
 
-(10) Alla 18-aastasele isikule, keskmise, raske või sügava puudega isikule, välismaalasele rahvusvahelise kaitse andmise seaduse alusel elamisloa saanud isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule reisidokumendi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu 20 eurot.
+(10) Alla 18-aastasele isikule, keskmise, raske või sügava puudega isikule, välismaalasele rahvusvahelise kaitse andmise seaduse alusel elamisloa saanud isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule reisidokumendi väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu 25 eurot ja välisesinduses 55 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu 20 eurot.
 
 (11) Isikutunnistuse väljaandmise taotluse läbivaatamise eest koos reisidokumendi väljaandmise taotluse läbivaatamisega tasutakse riigilõivu 80 eurot ja välisesinduses 110 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu 70 eurot.
 
 (12) Elamisloakaardi väljaandmise taotluse läbivaatamise eest koos reisidokumendi väljaandmise taotluse läbivaatamisega tasutakse riigilõivu 90 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu 80 eurot.
 
-(13) Alla 18-aastasele isikule, keskmise, raske või sügava puudega isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule isikutunnistuse väljaandmise taotluse läbivaatamise eest koos reisidokumendi väljaandmise taotluse läbivaatamisega tasutakse riigilõivu 35 eurot. Nimetatud isikule elamisloa väljaandmise taotluse läbivaatamise eest koos reisidokumendi väljaandmise taotluse läbivaatamisega tasutakse riigilõivu 40 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu vastavalt 30 või 35 eurot.
+(13) Alla 18-aastasele isikule, keskmise, raske või sügava puudega isikule ja üldtingimustel Eesti vanaduspensioni ikka jõudnud isikule isikutunnistuse väljaandmise taotluse läbivaatamise eest koos reisidokumendi väljaandmise taotluse läbivaatamisega tasutakse riigilõivu 35 eurot ja välisesinduses 65 eurot. Nimetatud isikule elamisloakaardi väljaandmise taotluse läbivaatamise eest koos reisidokumendi väljaandmise taotluse läbivaatamisega tasutakse riigilõivu 40 eurot. Kui nimetatud toimingut taotletakse Politsei- ja Piirivalveameti iseteeninduskeskkonna kaudu, tasutakse riigilõivu vastavalt 30 või 35 eurot.
 
 (14) Isiku soovil isikutunnistuse väljaandmise taotluse läbivaatamise eest kahe tööpäeva jooksul tasutakse riigilõivu 250 eurot.
 
@@ -40,13 +40,15 @@
 
 (19) Euroopa Liidu tagasipöördumistunnistuse väljaandmise taotluse läbivaatamise eest tasutakse riigilõivu järgmiselt:
 
-- 1) 20 eurot, kui reisidokument on kadunud, varastatud või hävinud või kui taotlejal ei ole seda muul põhjusel võimalik mõistliku aja jooksul saada;
+- 1) 35 eurot, kui reisidokument on kadunud, varastatud või hävinud või kui taotlejal ei ole seda muul põhjusel võimalik mõistliku aja jooksul saada;
 
-- 2) 100 eurot, kui reisidokument on kehtivuse kaotanud;
+- 2) 160 eurot, kui reisidokument on kehtivuse kaotanud;
 
-- 3) 45 eurot, kui tegemist on alla üheaastase lapsega, kellele ei ole eelnevalt väljastatud isikut tõendavat dokumenti.
+- 3) 55 eurot, kui tegemist on alla üheaastase lapsega, kellele ei ole varem väljastatud isikut tõendavat dokumenti.
 
-(20) Käesoleva paragrahvi lõikes 1, 2, 3, 7, 8, 10, 11 või 13 nimetatud dokumendi välisesinduses või aukonsuli kaudu väljastamise eest tasutakse dokumendi taotlemisel riigilõivu 20 eurot.
+(20) Käesoleva paragrahvi lõikes 1, 2, 3, 7, 8, 10, 11 või 13 nimetatud dokumendi välisesinduses või aukonsuli kaudu väljastamise eest tasutakse dokumendi taotlemisel riigilõivu 35 eurot.
+
+(20¹) Käesoleva paragrahvi lõigetes 1, 2, 3, 7, 8, 10, 11 ja 13 nimetatud ühe või mitme taotluse samaaegse esitamise eest välisriigis väljaspool välisesinduse ruume tasutava riigilõivu kogusummale lisandub 20 eurot.
 
 (21) Isiku soovil isikutunnistuse, elamisloakaardi või reisidokumendi väljastamise eest Politsei- ja Piirivalveameti turvalise teenuse osutaja kaudu tasutakse riigilõivu käesoleva paragrahvi lõigetes 1–3¹, 8, 11 ja 12 sätestatud riigilõivumäärast 10 eurot vähem.
 

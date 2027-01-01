@@ -6,7 +6,7 @@
 
 (3) Paragrahvi 23 järgi väljastatud ajutine liputunnistus peab sisaldama märget, et tunnistus on väljastatud esimeseks üleviimisreisiks. Ajutisele liputunnistusele tuleb märkida reisi marsruut ja planeeritav kestus.
 
-(4) Käesoleva seaduse § 10 lõike 2 ja § 23 lõike 1 alusel väljastatud ajutisele liputunnistusele laeva registreerimisnumbrit ei kanta.
+(4) Käesoleva seaduse § 23 lõike 1 alusel väljastatud ajutisele liputunnistusele laeva registreerimisnumbrit ei kanta.
 
 (5) Käesoleva seaduse § 24 lõikes 1 nimetatud laevale väljastatud ajutine liputunnistus peab lisaks samas lõikes nimetatud andmetele sisaldama viidet välislepingule, millest tuleneb Eesti riigilipu kandmise õigus.
 
