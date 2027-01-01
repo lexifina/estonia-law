@@ -40,6 +40,8 @@
 
 - 4) avalike ürituste kulud;
 
+- 4¹) uuringute ja andmekorje kulud;
+
 - 5) muud poliitilise tegevuse kulud.
 
 (10) Käesoleva paragrahvi lõike 8 punktis 3 nimetatud majandamiskulud on käesoleva seaduse tähenduses kontori rendi- ja kommunaalkulud, transpordi-, kütuse-, side-, põhivara kulumi-, kindlustus-, väikevahendite ja muud sellised kulud.
