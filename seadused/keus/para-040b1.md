@@ -40,8 +40,8 @@
 
 - 6) muud korraldusküsimused.
 
-(3) Kiirgusallikate ja tuumamaterjalide omadusi ning nende asukohaks olevaid ruume ja füüsilise kaitse meetmeid käsitlev teave on keskkonnaotsuste infosüsteemis asutusesiseseks kasutamiseks, et tagada kiirgusallikate ja tuumamaterjali ohutus ja füüsiline kaitse.
+(3) [Kehtetu]
 
-(3¹) Käesoleva paragrahvi lõikes 3 sätestatud teabele ning avaliku teabe seaduse § 35 lõike 1 punktide 9 ja 10 alusel kiirgusallikat või tuumamaterjali puudutavale teabele kehtestatava juurdepääsupiirangu puhul ei kohaldata avaliku teabe seaduse § 40 lõikes 1 sätestatud juurdepääsupiirangu tähtaega. Juurdepääsupiirang kehtestatakse kuni kiirgustegevuse lõppemiseni, esialgu maksimaalselt 75 aastaks. Asutuse juht võib juurdepääsupiirangu tähtaega pikendada viie aasta kaupa, kuni juurdepääsupiirangu kehtestamise põhjus püsib.
+(3¹) [Kehtetu]
 
-(4) Keskkonnaotsuste infosüsteemi kaasvastutavad töötlejad on Keskkonnaamet ja Keskkonnaagentuur ning volitatud töötleja määratakse andmekogu põhimääruses.
+(4) Keskkonnaotsuste infosüsteemi kaasvastutavad töötlejad on Keskkonnaamet ja Keskkonnaagentuur. Kiirgusseaduse ning tuumaenergia ja -ohutuse seaduse kohases kiirgus- ja tuumaohutusalases tegevuses on kaasvastutav töötleja Tarbijakaitse ja Tehnilise Järelevalve Amet. Volitatud töötlejad määratakse andmekogu põhimääruses.
