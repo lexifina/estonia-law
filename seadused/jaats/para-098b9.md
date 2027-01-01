@@ -23,3 +23,5 @@
 (2) [Kehtetu]
 
 (3) Käesoleva seaduse § 98⁷ lõike 2 punktis 2 nimetatud jäätmeveo registreeringus ei märgita veetavaid jäätmekoguseid.
+
+(4) Käesoleva seaduse § 98⁷ lõike 2 punktis 3 nimetatud isiku jäätmete kogumise registreeringus märgitakse teave kalendriaastal käideldavate jäätmekoguste kohta summeeritult, eristades tava- ja ohtlikke jäätmeid.

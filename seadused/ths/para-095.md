@@ -8,7 +8,7 @@
 
 - 1) jäätmeveose saatedokumente;
 
-- 2) ohtlike jäätmete üleandmisel ohtlike jäätmete saatekirja;
+- 2) jäätmete üleandmisel jäätmeveo saatekirja;
 
 - 3) välisriigist sisse veetud jäätmete korral jäätmete sisse-, välja- ja läbiveo dokumente, mille vormid sisalduvad Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1013/2006 jäätmesaadetiste kohta (ELT L 190, 12.07.2006, lk 1–98) IA, IB ja VII lisas.
 
@@ -34,7 +34,7 @@
 
 - 1) jäätmete vastuvõtmise aeg;
 
-- 2) jäätmeveose saatedokumendi või ohtlike jäätmete saatekirja number;
+- 2) jäätmeveose saatedokumendi või jäätmeveo saatekirja number;
 
 - 3) jäätmeliik ja koodinumber, mis on kehtestatud jäätmeseaduse § 2 lõike 5 alusel;
 

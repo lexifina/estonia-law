@@ -8,6 +8,6 @@ Lisaks käesoleva seaduse § 83 lõikes 1 sätestatule keeldub loa andja ohtlike
 
 - 3) taotlejat või käesoleva seaduse § 78 lõikes 3 nimetatud vastutavat füüsilist isikut on korduvalt karistatud keskkonnavastase süüteo eest ning süüteo karistusandmed ei ole karistusregistrist kustutatud;
 
-- 4) taotlejal puuduvad tehnilised vahendid ja võimalus käesoleva seaduse §-s 64 nimetatud digitaalallkirjaga kinnitatud saatekirja koostamiseks autoriseeritud kasutajana ohtlike jäätmete saatekirjade andmekogus;
+- 4) taotlejal puuduvad tehnilised vahendid ja võimalus käesoleva seaduse §-s 117¹ nimetatud saatekirja esitamiseks keskkonnaotsuste infosüsteemi kaudu;
 
 - 5) taotleja ei suuda tõendada probleemtoodetest tekkinud jäätmete käitlemisel käesoleva seaduse § 26 lõike 3 alusel määratud taaskasutamise ja ringlussevõtu sihtarvude saavutamist.

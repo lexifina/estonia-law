@@ -50,7 +50,7 @@
 
 (8) Lisaks keskkonnaseadustiku üldosa seaduse § 62 lõikes 1 sätestatud juhtudele tunnistatakse jäätmehoidla käitamiseks antud jäätmeluba kehtetuks, kui:
 
-- 1) loa omaja ei ole tähtaja jooksul esitanud jäätmearuannet eelmise kalendriaasta kohta;
+- 1) loa omaja on jätnud korduvalt tähtajaks esitamata selle jäätmeloaga seotud jäätmearuande või on jätnud korduvalt esitamata jäätmeveo saatekirja, kui jäätmeveo saatekiri on nõutav;
 
 - 2) esinevad käesoleva paragrahvi lõikes 6 nimetatud asjaolud;
 

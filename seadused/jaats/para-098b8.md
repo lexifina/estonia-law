@@ -37,3 +37,5 @@
 (4) Registreeringu andja kontrollib registreeringu taotluse vastavust nõuetele kümne tööpäeva jooksul taotluse saamisest arvates. Kui taotletavaks tegevuseks ei ole vaja registreeringut või on vaja jäätmeluba, teavitab registreeringu andja sellest registreeringu taotlejat kümne tööpäeva jooksul taotluse saamisest arvates.
 
 (5) Käesoleva seaduse § 98⁷ lõike 2 punktis 2 nimetatud jäätmeveo registreeringu taotlemisel infot jäätmete koguste kohta ei esitata.
+
+(6) Kui käesoleva seaduse § 98⁷ lõike 2 punktis 3 nimetatud isik taotleb jäätmete kogumise registreeringut, esitab ta teabe kalendriaastal käideldavate jäätmekoguste kohta summeeritult, eristades tava- ja ohtlikke jäätmeid.
