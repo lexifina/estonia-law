@@ -1,3 +1,3 @@
-# § 236. Ekspertkomisjoni otsuse vaidlustamine
+# § 236. Haridus- ja Noorteameti otsuse vaidlustamine
 
-Ekspertkomisjoni otsuse peale võib kolmekümne päeva jooksul otsuse kättesaamise päevast arvates esitada kaebuse halduskohtule.
+Haridus- ja Noorteameti otsuse peale võib 30 päeva jooksul otsuse kättesaamise päevast arvates esitada kaebuse halduskohtule.

@@ -1,6 +1,6 @@
 # § 45. Perekonnaliikme alaline elamisõigus
 
-(1) Perekonnaliikmel, kes on tähtajalise elamisõiguse alusel Eestis elanud viis aastat järjest, on õigus alalisele elamisõigusele.
+(1) Perekonnaliikmel, kes on perekonnaliikme viibimisõiguse, viisa või tähtajalise elamisõiguse alusel Eestis elanud vähemalt viis aastat järjest, on õigus alalisele elamisõigusele.
 
 (2) Eestis tähtajalise elamisõigusega perekonnaliikmel on õigus alalisele elamisõigusele samal ajal Euroopa Liidu kodanikuga, kui Euroopa Liidu kodanikul tekib õigus alalisele elamisõigusele käesoleva seaduse § 40 lõike 2 alusel.
 

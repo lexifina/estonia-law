@@ -1,6 +1,6 @@
 # § 10. Eesti kodakondsuse saamine eriliste teenete eest
 
-(1) Käesoleva seaduse § 6 punktides 2–4 sätestatud tingimused võidakse jätta kohaldamata isiku puhul, kellel on erilisi teeneid Eesti riigi ees.
+(1) Käesoleva seaduse § 6 lõike 1 punktides 2–4 sätestatud tingimused võidakse jätta kohaldamata isiku puhul, kellel on erilisi teeneid Eesti riigi ees.
 
 (2) Erilisteks teeneteks loetakse saavutusi teaduse, kultuuri, spordi või muul alal.
 

@@ -16,9 +16,9 @@
 
 (2²) [Kehtetu]
 
-(3) Eksami sooritanud isikule antakse vastav tunnistus.
+(3) [Kehtetu]
 
-(4) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud eksperdikomisjoni otsuses ettenähtud ulatuses ja viisil.
+(4) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud otsuses ettenähtud ulatuses ja viisil.
 
 (5) Eesti Vabariigi põhiseaduse ja kodakondsuse seaduse tundmise eksamite korraldamiseks ja tunnistuste üle arvestuse pidamiseks asutab Vabariigi Valitsus andmekogu (edaspidi testide andmekogu).
 

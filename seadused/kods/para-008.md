@@ -14,8 +14,8 @@
 
 (3) Eesti keele oskust hinnatakse eksamil. Eksami läbiviimise korra kehtestab Vabariigi Valitsus.
 
-(4) Eksami sooritanud isikule antakse vastav tunnistus.
+(4) [Kehtetu]
 
 (5) Eksamit ei pea sooritama isik, kes on omandanud eesti keeles põhi-, kesk- või kõrghariduse.
 
-(6) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud eksperdikomisjoni otsuses ettenähtud ulatuses ja viisil.
+(6) Käesoleva seaduse § 35 3. lõikes nimetatud isik sooritab eksami käesoleva seaduse § 35 7. lõikes nimetatud otsuses ettenähtud ulatuses ja viisil.

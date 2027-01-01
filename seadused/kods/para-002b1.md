@@ -1,6 +1,6 @@
 # § 2¹. Eesti kodakondsuse saanud, taastanud või kaotanud isikute andmekogu
 
-(1) Eesti kodakondsuse saanud, taastanud või kaotanud isikute andmekogu (edaspidi käesolevas paragrahvis andmekogu) on valdkonna eest vastutava ministri asutatud andmekogu, mille põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
+(1) Eesti kodakondsuse saanud, taastanud või kaotanud isikute andmekogu (edaspidi käesolevas paragrahvis andmekogu) on riigi infosüsteemi kuuluv andmekogu, mille põhimääruse kehtestab valdkonna eest vastutav minister määrusega.
 
 (2) Andmekogu pidamise eesmärk on tagada avalik kord ja riigi julgeolek Eesti kodakondsuse saanud, taastanud või kaotanud isikute ning nende esitatud taotluste andmete töötlemise kaudu.
 

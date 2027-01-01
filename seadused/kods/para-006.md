@@ -1,12 +1,12 @@
 # § 6. Tingimused Eesti kodakondsuse saamiseks
 
-Välismaalane, kes soovib saada Eesti kodakondsust, peab:
+(1) Välismaalane, kes soovib saada Eesti kodakondsust, peab:
 
 - 1) olema vähemalt 15-aastane;
 
 - 2) omama pikaajalise elaniku elamisluba või alalist elamisõigust;
 
-- 2¹) olema elanud enne Eesti kodakondsuse saamise taotluse esitamise päeva Eestis elamisloa või elamisõiguse alusel vähemalt kaheksa aastat, millest viis aastat püsivalt;
+- 2¹) olema elanud enne Eesti kodakondsuse saamise taotluse esitamise päeva Eestis elamisloa või elamisõiguse alusel vähemalt kaheksa aastat, millest viimased viis aastat püsivalt;
 
 - 2²) [Kehtetu]
 
@@ -21,3 +21,5 @@ Välismaalane, kes soovib saada Eesti kodakondsust, peab:
 - 6) olema lojaalne Eesti riigile;
 
 - 7) andma vande: «Taotledes Eesti kodakondsust, tõotan olla ustav Eesti põhiseaduslikule korrale.»
+
+(2) Püsivalt Eestis elamine käesoleva seaduse tähenduses on välismaalase Eestis viibimine Eesti elamisloa või elamisõiguse alusel, kui tema peamine elukoht on Eestis.

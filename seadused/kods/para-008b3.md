@@ -18,7 +18,7 @@
 
 (5) Lepinguga võtab välismaalane kohustuse läbida keeleõpe kuni eesti keele B1-taseme saavutamiseni, täita käesoleva seaduse §-s 6 sätestatud tingimused ja esitada Eesti kodakondsuse taotlus ühe aasta jooksul pärast eesti keele B1-taseme eksami sooritamist.
 
-(6) Kui välismaalane ei vasta käesoleva paragrahvi lõikes 5 nimetatud tähtaja jooksul käesoleva seaduse § 6 punktis 2¹ sätestatud tingimusele, võib ta kokkuleppel keeleõppe korraldajaga esitada Eesti kodakondsuse taotluse kolme aasta jooksul pärast eesti keele B1-taseme eksami sooritamist.
+(6) Kui välismaalane ei vasta käesoleva paragrahvi lõikes 5 nimetatud tähtaja jooksul käesoleva seaduse § 6 lõike 1 punktis 2¹ sätestatud tingimusele, võib ta kokkuleppel keeleõppe korraldajaga esitada Eesti kodakondsuse taotluse kolme aasta jooksul pärast eesti keele B1-taseme eksami sooritamist.
 
 (7) Lepingu sõlminud välismaalasele, kellele on keeleõppes osalemiseks antud tasustamata õppepuhkust, makstakse ühe keeleoskustaseme kohta 20 kalendripäeva hüvitist tema keskmise palga alusel töölepingu seaduse § 29 lõike 8 alusel kehtestatud korras. Hüvitise arvutamise ülemmäär on Statistikaameti poolt viimati avaldatud Eesti aasta keskmine brutokuupalk.
 

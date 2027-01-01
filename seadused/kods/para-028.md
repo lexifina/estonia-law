@@ -8,9 +8,9 @@
 
 - 3) püüdnud vägivaldsel teel muuta Eesti põhiseaduslikku korda;
 
-- 4) Eesti kodakondsuse saamisel või taastamisel varjanud valeandmete esitamisega asjaolusid, mis oleksid välistanud talle Eesti kodakondsuse andmise või taastamise;
+- 4) Eesti kodakondsuse saamisel või taastamisel varjanud valeandmete esitamisega asjaolusid, mis oleksid välistanud talle Eesti kodakondsuse andmise või taastamise.
 
-- 5) mõne muu riigi kodakondsuses, kuid ei ole vabastatud Eesti kodakondsusest.
+- 5) [Kehtetu]
 
 (1¹) Eesti kodakondsuse võib ära võtta Vabariigi Valitsuse korraldusega isikult:
 
@@ -22,4 +22,4 @@
 
 (3) Käesoleva paragrahvi 1. ja 1¹. lõige ei laiene isikutele, kes on omandanud Eesti kodakondsuse sünniga.
 
-(4) Isiku suhtes, kes on saanud Eesti kodakondsuse alaealisena, kohaldatakse samuti käesoleva paragrahvi 1. lõike punktis 5 sätestatut, arvestades käesoleva seaduse § 3 1. lõikes sätestatud erisust.
+(4) [Kehtetu]
