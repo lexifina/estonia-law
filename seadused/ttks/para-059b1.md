@@ -30,6 +30,8 @@
 
 - 3) patsienti puudutavad meditsiinilised ja muud terviseandmed – raviprotsessi ja terviseseisundit kirjeldavad andmed, geneetilised andmed, terviseriskide, tervisekäitumise ja elustiili andmed ning muud tervisega seotud andmed;
 
+- 3¹) käesoleva seaduse §-s 59⁹ nimetatud usaldusisiku ja §-s 59¹⁰ nimetatud tunnistaja üldandmed ning nende allkirjade kujutised;
+
 - 4) dokumendi või andmestiku koostaja andmed – nimi, kood, tegevusluba, kutse või eriala ja kontaktandmed;
 
 - 4¹) patsiendile osutatavate teenustega seotud andmed – kutsed, soovitused ja teavitused ning tervishoiuteenusega seotud tagasiside küsimustikud;
@@ -47,6 +49,8 @@
 - 3) surmateatise ja surma põhjuse teatise andmeid kümme aastat;
 
 - 3¹) vastavustõendeid kaks aastat, kui infosüsteemi põhimääruses ei ole sätestatud lühemat tähtaega;
+
+- 3²) patsiendi elulõpu tahteavaldusi, mis on tühistatud, üks aasta;
 
 - 4) logisid vastavalt infosüsteemi põhimääruses sätestatule.
 
