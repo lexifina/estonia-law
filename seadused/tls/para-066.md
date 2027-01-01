@@ -1,6 +1,6 @@
 # § 66. Puhkusetasu hüvitamine riigieelarvest
 
-(1) Puhkusetasu käesoleva seaduse §-des 56 ja 57 ettenähtud põhipuhkuse 28 kalendripäeva ületava osa eest hüvitatakse kuni seitsme kalendripäeva ulatuses riigieelarvest.
+(1) Puhkusetasu käesoleva seaduse §-s 57 ettenähtud põhipuhkuse 28 kalendripäeva ületava osa eest hüvitatakse kuni seitsme kalendripäeva ulatuses riigieelarvest.
 
 (2) Puhkusetasu käesoleva seaduse §-s 65¹ ettenähtud puhkuse eest hüvitatakse riigieelarvest.
 
