@@ -60,6 +60,8 @@
 
 - 2) isikule teenuse osutamise lõpetamise andmed.
 
+(5³) Perepõhise asendushoolduse tugiteenuste osutaja kannab sotsiaalteenuste ja -toetuste andmeregistrisse hiljemalt teenuse osutamise kuule järgneva kuu kümnendaks kuupäevaks perepõhise asendushoolduse tugiteenust saanud isikute ning teenuse osutamise ja rahastamise andmed.
+
 (6) Sotsiaalkindlustusamet kannab sotsiaalteenuste ja -toetuste andmeregistrisse sotsiaalteenuste ja -toetuste andmeregistri põhimääruses kehtestatud korras järgmised andmed:
 
 - 1) andmed lastekaitseseaduse tähenduses abivajava lapse ning abivajava lapse juhtumiga seotud toimingute ja menetlustoimingute kohta, sealhulgas abivajava lapse sotsiaalteenust saama suunamise andmed;
