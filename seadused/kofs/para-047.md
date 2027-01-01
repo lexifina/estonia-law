@@ -1,6 +1,6 @@
 # § 47. Saneerimiskava
 
-(1) Saneerimiskava täitmise tulemusena peab kohaliku omavalitsuse üksus suutma rahuldada võlausaldajate nõuded vastavalt saneerimiskava tingimustele ning kohaliku omavalitsuse üksus ja kohaliku omavalitsuse üksuse arvestusüksus peavad rakendama finantsdistsipliini tagamise meetmeid.
+(1) Saneerimiskava täitmise tulemusena peab kohaliku omavalitsuse üksus suutma rahuldada võlausaldajate nõuded vastavalt saneerimiskava tingimustele ning kohaliku omavalitsuse üksus ja kohaliku omavalitsuse üksuse konsolideerimisgrupp peavad rakendama finantsdistsipliini tagamise meetmeid.
 
 (2) Saneerimiskava ja finantsplaani kehtivuse periood on nende koostamise aasta ning sellele järgnevad neli eelarveaastat.
 
@@ -34,7 +34,7 @@
 
 (6) Finantsplaan koostatakse eelarveosade kaupa, mis on liigendatud lisaks käesoleva seaduse § 5 lõikes 3 määratud detailsusele vähemalt raamatupidamise seaduse § 35 lõike 2 alusel kehtestatud riigi raamatupidamise üldeeskirjas ettenähtud kontoklassi või selle puudumisel kontoklassi täpsusele eelnevas väikseimas detailsuses vähemalt tegevusalade kaupa.
 
-(7) Finantsplaanis esitatakse saneerimiskava kehtivuse perioodiks iga aasta lõpu seisuga kohaliku omavalitsuse üksuse ja kohaliku omavalitsuse arvestusüksuse prognoositav:
+(7) Finantsplaanis esitatakse saneerimiskava kehtivuse perioodiks iga aasta lõpu seisuga kohaliku omavalitsuse üksuse ja kohaliku omavalitsuse konsolideerimisgrupi prognoositav:
 
 - 1) põhitegevuse tulem vastavalt käesoleva seaduse § 33 lõikele 1;
 
@@ -46,10 +46,10 @@
 
 (7¹) Kui Vabariigi Valitsus on otsustanud käesoleva seaduse § 50 lõike 1 punkti 1 kohaselt toetuse või laenu andmise riigieelarvest, tuleb vastav summa ette näha finantsplaanis ja selle kasutamise tingimused saneerimiskavas.
 
-(8) Kui raske finantsolukorra ohu kõrvaldamise menetlus on algatatud põhjusel, et kohaliku omavalitsuse üksuse arvestusüksus ei rakenda sõltuva üksuse tegevuse tõttu finantsdistsipliini tagamise meetmeid, siis:
+(8) Kui raske finantsolukorra ohu kõrvaldamise menetlus on algatatud põhjusel, et kohaliku omavalitsuse üksuse konsolideerimisgrupp ei rakenda tema valitseva mõju all oleva üksuse tegevuse tõttu finantsdistsipliini tagamise meetmeid, siis:
 
-- 1) võib vajaduse korral näha saneerimiskavas ette juhendid sõltuvate üksuste finantstegevuse suunamiseks;
+- 1) võib vajaduse korral näha saneerimiskavas ette juhendid kohaliku omavalitsuse üksuse valitseva mõju all olevate üksuste finantstegevuse suunamiseks;
 
-- 2) esitatakse finantsplaanis sõltuvate üksuste prognoosid põhitegevuse tulude, põhitegevuse kulude, investeerimistegevuse, finantseerimistegevuse ja likviidsete varade muutuse kohta, prognoositav ülejääk või puudujääk ning netovõlakoormus saneerimiskava koostamise aasta ja iga nelja eelseisva eelarveaasta kohta.
+- 2) esitatakse finantsplaanis kohaliku omavalitsuse üksuse valitseva mõju all olevate üksuste prognoosid põhitegevuse tulude, põhitegevuse kulude, investeerimistegevuse, finantseerimistegevuse ja likviidsete varade muutuse kohta, prognoositav ülejääk või puudujääk ning netovõlakoormus saneerimiskava koostamise aasta ja iga nelja eelseisva eelarveaasta kohta.
 
 (9) Saneerimiskava ja finantsplaan on lubatud koostada selliselt, et Regionaal- ja Põllumajandusministeeriumiga kooskõlastatult võib tervishoiuteenuste korraldamise seaduse mõistes tervishoiuteenuse osutaja suurendada vajaduse korral oma netovõlakoormust kuni 60 protsendini põhitegevuse tulude mahust, kui seejuures tagatakse käesoleva paragrahvi lõike 1 tingimuste täitmine.

@@ -12,7 +12,7 @@
 
 - 3) ülevaade eelseisvaks eelarveaastaks kavandatavatest investeeringutest koos maksumuste ja finantseerimisallikatega;
 
-- 3¹) kohaliku omavalitsuse üksuse ja tema arvestusüksuse oodatav põhitegevuse tulemi väärtus ja netovõlakoormus eelseisva eelarveaasta lõpuks;
+- 3¹) kohaliku omavalitsuse üksuse ja tema konsolideerimisgrupi oodatav põhitegevuse tulemi väärtus ja netovõlakoormus eelseisva eelarveaasta lõpuks;
 
 - 4) ülevaade finantsdistsipliini tagamise meetmete rakendamise menetluse ajal eelarvestrateegias või raske finantsolukorra ohu kõrvaldamise menetluse ajal saneerimiskavas eelseisvaks eelarveaastaks kavandatud tegevuste või meetmete kohta;
 

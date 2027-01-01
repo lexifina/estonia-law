@@ -16,6 +16,6 @@ Käesolevas seaduses kasutatakse mõisteid järgmises tähenduses:
 
 - 7) investeering – põhivara soetus ja sellega kaasnev käibemaksukulu seoses objekti ehitamise või renoveerimisega või vara soetamisega;
 
-- 8) kohaliku omavalitsuse üksuse arvestusüksus – kohaliku omavalitsuse üksus ja temast sõltuv üksus;
+- 8) kohaliku omavalitsuse üksuse konsolideerimisgrupp – kohaliku omavalitsuse üksus ning tema valitseva mõju all olev äriühing, sihtasutus ja mittetulundusühing.
 
-- 9) sõltuv üksus – raamatupidamise seaduse mõistes kohaliku omavalitsuse üksuse otsese või kaudse valitseva mõju all olev üksus, kes on saanud kohaliku omavalitsuse üksuselt, riigilt, muult avalik-õiguslikult juriidiliselt isikult või eelnimetatud isikute valitseva mõju all olevatelt üksustelt üle poole tuludest või kes on saanud toetust ja renditulu kohaliku omavalitsuse üksustelt ja nende valitseva mõju all olevatelt üksustelt rohkem kui 10 protsenti vastava aasta põhitegevuse tuludest.
+- 9) [Kehtetu]

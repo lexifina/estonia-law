@@ -1,6 +1,6 @@
 # § 39. Finantsdistsipliini tagamise meetmete rakendamata jätmine
 
-(1) Kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse arvestusüksus ei rakenda finantsdistsipliini tagamise meetmeid, kui:
+(1) Kohaliku omavalitsuse üksus või kohaliku omavalitsuse üksuse konsolideerimisgrupp ei rakenda finantsdistsipliini tagamise meetmeid, kui:
 
 - 1) aruandeaasta lõpu seisuga oli põhitegevuse tulem väiksem käesoleva seaduse § 33 lõikes 2 nimetatud lubatavast väärtusest või
 

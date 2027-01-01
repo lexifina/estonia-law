@@ -16,7 +16,7 @@
 
 (6) Käesoleva paragrahvi lõikes 5 nimetatud eelnõude kooskõlastamiseks esitab kohaliku omavalitsuse üksuse volikogu õigusakti eelnõu koos seletuskirjaga Regionaal- ja Põllumajandusministeeriumile.
 
-(7) Regionaal- ja Põllumajandusministeerium jätab esitatud õigusakti eelnõu kooskõlastamata, kui selle vastuvõtmine vähendab kohaliku omavalitsuse üksuse ja temast sõltuva üksuse sissetulekuid, suurendab nende väljaminekuid, vähendab varade mahtu või suurendab kohustuste mahtu võrreldes vastuvõetud eelarvega. Kooskõlastamata jätmise korral lisab Regionaal- ja Põllumajandusministeerium põhjendused.
+(7) Regionaal- ja Põllumajandusministeerium jätab esitatud õigusakti eelnõu kooskõlastamata, kui selle vastuvõtmine vähendab kohaliku omavalitsuse üksuse ja tema valitseva mõju all oleva üksuse sissetulekuid, suurendab nende väljaminekuid, vähendab varade mahtu või suurendab kohustuste mahtu võrreldes vastuvõetud eelarvega. Kooskõlastamata jätmise korral lisab Regionaal- ja Põllumajandusministeerium põhjendused.
 
 (8) Kümne tööpäeva jooksul raske finantsolukorra ohu väljakuulutamisest arvates nimetab kohaliku omavalitsuse üksus volitatud isiku, kes võtab komisjoni tööst osa hääleõiguseta.
 

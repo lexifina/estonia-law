@@ -6,7 +6,7 @@
 
 (3) Komisjon moodustatakse alalisena ning selle liikmeteks on kolm Regionaal- ja Põllumajandusministeeriumi ametnikku ja kaks üleriigilise omavalitsusüksuste liidu nimetatud isikut. Komisjoni esimeheks on Regionaal- ja Põllumajandusministeeriumi ametnik. Komisjon võib oma töösse kaasata eksperte.
 
-(4) Komisjoni liige peab olema raske finantsolukorra ohus oleva kohaliku omavalitsuse üksusest ja temast sõltuvast üksusest sõltumatu.
+(4) Komisjoni liige peab olema raske finantsolukorra ohus oleva kohaliku omavalitsuse üksusest ja tema valitseva mõju all olevast üksusest sõltumatu.
 
 (5) Komisjoni töö teenindamise tagab Regionaal- ja Põllumajandusministeerium.
 

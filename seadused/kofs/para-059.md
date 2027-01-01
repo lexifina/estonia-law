@@ -49,3 +49,11 @@
 (16) 2020. aastal esitab kohaliku omavalitsuse üksus Rahandusministeeriumile andmed eelarvestrateegia kohta hiljemalt 15. detsembriks.
 
 (17) 2020. aastal võib valla- või linnavalitsus täita käesoleva seaduse § 22 lõike 2 punktis 2 sätestatut osaliselt, põhjendades seda eelarve eelnõu seletuskirjas.
+
+(18) Käesoleva seaduse § 29 lõike 3 punkti 6 rakendatakse esmakordselt 2026. aasta majandusaasta aruande koostamisel.
+
+(19) Kui käesolev seadus ei ole sätestanud teisiti, ei kohaldata kohaliku omavalitsuse üksuse valitseva mõju all oleva äriühingu, sihtasutuse ja mittetulundusühingu enne 2027. aasta 1. jaanuari hoiusele paigutatud vahendite, omandatud aktsia ja osa ning antud ja võetud laenu suhtes käesoleva seaduse § 36 lõikeid 1² ja 1³, lõike 2 punkte 2 ja 3 ja lõiget 2¹ ning käesoleva seaduse 2027. aasta 1. jaanuaril jõustunud redaktsiooni § 36 lõike 2 punkti 1, § 37 lõikeid 1–2¹ ja 2⁴ ning § 38 lõiget 4.
+
+(20) Käesoleva seaduse § 39 lõike 1 rakendamisel loetakse kohaliku omavalitsuse üksuse konsolideerimisgrupi suhtes esimeseks aruandeaastaks 2027. aasta.
+
+(21) Käesoleva seaduse § 39 lõike 1 punktide 1 ja 1¹ rakendamisel peab põhitegevuse tulemi suurus katma finantskulud esmakordselt 2027. aasta 31. detsembri seisuga.

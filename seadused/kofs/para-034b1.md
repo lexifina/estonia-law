@@ -1,6 +1,6 @@
 # § 34¹. Finantsdistsipliini tagamise meetmete rakendamisega arvestamine investeeringutoetuste andmisel
 
-(1) Riigieelarvest investeeringutoetuse saamiseks riigieelarve seaduse § 50 lõikes 5 sätestatud tingimustel peavad kohaliku omavalitsuse üksus ja tema arvestusüksus kinni pidama järgmistest nõuetest:
+(1) Riigieelarvest investeeringutoetuse saamiseks riigieelarve seaduse § 50 lõikes 5 sätestatud tingimustel peavad kohaliku omavalitsuse üksus ja tema konsolideerimisgrupp kinni pidama järgmistest nõuetest:
 
 - 1) taotluse esitamise aastale eelnenud aasta põhitegevuse tulem peab vastama käesoleva seaduse § 33 lõikes 2 nimetatud lubatavale väärtusele, välja arvatud käesoleva lõike punktis 2 nimetatud juhul;
 
@@ -14,7 +14,7 @@
 
 (3) [Kehtetu]
 
-(4) Kui toetuse taotlejaks on kohaliku omavalitsuse üksus või temast sõltuv üksus või nad panustavad teise taotleja projekti omafinantseeringusse ning käesoleva paragrahvi lõigetes 1 ja 2 nimetatud nõuded ei ole täidetud, jätab toetuse andja selle projekti investeeringute kavast välja või taotluse rahuldamata, välja arvatud käesoleva paragrahvi lõikes 5 nimetatud juhul.
+(4) Kui toetuse taotlejaks on kohaliku omavalitsuse üksus või tema valitseva mõju all olev üksus või nad panustavad teise taotleja projekti omafinantseeringusse ning käesoleva paragrahvi lõigetes 1 ja 2 nimetatud nõuded ei ole täidetud, jätab toetuse andja selle projekti investeeringute kavast välja või taotluse rahuldamata, välja arvatud käesoleva paragrahvi lõikes 5 nimetatud juhul.
 
 (5) Kui taotluse menetlemise ajal ei ole täidetud käesoleva paragrahvi lõigetes 1 ja 2 nimetatud nõuded, kuid on võimalik projekt jooksval aastal või eelseisvatel aastatel ellu viia, võib toetuse andja teha taotluse rahuldamise otsuse kõrvaltingimusega. Otsuses määratakse tähtpäev, mis ajaks tuleb käesoleva paragrahvi lõigetes 1 ja 2 sätestatud nõuded täita.
 

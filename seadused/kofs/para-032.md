@@ -1,6 +1,6 @@
 # § 32. Finantsdistsipliini tagamise meetmed
 
-(1) Kohaliku omavalitsuse üksuse finantsdistsipliini tagamise meetmed on kinnipidamine kohaliku omavalitsuse üksuse ja kohaliku omavalitsuse üksuse arvestusüksuse:
+(1) Kohaliku omavalitsuse üksuse finantsdistsipliini tagamise meetmed on kinnipidamine kohaliku omavalitsuse üksuse ja kohaliku omavalitsuse üksuse konsolideerimisgrupi:
 
 - 1) põhitegevuse tulemi lubatavast väärtusest käesoleva seaduse § 33 tähenduses;
 
@@ -10,7 +10,7 @@
 
 - 1) kohaliku omavalitsuse üksuse kohta aruandeaasta lõpu seisuga;
 
-- 2) kohaliku omavalitsuse üksuse arvestusüksuse kohta konsolideerituna aruandeaasta lõpu seisuga.
+- 2) kohaliku omavalitsuse üksuse konsolideerimisgrupi kohta konsolideerituna aruandeaasta lõpu seisuga.
 
 (3) Konsolideerimine toimub vastavalt raamatupidamise seaduse § 27 lõikele 4.
 

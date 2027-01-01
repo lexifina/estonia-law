@@ -1,6 +1,6 @@
 # § 40. Finantsdistsipliini tagamise meetmete rakendamise menetlus
 
-(1) Finantsdistsipliini tagamise meetmete rakendamise menetlust (edaspidi korrigeerimismenetlus) alustatakse, kui käesoleva seaduse § 39 lõike 3 alusel on tuvastatud, et kohaliku omavalitsuse üksuse või kohaliku omavalitsuse üksuse arvestusüksuse:
+(1) Finantsdistsipliini tagamise meetmete rakendamise menetlust (edaspidi korrigeerimismenetlus) alustatakse, kui käesoleva seaduse § 39 lõike 3 alusel on tuvastatud, et kohaliku omavalitsuse üksuse või kohaliku omavalitsuse üksuse konsolideerimisgrupi:
 
 - 1) põhitegevuse tulem oli kahe järjestikuse aruandeaasta lõpu seisuga väiksem käesoleva seaduse § 33 lõikes 2 nimetatud lubatavast väärtusest või
 
