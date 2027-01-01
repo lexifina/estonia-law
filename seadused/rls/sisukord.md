@@ -32,6 +32,8 @@
 
     - 4. jaotis Täiskasvanute koolituse seaduse alusel tehtavad toimingud
 
+    - 5. jaotis Keeleseaduse alusel tehtavad toimingud
+
 - 5. peatükk Justiits- ja Digiministeeriumi valitsemisala toimingud
 
   - 1. jagu Kohtu toimingud
@@ -240,6 +242,8 @@
 
     - 10. jaotis Atmosfääriõhu kaitse seaduse alusel tehtavad toimingud
 
+    - 11. jaotis Kiirgusseaduse ning tuumaenergia ja -ohutuse seaduse alusel tehtavad toimingud
+
   - 7. jagu Transpordiameti toimingud maismaatranspordi valdkonnas
 
   - 8. jagu Nimemärgiste riikliku registri toimingud
@@ -403,6 +407,8 @@
     - 1. jaotis Strateegilise kauba seaduse alusel tehtavad toimingud
 
     - 2. jaotis Rahvusvahelise sanktsiooni seaduse alusel tehtavad toimingud
+
+    - 3. jaotis Konsulaarteenused
 
   - 2. jagu Eesti välisesinduse toimingud
 
