@@ -4,7 +4,7 @@
 
 (2) Riigieelarvest ei rahastata erihoolekandeteenuse, välja arvatud kohtumääruse alusel ööpäevaringse erihooldusteenuse osutamist:
 
-- 1) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud dementsuse diagnoosiga isikule, kellel ei ole dementsuse diagnoosile lisaks muud raske, sügava või püsiva kuluga psüühikahäiret;
+- 1) riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud dementsuse diagnoosiga isikule, kellel ei ole dementsuse diagnoosile lisaks muud psüühikahäiret;
 
 - 2) isikule, kellel on sõltuvus alkoholist või narkootilisest ainest põhihaigusena.
 

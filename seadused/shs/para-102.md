@@ -6,7 +6,7 @@
 
 - 2) tagama ööpäevaringse erihooldusteenuse osutamise ruumidesse sisenemise ja ruumidest väljumise kontrolli;
 
-- 3) tagama teenust saavate täisealiste isikute turvalisuse, ohutuse ja ettenähtud teenuse osutamise, kui ööpäevaringset erihooldusteenust osutatakse käesoleva seaduse § 101 lõikes 1 nimetatud täisealistele isikutele, äärmusliku abi- ja toetusvajadusega täisealistele isikutele ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealistele isikutele samades ruumides;
+- 3) tagama teenust saavate täisealiste isikute turvalisuse, ohutuse ja ettenähtud teenuse osutamise, kui ööpäevaringset erihooldusteenust osutatakse käesoleva seaduse § 101 lõikes 1 nimetatud täisealistele isikutele, äärmusliku abi- ja toetusvajadusega täisealistele isikutele ja ebastabiilse remissiooniga psüühikahäirega täisealistele isikutele samades ruumides;
 
 - 4) tagama ööpäevaringse erihooldusteenuse osutamise ruumides, mis paiknevad teiste ööpäevaringsete hooldusteenuste ruumidest eraldi.
 
@@ -22,4 +22,4 @@
 
 (7) [Kehtetu]
 
-(8) Ööpäevaringset erihooldusteenust, välja arvatud majutamist, võib kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele osutada käesoleva seaduse § 101 lõikes 1 nimetatud täisealiste isikutega, äärmusliku abi- ja toetusvajadusega täisealiste isikutega ja ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega täisealiste isikutega samades ruumides ja samal ajal, arvestades käesoleva seaduse §-s 103 sätestatut.
+(8) Ööpäevaringset erihooldusteenust, välja arvatud majutamist, võib kohtumäärusega hoolekandeasutusse paigutatud täisealistele isikutele osutada käesoleva seaduse § 101 lõikes 1 nimetatud täisealiste isikutega, äärmusliku abi- ja toetusvajadusega täisealiste isikutega ja ebastabiilse remissiooniga psüühikahäirega täisealiste isikutega samades ruumides ja samal ajal, arvestades käesoleva seaduse §-s 103 sätestatut.

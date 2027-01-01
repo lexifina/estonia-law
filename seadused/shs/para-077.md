@@ -10,4 +10,4 @@
 
 (5) Sotsiaalkindlustusamet sõlmib teenuseosutajatega, kellele on väljastatud tegevusluba käesolevas jaos nimetatud teenuse osutamiseks, lepingu kolme kuu jooksul pärast iga-aastase riigieelarve seaduse väljakuulutamist. Kui Sotsiaalkindlustusamet avaldab kalendriaasta jooksul lisateate lepingu sõlmimise kavatsuse kohta, sõlmib ta kolme kuu jooksul pärast käesoleva paragrahvi lõikes 3 nimetatud lisateate avaldamist lepingu teenuseosutajatega, kellele on väljastatud tegevusluba käesolevas jaos nimetatud teenuse osutamiseks.
 
-(6) Sotsiaalkindlustusamet võib keelduda teenuseosutajaga lepingu sõlmimisest, kui tegevusloa väljaandja on teinud teenuseosutajale ettekirjutuse käesolevas seaduses või selle alusel kehtestatud nõuetele mittevastavuse tõttu.
+(6) Sotsiaalkindlustusamet võib keelduda teenuseosutajaga lepingu sõlmimisest, kui Sotsiaalkindlustusamet on viimase kolme aasta jooksul teenuseosutajaga sõlmitud lepingu ühepoolselt üles öelnud kohustuste rikkumise tõttu või teenuseosutajale on tehtud ettekirjutus seaduses või seaduse alusel kehtestatud nõuetele mittevastavuse tõttu.

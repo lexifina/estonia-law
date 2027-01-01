@@ -2,7 +2,7 @@
 
 Õigus saada töötamise toetamise teenust on täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud isikul, kes vastab järgmistele tingimustele:
 
-- 1) tal on raske, sügava või püsiva kuluga psüühikahäire;
+- 1) tal on psüühikahäire;
 
 - 1¹) tal on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud juhul, kui ta on jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka;
 

@@ -6,7 +6,7 @@
 
 (3) Sõjaseisukorra ajal lõpetab teenuseosutaja käesoleva seaduse § 80 lõike 1 punktis 1 sätestatud juhul majutamisega erihoolekandeteenuse osutamise suunamisotsuse alusel, kui isik ei kasuta teenust kauem kui 14 päeva, välja arvatud statsionaarse tervishoiuteenuse osutamise korral.
 
-(4) Eriolukorra, erakorralise või sõjaseisukorra ajal pikenevad käesoleva seaduse § 71 lõigetes 6 ja 7 sätestatud tähtajad 14 päevani.
+(4) [Kehtetu]
 
 (5) Eriolukorra, erakorralise või sõjaseisukorra ajal võib Sotsiaalkindlustusamet valdkonna eest vastutava ministri ettepanekul pikendada erihoolekandeteenuse osutamise suunamisotsuse tähtaega kuni eriolukorrast, erakorralisest või sõjaseisukorrast tingitud ümberkorralduse vajaduse äralangemiseni.
 

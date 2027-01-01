@@ -14,11 +14,11 @@
 
 (1²) Sotsiaalkindlustusamet võib lisaks käesoleva paragrahvi lõikes 1 sätestatule lepingu alusel hüvitada kasutamata erihoolekandeteenuse päevade kulud erihoolekandeteenuse osutajale, kes osutab päeva- ja nädalahoiuteenust. Hüvitatakse iga kuu esitatud arvete alusel arvel märgitud ulatuses, kuid kõige rohkem 65 protsenti käesoleva seaduse § 72 lõike 5 punkti 1 alusel kehtestatud teenuse maksimaalsest maksumusest.
 
-(2) Kui erihoolekandeteenust saama suunatud isik ei pöördu teenuseosutaja poole teenuse osutamise alustamiseks käesoleva seaduse § 71 lõigetes 6 ja 7 sätestatud tähtaja jooksul, tasub Sotsiaalkindlustusamet teenuseosutajale selle erihoolekandeteenuse osutamise eest, mida saama isik on suunatud, riigieelarvest makstavat tasu esitatud arve alusel. Tasu makstakse kõige rohkem kolme päeva ulatuses igapäevaelu toetamise teenuse, töötamise toetamise teenuse ja toetatud elamise teenuse puhul, seitsme päeva ulatuses kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse ning ööpäevaringse erihooldusteenuse puhul ning kümne päeva ulatuses sundravilt või tahtevastaselt ravilt vabaneva ja kohtumäärusega erihoolekandeteenust saama suunatud isiku puhul.
+(2) Kui erihoolekandeteenust saama suunatud isik ei pöördu teenuseosutaja poole teenuse osutamise alustamiseks käesoleva seaduse § 71 lõikes 6 sätestatud tähtaja jooksul, tasub Sotsiaalkindlustusamet teenuseosutajale selle erihoolekandeteenuse osutamise eest, mida saama isik on suunatud, riigieelarvest makstavat tasu esitatud arve alusel, kuid kõige rohkem 30 päeva ulatuses.
 
 (3) Sotsiaalkindlustusamet jätkab erihoolekandeteenuse osutajale selle teenuse osutamise eest, mida isik on õigustatud saama, riigieelarvest makstava tasu maksmist juhul, kui:
 
-- 1) isik ei kasuta igapäevaelu toetamise teenust, töötamise toetamise teenust, toetatud elamise teenust ning päeva- ja nädalahoiuteenust vähemalt minimaalses mahus kuni kaks kuud järjest või kogukonnas elamise teenust ja ööpäevaringset erihooldusteenust kuni kaks kuud järjest – aja eest, millal isik teenust ei kasutanud, kuid kõige rohkem nelja kuu ulatuses ühe aasta jooksul;
+- 1) isik ei kasuta igapäevaelu toetamise teenust, töötamise toetamise teenust, toetatud elamise teenust ning päeva- ja nädalahoiuteenust vähemalt minimaalses mahus kuni kaks kuud järjest või neljal kuul ühe aasta jooksul või kogukonnas elamise teenust ja ööpäevaringset erihooldusteenust kuni kaks kuud järjest – aja eest, millal isik teenust ei kasutanud, kuid kõige rohkem nelja kuu ulatuses ühe aasta jooksul;
 
 - 2) isik ei kasuta erihoolekandeteenust rohkem kui kuus kuud järjest statsionaarse tervishoiuteenuse saamise tõttu – statsionaarse tervishoiuteenuse saamise aja jooksul, kuid kõige rohkem kuue kuu ulatuses ühe aasta jooksul;
 

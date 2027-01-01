@@ -2,7 +2,7 @@
 
 (1) Õigus saada ööpäevaringset erihooldusteenust on täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud täisealisel isikul, kes vastab järgmistele tingimustele:
 
-- 1) täisealisel isikul on raske, sügava või püsiva kuluga psüühikahäire;
+- 1) täisealisel isikul on psüühikahäire;
 
 - 2) [Kehtetu]
 
@@ -18,13 +18,13 @@
 
 - 8) täisealine isik ei tule toime igapäevaelu toimingutega või vajab selleks olulisel määral pidevat kõrvalabi ja juhendamist.
 
-(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud täisealistele isikutele on õigus saada ööpäevaringset erihooldusteenust täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud täisealisel isikul, kellel on ebastabiilse remissiooniga raske, sügav või püsiva kuluga psüühikahäire, ning:
+(2) Lisaks käesoleva paragrahvi lõikes 1 nimetatud täisealistele isikutele on õigus saada ööpäevaringset erihooldusteenust täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud täisealisel isikul, kellel on ebastabiilse remissiooniga psüühikahäire, ning:
 
 - 1) kes vastab käesoleva paragrahvi lõike 1 punktides 4–6 sätestatud tingimustele ja
 
 - 2) kellel on tuvastatud töövõimetoetuse seaduse alusel puuduv töövõime, välja arvatud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka jõudnud täisealine isik.
 
-(2¹) Ebastabiilse remissiooniga raske, sügava või püsiva kuluga psüühikahäirega isikuks loetakse ööpäevaringse erihooldusteenuse puhul täisealist isikut, kellel vahelduvad paranemise ja haiguse ägenemise hood pidevalt ning kelle seisund on sageli muutuv.
+(2¹) Ebastabiilse remissiooniga psüühikahäirega isikuks loetakse ööpäevaringse erihooldusteenuse puhul täisealist isikut, kellel vahelduvad paranemise ja haiguse ägenemise hood pidevalt ning kelle seisund on sageli muutuv.
 
 (3) Lisaks käesoleva paragrahvi lõigetes 1 ja 2 nimetatud täisealistele isikutele on õigus saada ööpäevaringset erihooldusteenust täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud täisealisel isikul, kellel on äärmuslik abi- ja toetusvajadus ning:
 

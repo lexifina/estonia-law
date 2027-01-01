@@ -4,13 +4,15 @@
 
 (1¹) Päeva- ja nädalahoiuteenust saama suunatud isik tasub omaosaluse vastavalt teenuse kasutamise päevadele.
 
-(2) Kui isiku omaosalus kaetakse isiku riiklikust pensionist, kogumispensionist kogumispensionide seaduse tähenduses, töövõimetoetusest töövõimetoetuse seaduse tähenduses, sotsiaalmaksuga maksustatavast tulust sotsiaalmaksuseaduse tähenduses (edaspidi tulud), peab isikule pärast omaosaluse, tulumaksu, töötuskindlustusmakse ja kogumispensioni makse tasumist jääma isiklikuks kasutamiseks vähemalt 15 protsenti tema tuludest, mis tal oleks jäänud kasutamiseks pärast tulumaksu, töötuskindlustusmakse ja kogumispensioni makse tasumist.
+(2) Kui isik saab riiklikku pensioni või töövõimetoetust töövõimetoetuse seaduse tähenduses (edaspidi tulud), peab talle pärast omaosaluse ja tulumaksu tasumist jääma isiklikuks kasutamiseks vähemalt 15 protsenti nimetatud tuludest.
 
 (2¹) Kui isikule makstakse riikliku pensionikindlustuse seaduse alusel vanaduspensioni, mille suurus on 50 protsenti, või kui isik on esitanud avalduse pensioni maksmise peatamiseks, määrab Sotsiaalkindlustusamet isikule vanaduspensioni, mille suurus on 100 protsenti tema vanaduspensioni suurusest.
 
+(2²) Käesoleva paragrahvi lõikes 2 nimetatud töövõimetoetuse suuruseks loetakse puuduva töövõime korral Eesti Töötukassa veebilehel avaldatud kehtiva töövõimetoetuse päevamäära ja arvu 30 korrutis ümardatuna sendi täpsusega ning osalise töövõime korral 57 protsenti nimetatud korrutisest ümardatuna sendi täpsusega.
+
 (3) Kui isiku omaosaluse puudujääv osa on väiksem kui 2 eurot kalendrikuus, võib talle jääda isiklikuks kasutamiseks puudujääva osa võrra väiksem osa tuludest.
 
-(4) Käesoleva paragrahvi lõikes 2 nimetatud isiku sotsiaalmaksuga maksustatavat tulu, mis on võrdne tulumaksuseaduse § 23 kohase maksuvaba tuluga ühes arvestuslikus kalendrikuus, ei arvestata käesoleva jao tähenduses isiku tulude hulka.
+(4) [Kehtetu]
 
 (5) Kogukonnas elamise teenust, päeva- ja nädalahoiuteenust ning ööpäevaringset erihooldusteenust saama suunatud isiku omaosaluse maksimaalne maksumus kehtestatakse igaks eelarveaastaks riigieelarvega.
 

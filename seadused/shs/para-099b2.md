@@ -2,7 +2,7 @@
 
 Õigus saada päeva- ja nädalahoiuteenust on täisealisel isikul, välja arvatud käesoleva seaduse § 72 lõikes 2 nimetatud isikul, kes vastab järgmistele tingimustele:
 
-- 1) tal on raske, sügava või püsiva kuluga psüühikahäire ja mõõdukas, raske, sügav või muu täpsustatud või täpsustamata intellektipuue;
+- 1) tal on psüühikahäire ja mõõdukas, raske, sügav või muu täpsustatud või täpsustamata intellektipuue;
 
 - 2) tal on töövõimetoetuse seaduse alusel tuvastatud puuduv töövõime, välja arvatud juhul, kui ta on jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud vanaduspensioniikka;
 

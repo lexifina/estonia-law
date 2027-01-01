@@ -14,6 +14,8 @@
 
 - 6) andmed Eesti Töötukassa osutatud tööturuteenuste kohta.
 
+(1¹) Sotsiaalkindlustusamet võib isiku sotsiaalse rehabilitatsiooni teenuse vajaduse hindamisel kasutada kohaliku omavalitsuse üksuse tehtud abivajaduse hindamise andmeid toimetuleku, ühiskonnaelus osalemise, sealhulgas tegevusvõime ja elukeskkonna kohta, välja arvatud isiku majandusliku olukorra andmeid.
+
 (2) Käesoleva seaduse § 59 lõike 1 punktides 3–7 nimetatud isikule sotsiaalse rehabilitatsiooni teenuse osutamise vajadus puudub, kui sotsiaalse rehabilitatsiooni teenust ei ole võimalik osutada vähemalt ühel järgmistest eesmärkidest:
 
 - 1) igapäevaelu valdkonnas suurendada motivatsiooni ja valmisolekut jõukohaseks osalemiseks kogukonna tegevustes, arendada kognitiivseid ja füüsilisi võimeid ning õpetada ja arendada igapäevaelu oskusi, mille tulemusena inimene elab võimalikult iseseisvalt;

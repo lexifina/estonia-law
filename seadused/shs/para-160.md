@@ -119,3 +119,9 @@
 (49) Sotsiaalkindlustusamet hindab enne 2026. aasta 1. septembrit selle isiku erihoolekandeteenuse vajadust, kellele Sotsiaalkindlustusamet on väljastanud enne 2025. aasta 1. jaanuari suunamisotsuse igapäevaelu toetamise teenuse saamiseks soovitusliku sagedusega kuni 21 või kuni 23 ööpäeva kuus ja kelle suunamisotsuses märgitud teenuse osutamise tähtaeg on hilisem kui 2025. aasta 1. september. Kui isik vastab käesoleva seaduse §-s 99² sätestatud päeva- ja nädalahoiuteenuse saamise tingimustele, otsustab Sotsiaalkindlustusamet isiku nõusolekul teenuse osutamise jätkamise vastavalt §-s 70 sätestatule ning väljastab uue suunamisotsuse päeva- ja nädalahoiuteenuse saamiseks vastavalt §-s 71 sätestatule. Uue suunamisotsuse tähtaeg ei tohi olla lühem kui enne 2025. aasta 1. jaanuari väljastatud suunamisotsuse tähtaeg.
 
 (50) Nende sotsiaalse rehabilitatsiooni teenuse suunamisotsuste kehtivust, mille kehtivus lõpeb ajavahemikus 2026. aasta 1. detsembrist kuni 2026. aasta 31. detsembrini, pikendatakse kuni teenuse saaja õigustatuse lõppemiseni, kuid mitte kauem kui 2027. aasta 30. septembrini.
+
+(51) Käesoleva seaduse § 71 lõiget 1¹ kohaldatakse tegevuskohtadele, mille tegevusluba on väljastatud alates 2027. aasta 1. jaanuarist.
+
+(52) Sotsiaalkindlustusamet hindab hiljemalt 2027. aasta 1. septembril selle isiku erihoolekandeteenuse vajaduse kiireloomulisust, kellele Sotsiaalkindlustusamet on väljastanud enne 2027. aasta 1. jaanuari erihoolekandeteenuse osutamise otsuse ja kes on võetud erihoolekandeteenuse järjekorda.
+
+(53) Kui isik on esitanud erihoolekandeteenuse saamise taotluse enne 2027. aasta 1. jaanuari ja Sotsiaalkindlustusamet ei ole enne nimetatud tähtpäeva erihoolekandeteenuse osutamise otsust teinud, kohaldatakse erihoolekandeteenuse osutamise otsusele käesoleva seaduse § 70 redaktsiooni, mis jõustus 2027. aasta 1. jaanuaril.

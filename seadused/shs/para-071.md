@@ -6,6 +6,10 @@
 
 - 2) erihoolekandeteenuse osutajal, kelle juurde isik soovib teenust saama minna, on olemas vaba koht.
 
+(1¹) Kui Sotsiaalkindlustusamet on volitanud erihoolekandeteenuse osutamise lepinguga täitmiseks kohaliku omavalitsuse üksusele, ei väljasta Sotsiaalkindlustusamet taotlejale suunamisotsust selle erihoolekandeteenuse osutaja juures teenuse saamiseks, kui taotleja ei ole selle kohaliku omavalitsuse üksuse rahvastikuregistrijärgne elanik.
+
+(1²) Käesoleva paragrahvi lõiget 1¹ ei kohaldata erihoolekandeteenuse osutaja nõusolekul ega juhul, kui Sotsiaalkindlustusamet suunab isiku ööpäevaringset erihooldusteenust saama kohtumääruse alusel. Erihoolekandeteenuse osutaja nõusolek kehtib kuni isiku erihoolekandeteenuse vajaduse lõppemiseni.
+
 (2) Suunamisotsusesse märgitakse:
 
 - 1) erihoolekandeteenust saama suunatud isiku ja olemasolu korral tema seadusliku esindaja nimi, isikukood või sünniaeg ja kontaktandmed;
@@ -30,9 +34,11 @@
 
 (5) Isikule sobiva erihoolekandeteenuse osutaja valivad välja ja teenuse osutamise alguskuupäeva lepivad kokku Sotsiaalkindlustusamet, teenust saama õigustatud isik ja erihoolekandeteenuse osutaja. Teenust saama õigustatud isik peab kümne tööpäeva jooksul talle teenusekoha pakkumisest arvates pakutava koha vastuvõtmisest või sellest keeldumisest Sotsiaalkindlustusametit teavitama. Sotsiaalkindlustusamet arvestab kohtumäärusega hoolekandeasutusse paigutatud isiku soovi teenuseosutaja valikul juhul, kui isiku soovitud teenuseosutajal on võimalik kohtumääruses nimetatud tähtajal isikule ööpäevaringset erihooldusteenust osutada.
 
-(6) Erihoolekandeteenust saama suunatud isik peab pöörduma erihoolekandeteenuse osutaja poole suunamisotsuses märgitud teenuse osutamiseks kokku lepitud tähtpäeval, kuid hiljemalt kolme päeva jooksul igapäevaelu toetamise teenuse, töötamise toetamise teenuse ja toetatud elamise teenuse puhul ning seitsme päeva jooksul kogukonnas elamise teenuse, päeva- ja nädalahoiuteenuse ning ööpäevaringse erihooldusteenuse puhul kokkulepitud tähtpäevast arvates. Kui isik ei ole nimetatud tähtaja jooksul teenuseosutaja poole teenuse saamiseks pöördunud, ei ole tal enam õigust sama suunamisotsuse alusel teenust saada.
+(5¹) Sotsiaalkindlustusamet edastab erihoolekandeteenuse osutajale teenusekoha ettevalmistamiseks isiku ja tema eestkostja üldandmed ning andmed isiku toimetuleku, ühiskonnaelus osalemise, sealhulgas tegevusvõime ja elukeskkonna kohta.
 
-(7) Sundravilt või tahtevastaselt ravilt vabanev ja kohtumäärusega erihoolekandeteenust saama suunatud isik peab pöörduma erihoolekandeteenuse osutaja poole suunamisotsuses märgitud teenuse osutamiseks kokku lepitud tähtpäeval, kuid hiljemalt kümne päeva jooksul.
+(6) Erihoolekandeteenust saama suunatud isik peab pöörduma erihoolekandeteenuse osutaja poole tähtpäeval, mis on kokku lepitud ja märgitud suunamisotsuses, kuid 30 päeva jooksul isikule teenusekoha pakkumisest arvates. Kui isik ei ole nimetatud tähtaja jooksul teenuseosutaja poole teenuse saamiseks pöördunud, ei ole tal enam õigust sama suunamisotsuse alusel teenust saada.
+
+(7) [Kehtetu]
 
 (8) Kui suunamisotsuses kokku lepitud tähtpäev on mööda lastud mõjuval põhjusel, võib Sotsiaalkindlustusamet isiku taotlusel ja kokkuleppel erihoolekandeteenuse osutajaga leppida kokku uue tähtpäeva, millest algab erihoolekandeteenuse osutamine.
 
