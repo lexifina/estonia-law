@@ -70,6 +70,8 @@
 
 - 31²) avalikustamisele kuuluvad avaandmed, teave avaandmete kättesaadavuse ja vajaduse korral litsentside kohta;
 
+- 31³) teave automaatses haldusmenetluses kasutatava infosüsteemi funktsiooni ja toimimise loogika kohta ning teave, kuidas tagatakse sellise infosüsteemi kasutusele võtmisega põhiõigustele kaasnevate riskide leevendamine;
+
 - 32) muu teabe ja dokumendid, mille avalikustamise kohustus on sätestatud välislepingus, seaduses või selle alusel vastuvõetud õigusaktis või mida teabevaldaja peab vajalikuks avalikustada.
 
 (2) Teabe avalikustamise korral peab olema märgitud, kes, millal ja millise toiminguga (kehtestamine, kinnitamine, registreerimine või muu ametlik toiming) on avalikustatava teabe dokumenteerinud ning kellelt saab avalikustatud teabe kohta selgitusi.
