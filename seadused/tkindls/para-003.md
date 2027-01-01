@@ -14,8 +14,10 @@
 
 - 4) Vabariigi President, Riigikogu liige, Vabariigi Valitsuse liige, riigikontrolör, õiguskantsler, kohtunik ja kohaliku omavalitsuse üksuse volikogu liige;
 
-- 5) jõudnud riikliku pensionikindlustuse seaduse §-s 7 sätestatud või § 7¹ lõike 6 alusel kehtestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud sama seaduse alusel ennetähtaegne või paindlik vanaduspension;
+- 5) jõudnud riikliku pensionikindlustuse seaduse § 7 lõike 7 alusel kehtestatud vanaduspensioniikka (edaspidi vanaduspensioniiga) või kellele on määratud sama seaduse alusel ennetähtaegne või paindlik vanaduspension;
 
-- 6) teenuse osutaja või kauba müüja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses.
+- 6) teenuse osutaja või kauba müüja ettevõtlustulu lihtsustatud maksustamise seaduse tähenduses;
+
+- 7) füüsilisele isikule, välja arvatud füüsilisest isikust ettevõtjale, võlaõigusliku lepingu alusel teenust osutav füüsiline isik.
 
 (3) Töötuskindlustuse kindlustusandja on töötukassa.
