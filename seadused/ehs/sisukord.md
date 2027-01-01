@@ -54,6 +54,8 @@
 
 - 13. peatükk Riigikaitseline ja julgeolekuasutuse ehitis ning riigipiiri taristu
 
+- 13¹. peatükk Strateegiliselt oluline ehitis
+
 - 14. peatükk Puurkaev ja puurauk ning salvkaev
 
 3. osa RIIKLIK JÄRELEVALVE JA VASTUTUS

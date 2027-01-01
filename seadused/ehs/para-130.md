@@ -24,6 +24,8 @@
 
 - 3) riigi eriplaneeringu alusel ehitatud ehitise riigi eriplaneeringule ja muudele nõuetele vastavuse kontrollimine;
 
+- 3¹) strateegiliselt olulise ehitise nõuetekohase kasutamise, sealhulgas kasutusotstarbele vastavuse kontrollimine;
+
 - 4) ehitise kaitsevööndi ja seal tegutsemise nõuete täitmise kontrollimine;
 
 - 5) hoone energiatõhususe, energiamärgiste, energiaauditi ja olemasolevate mitteelamute laadimistaristu ning käesoleva seadustiku § 69⁴ lõikes 1 sätestatud mitteelamu kütte- või jahutussüsteemi energiatõhususe suurendamiseks automaatikasüsteemi paigaldamise nõuete täitmise kontrollimine;

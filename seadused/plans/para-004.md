@@ -2,6 +2,8 @@
 
 (1) Planeerimisalase tegevuse korraldaja on vastavalt pädevusele Majandus- ja Kommunikatsiooniministeerium, muu valitsusasutus või kohaliku omavalitsuse üksus.
 
+(1¹) Majandus- ja Kommunikatsiooniministeerium täidab strateegiliselt olulise investeeringuga rajatava ehitise (edaspidi strateegiliselt oluline ehitis) kohta koostatava riigi eriplaneeringu ja ehitusseadustiku 13¹. peatükis sätestatud strateegiliselt olulise ehitise menetluses ühtse kontaktpunkti ülesandeid. Ühtne kontaktpunkt korraldab strateegiliselt olulise investeeringu hindamise ja koordineerib asjaomaste menetluste läbiviimist.
+
 (2) Planeerimisalase tegevuse korraldaja ülesanded on:
 
 - 1) maa-alale vastavate planeeringute olemasolu tagamine;

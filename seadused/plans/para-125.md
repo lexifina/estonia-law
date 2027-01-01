@@ -16,7 +16,7 @@
 
 (3) Kohaliku omavalitsuse volikogu võib olulise avaliku huvi olemasolu korral algatada detailplaneeringu koostamise alal või juhul, mida käesoleva paragrahvi lõigetes 1 või 2 ei ole ette nähtud.
 
-(4) Detailplaneeringu koostamine ei ole nõutav ehitusseadustikus sätestatud ajutise ehitise püstitamiseks.
+(4) Detailplaneeringu koostamine ei ole nõutav ehitusseadustikus sätestatud ajutise ehitise ja strateegiliselt olulise ehitise püstitamiseks.
 
 (5) Kohaliku omavalitsuse üksus võib lubada detailplaneeringu koostamise kohustuse korral detailplaneeringut koostamata püstitada või laiendada projekteerimistingimuste alusel olemasoleva hoonestuse vahele või selle vahetusse lähedusse jäävale hoonestatud või hoonestamata kinnisasjale hoone ja seda teenindavad ehitised, kui üldplaneeringus on määratud vastava ala üldised kasutus- ja ehitustingimused ning ehitise püstitamine või laiendamine ei ole vastuolus ka üldplaneeringus määratud muude tingimustega. Projekteerimistingimusi võib anda ka juhul, kui üldplaneeringus puuduvad piisavad ehitustingimused, kuid ehitis sobitub mahuliselt ja otstarbelt piirkonna väljakujunenud keskkonda, arvestades sealhulgas piirkonna hoonestuslaadi ning üldplaneeringus määratud kasutus- ja muid tingimusi.
 

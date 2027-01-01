@@ -4,9 +4,9 @@
 
 - 1) koostatakse põllumajanduse, metsanduse, kalanduse, energeetika, tööstuse, transpordi, jäätmekäitluse, veemajanduse, telekommunikatsiooni või turismi valdkonnas ja selle alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust või kavandatav tegevus on eeldatavalt olulise keskkonnamõjuga, lähtudes käesoleva seaduse § 6 lõigetes 2–4 sätestatust;
 
-- 2) on üleriigiline planeering, riigi või kohaliku omavalitsuse eriplaneering, maakonna- või üldplaneering;
+- 2) on üleriigiline planeering, kohaliku omavalitsuse eriplaneering, maakonna- või üldplaneering;
 
-- 3) on detailplaneering, mille alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust;
+- 3) on detailplaneering või riigi eriplaneering, mille alusel kavandatakse käesoleva seaduse § 6 lõikes 1 nimetatud tegevust;
 
 - 4) on aluseks tegevusele, mille korral ei ole objektiivse teabe põhjal välistatud, et sellega võib kaasneda eraldi või koos muude tegevustega eeldatavalt oluline ebasoodne mõju Natura 2000 võrgustiku ala kaitse-eesmärgile, ja mis ei ole otseselt seotud ala kaitsekorraldusega või ei ole selleks otseselt vajalik.
 
@@ -18,7 +18,7 @@
 
 - 3) koostatakse detailplaneering planeerimisseaduse § 142 lõike 1 punktides 1–3 sätestatud juhul;
 
-- 4) koostatakse detailplaneering, millega kavandatakse käesoleva seaduse § 6 lõikes 2 nimetatud valdkonda kuuluvat ja § 6 lõike 4 alusel kehtestatud määruses nimetatud tegevust.
+- 4) koostatakse detailplaneering või riigi eriplaneering, millega kavandatakse käesoleva seaduse § 6 lõikes 2 nimetatud valdkonda kuuluvat ja § 6 lõike 4 alusel kehtestatud määruses nimetatud tegevust.
 
 (2¹) Planeerimisseaduse mõistes planeeringule korraldatakse keskkonnamõju strateegilist hindamist planeerimisseaduses sätestatud korras.
 
