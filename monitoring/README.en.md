@@ -6,13 +6,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Estonia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 05:20 UTC, EU Publications Office (Estonia's measures transposing EU directives): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 34 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2027-01-02 09:28 UTC, Riigi Teataja (consolidated texts): 669 addresses read; 0 added, 0 changed, 0 removed; changes found; 87 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Riigi Teataja (consolidated texts)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | daily | 2027-01-01 07:33 UTC | the source did not answer | watched: one request every 6 seconds (its API limits how many it answers); texts here that came from copies of Riigi Teataja's data (legalize-ee, lahend.ee: see PLAN.md) are set to Riigi Teataja's own XML, as tools/build.py writes it, by correction commits |
+| [Riigi Teataja (consolidated texts)](https://www.riigiteataja.ee) | `ps/`, `seadused/` | daily | 2027-01-02 09:28 UTC | changes found | watched: one request every 6 seconds (its API limits how many it answers); texts here that came from copies of Riigi Teataja's data (legalize-ee, lahend.ee: see PLAN.md) are set to Riigi Teataja's own XML, as tools/build.py writes it, by correction commits |
 | [Riigikogu open data (drafts and adopted laws)](https://api.riigikogu.ee) | `riigikogu/` | daily | 2027-01-02 05:18 UTC | no change | watched: drafts and adopted laws, one request every 3 seconds (the API limits bursts); votes, transcripts and documents in riigikogu/ are not compared yet; the adopted texts of new laws are not written here yet (the tool that read them is gone) |
 | [Tartu city council document register](https://info.raad.tartu.ee/dhs.nsf/volmaarused) | `kov/tartu/` | — | — | — | not watched yet: its robots.txt disallows all automated reading (Disallow: /), so it is not read; Riigi Teataja publishes the council's regulations but not its decisions |
 | [EU Publications Office (Estonia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2027-01-02 05:20 UTC | no change | watched: records of the measures only; their texts are in Riigi Teataja |
@@ -21,6 +21,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 08:00](checks/2027-01.md#ee-riigi-teataja-20270102t080002z) | riigi-teataja | 669 | 0 | 0 | 0 | 87 (0) | changes found | [67](https://github.com/lexifina/estonia-law/compare/f7291b5582f5...43122a92af09) |
 | [2027-01-02 05:18](checks/2027-01.md#ee-eu-nim-20270102t051857z) | eu-nim | 11 | 0 | 0 | 0 | 34 (0) | no change `publish-lag` | — |
 | [2027-01-02 05:17](checks/2027-01.md#ee-riigikogu-20270102t051759z) | riigikogu | 19 | 0 | 0 | 0 | 407 (0) | no change `audit-disagrees` | — |
 | [2027-01-02 05:00](checks/2027-01.md#ee-riigi-teataja-20270102t050035z) | riigi-teataja | 19 | 0 | 7 | 0 | 10 (0) | the source did not answer | — |
@@ -118,8 +119,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-04 05:44](checks/2026-12.md#ee-eu-nim-20261204t054418z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
 | [2026-12-04 05:42](checks/2026-12.md#ee-riigikogu-20261204t054244z) | riigikogu | 21 | 0 | 6 | 0 | 398 (0) | changes found | [6](https://github.com/lexifina/estonia-law/compare/a6b26c39e983...017aa588a232) |
 | [2026-12-04 05:00](checks/2026-12.md#ee-riigi-teataja-20261204t050007z) | riigi-teataja | 36 | 0 | 1 | 0 | 36 (0) | changes found | — |
-| [2026-12-03 05:46](checks/2026-12.md#ee-eu-nim-20261203t054635z) | eu-nim | 11 | 0 | 0 | 0 | 14 (0) | no change | — |
-| [2026-12-03 05:45](checks/2026-12.md#ee-riigikogu-20261203t054528z) | riigikogu | 21 | 0 | 0 | 0 | 392 (0) | no change | — |
 
 ## Check it yourself
 

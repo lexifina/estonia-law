@@ -8,8 +8,10 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Riigi Teataja (consolidated texts) · `estonia/national/acts`
 
-- The official source last read and every act held here checked against it: **2027-01-01 07:33 UTC**.
-- Not published: 10 (changed at the source since the version held here: 8, in force later: 2); with no reason: 0.
+- The official source last read and every act held here checked against it: **2027-01-02 09:28 UTC**.
+- Acts held here: 386; current at the source: 385; changed at the source since the version held here: 0; no longer at the source: 1.
+- Compared with the source in this read: 385 of the 386 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 87 (in force later: 86, held here, no longer at the source: 1); with no reason: 0.
 
 ### Riigikogu open data (drafts and adopted laws) · `estonia/national/acts`
 
